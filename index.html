@@ -8,7 +8,15 @@
 <meta name="description" content="Zapla Studio hace páginas web para negocios chicos: desde cero o rediseños, siempre listas para compu, tablet y celular. Escribinos por WhatsApp.">
 <meta property="og:title" content="Zapla Studio · Páginas web para negocios">
 <meta property="og:description" content="Páginas web claras y rápidas para negocios chicos. Desde cero o rediseños, siempre responsivas.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://camilaplaza12.github.io/zapla-studio/">
+<meta property="og:image" content="https://camilaplaza12.github.io/zapla-studio/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<!-- Contador de visitas (GoatCounter, sin cookies). Panel: https://zaplastudio.goatcounter.com -->
+<script data-goatcounter="https://zaplastudio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
@@ -38,7 +46,7 @@ a{color:var(--coral2)}
 .btn svg{width:20px;height:20px;flex:none}
 /* nav */
 header{position:sticky;top:0;z-index:5;background:rgba(255,246,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid #241b3a14}
-nav{display:flex;align-items:center;gap:20px;padding:10px max(5vw,18px);max-width:1280px;margin:0 auto}
+nav{display:flex;align-items:center;gap:20px;padding:10px 0;width:min(1180px,100% - 2*max(5vw,18px));margin:0 auto}
 nav .logo img{height:46px;display:block}
 nav .links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
 nav .links a{color:var(--noche);text-decoration:none;font-weight:500}
@@ -150,38 +158,45 @@ nav .btn{min-height:44px;padding:0 16px}
 @media(max-width:600px){.n1 span{display:none}.ba-view{aspect-ratio:16/12.5}.n2>div{padding:8px 10px}.n2 h4{font-size:14px;margin:4px 0 6px}}
 @media(max-width:600px){.scene2{padding-bottom:42%;padding-top:12%}.ba{width:88%}.chat{max-width:200px;font-size:13px;top:0;left:0}}
 /* ejemplos variados */
-.mk{border-radius:8px;overflow:hidden;aspect-ratio:16/11.5;display:flex;flex-direction:column}
-.mk img{display:block;object-fit:cover}
-.mk em{font-style:normal;display:inline-block;font-size:11px;padding:5px 10px;border-radius:6px;margin-top:8px}
-.mk h4{margin:4px 0 0;line-height:1.08}
-.mk small{font-size:11px;opacity:.8}
-.mk-pan{background:#FBF4E8;color:#4A2C17;font-family:Georgia,serif}
-.mk-pan .bar,.mk-yoga .bar,.mk-taller .bar{background:#241B3A;padding:6px 8px}
-.p-hero{position:relative;flex:1.6}
-.p-hero img{position:absolute;inset:0;width:100%;height:100%}
-.p-hero>div{position:absolute;inset:0;background:linear-gradient(90deg,#2a160acc,#2a160a22);color:#FBF4E8;padding:14px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.p-hero h4{font-size:clamp(15px,1.6vw,20px);max-width:60%;font-weight:400}
-.p-hero em{background:#E8A33D;color:#2a160a;font-family:Inter,sans-serif}
-.p-prod{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px;font-size:12px;text-align:center}
-.p-prod i{display:block;height:60%;min-height:20px;border-radius:50% 50% 6px 6px;background:#E8C79A;margin-bottom:4px}
-.mk-yoga{background:#F1F4EE;color:#22362B;font-family:Outfit,sans-serif}
-.y-top{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;font-size:11px}
-.y-top b{font-size:16px;letter-spacing:.5px}
-.y-hero{flex:1.5;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 12px;align-items:center}
-.y-hero h4{font-size:clamp(14px,1.5vw,19px);font-weight:400}
-.y-hero em{background:#7FA88B;color:#fff;border-radius:20px}
-.y-hero img{width:100%;height:100%;max-height:150px;border-radius:60px 60px 10px 10px}
-.y-sched{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:10px 12px;font-size:12px;align-items:center}
-.y-sched div{background:#DCE7DA;border-radius:8px;padding:6px 8px}
-.y-sched b{display:block;font-size:11px;opacity:.7}
-.mk-taller{background:#14161B;color:#fff;font-family:Outfit,sans-serif}
-.t-hero{flex:1.8;display:grid;grid-template-columns:1.1fr .9fr}
-.t-hero>div{padding:14px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.t-hero small{color:#FFC93C}
-.t-hero h4{font-size:clamp(16px,1.8vw,22px);font-weight:600;letter-spacing:.3px}
-.t-hero em{background:#FFC93C;color:#14161B;font-weight:600;font-size:12px;border-radius:3px}
-.t-hero img{width:100%;height:100%}
-.t-strip{display:flex;justify-content:space-around;gap:8px;padding:10px;background:#FFC93C;color:#14161B;font-size:12px;font-weight:600;flex-wrap:wrap}
+.mk{border-radius:8px;overflow:hidden;aspect-ratio:16/12;display:flex;flex-direction:column;font-family:Outfit,sans-serif}
+.mk .bar{background:#241B3A;padding:6px 8px}
+.mk img{display:block;object-fit:cover;width:100%;height:100%;min-height:0}
+.mk em{font-style:normal;display:inline-block;font-size:11px;font-weight:600;padding:5px 10px;border-radius:20px;white-space:nowrap}
+.mk h4{margin:4px 0 8px;line-height:1.1;font-size:clamp(14px,1.35vw,17px)}
+.mk small{font:500 10px Inter,sans-serif;opacity:.75;display:block}
+.m-top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 12px}
+.m-top b{font-size:14px;white-space:nowrap}
+.m-top .nav{font:10px Inter,sans-serif;opacity:.7;white-space:nowrap}
+.m-hero{flex:1;min-height:0;display:grid;grid-template-columns:1.05fr .95fr;gap:10px;padding:0 12px 10px;align-items:stretch}
+.m-hero>div{display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.m-hero img{border-radius:12px}
+.m-foot{display:flex;justify-content:space-between;gap:8px;padding:7px 12px;font:500 10px Inter,sans-serif;white-space:nowrap}
+.mk-psi{background:#FAF7FC;color:#2E2440}
+.mk-psi .m-top span{font:400 11px Inter,sans-serif;opacity:.65;margin-left:4px}
+.mk-psi em{background:#8C6BB1;color:#fff}
+.mk-psi .m-top em{background:transparent;color:#8C6BB1;box-shadow:inset 0 0 0 1.5px #8C6BB1}
+.mk-psi h4{font-family:Georgia,serif;font-weight:400}
+.m-chips{display:flex;gap:6px;padding:0 12px 10px;flex-wrap:wrap}
+.m-chips span{font:500 10px Inter,sans-serif;background:#EDE5F6;color:#5B3F86;border-radius:20px;padding:4px 10px}
+.mk-psi .m-foot{background:#EDE5F6;color:#5B3F86}
+.mk-yoga{background:#F1F4EE;color:#22362B}
+.mk-yoga .m-top b{font-size:17px;font-weight:400;letter-spacing:1px}
+.mk-yoga h4{font-weight:400}
+.mk-yoga em{background:#7FA88B;color:#fff}
+.mk-yoga img{border-radius:70px 70px 12px 12px}
+.m-sched{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 12px 12px}
+.m-sched div{background:#DCE7DA;border-radius:10px;padding:6px 8px;font:500 11px Inter,sans-serif}
+.m-sched b{display:block;font:600 10px Outfit,sans-serif;color:#4E7A5C}
+.mk-taller{background:#14161B;color:#fff}
+.mk-taller .m-top b{font-size:16px;letter-spacing:1px}.mk-taller .m-top b span{color:#FFC93C}
+.mk-taller em{background:#FFC93C;color:#14161B;border-radius:4px}
+.mk-taller small{color:#FFC93C;opacity:1}
+.mk-taller h4{font-weight:600;letter-spacing:.3px}
+.mk-taller img{border-radius:4px}
+.m-serv{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 12px 10px}
+.m-serv div{background:#22252C;border-radius:6px;padding:6px 8px;font:500 10px Inter,sans-serif;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.m-serv i{width:8px;height:8px;background:#FFC93C;border-radius:2px;flex:none}
+.mk-taller .m-foot{background:#FFC93C;color:#14161B;font-weight:600}
 /* services */
 .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:36px}
 .card{background:var(--lila);border-radius:22px;padding:28px}
@@ -374,29 +389,33 @@ footer a{color:var(--crema)}
     <p class="lead" style="margin-top:12px">Algunas ideas de estilo para distintos rubros. Cada página se diseña a medida del negocio.</p>
     <div class="ex">
       <figure>
-        <div class="frame"><div class="mk mk-pan">
-          <div class="bar"><i></i><i></i><i></i><span>laespiga.com.ar</span></div>
-          <div class="p-hero"><img src="assets/fotos/ej-panes.jpg" alt="" loading="lazy"><div><small>Desde 1987 en el barrio</small><h4>Pan de masa madre, como el de antes</h4><em>Hacé tu pedido</em></div></div>
-          <div class="p-prod"><div><i></i>Masa madre</div><div><i></i>Facturas</div><div><i></i>Tortas</div></div>
+        <div class="frame"><div class="mk mk-psi">
+          <div class="bar"><i></i><i></i><i></i><span>sofiarios.com.ar</span></div>
+          <div class="m-top"><b>Sofía Ríos <span>Psicóloga</span></b><em>Turnos</em></div>
+          <div class="m-hero"><div><small>Terapia online y presencial</small><h4>Un espacio para hablar y sentirte mejor</h4><em>Pedí tu primer turno</em></div><img src="assets/fotos/ej-psico.jpg" alt="" loading="lazy"></div>
+          <div class="m-chips"><span>Ansiedad</span><span>Vínculos</span><span>Adolescentes</span></div>
+          <div class="m-foot"><span>Palermo, CABA</span><span>Lun a Vie · 9 a 20 h</span></div>
         </div></div>
-        <figcaption><b>Panadería</b><span>Foto grande y cálida, productos a la vista y pedidos por WhatsApp.</span></figcaption>
+        <figcaption><b>Psicóloga</b><span>Sobria y cálida: genera confianza y lleva directo a pedir turno.</span></figcaption>
       </figure>
       <figure>
         <div class="frame"><div class="mk mk-yoga">
           <div class="bar"><i></i><i></i><i></i><span>estudioprana.com.ar</span></div>
-          <div class="y-top"><b>prana</b><span>Clases · Horarios · Contacto</span></div>
-          <div class="y-hero"><div><h4>Respirá. Movete. Volvé a vos.</h4><em>Reservá tu clase</em></div><img src="assets/fotos/ej-yoga.jpg" alt="" loading="lazy"></div>
-          <div class="y-sched"><div><b>Lun</b>19:00 Hatha</div><div><b>Mié</b>18:30 Vinyasa</div><div><b>Sáb</b>10:00 Suave</div></div>
+          <div class="m-top"><b>prana</b><span class="nav">Clases · Horarios · Contacto</span></div>
+          <div class="m-hero"><div><small>Yoga para todos los niveles</small><h4>Respirá. Movete. Volvé a vos.</h4><em>Reservá tu clase</em></div><img src="assets/fotos/ej-yoga.jpg" alt="" loading="lazy"></div>
+          <div class="m-sched"><div><b>Lun 19:00</b>Hatha</div><div><b>Mié 18:30</b>Vinyasa</div><div><b>Sáb 10:00</b>Yoga suave</div></div>
         </div></div>
-        <figcaption><b>Estudio de yoga</b><span>Diseño calmo, mucho aire y la grilla de horarios para reservar.</span></figcaption>
+        <figcaption><b>Estudio de yoga</b><span>Calma y mucho aire, con la grilla de horarios para reservar.</span></figcaption>
       </figure>
       <figure>
         <div class="frame"><div class="mk mk-taller">
           <div class="bar"><i></i><i></i><i></i><span>tallerruta3.com.ar</span></div>
-          <div class="t-hero"><div><small>Mecánica general · Frenos · Service</small><h4>TU AUTO, EN BUENAS MANOS</h4><em>Pedí turno</em></div><img src="assets/fotos/ej-taller.jpg" alt="" loading="lazy"></div>
-          <div class="t-strip"><span>Lun a Vie 8 a 18 h</span><span>Presupuesto sin cargo</span></div>
+          <div class="m-top"><b>RUTA<span>3</span></b><em>Pedí turno</em></div>
+          <div class="m-hero"><div><small>Mecánica general</small><h4>TU AUTO, EN BUENAS MANOS</h4><em>Presupuesto sin cargo</em></div><img src="assets/fotos/ej-taller.jpg" alt="" loading="lazy"></div>
+          <div class="m-serv"><div><i></i>Service</div><div><i></i>Frenos</div><div><i></i>Tren delantero</div></div>
+          <div class="m-foot"><span>Lun a Vie 8 a 18 h</span><span>Ruta 3, km 45</span></div>
         </div></div>
-        <figcaption><b>Taller mecánico</b><span>Fuerte y directo: servicios, horarios y un botón grande para pedir turno.</span></figcaption>
+        <figcaption><b>Taller mecánico</b><span>Fuerte y directo: servicios a la vista y un botón grande para pedir turno.</span></figcaption>
       </figure>
     </div>
     <p class="note">Son diseños de muestra hechos por Zapla Studio para mostrar distintos estilos. No son clientes reales.</p>
@@ -507,6 +526,26 @@ footer a{color:var(--crema)}
 
   // Traducciones al inglés: texto en español -> texto en inglés
   const EN = {
+    "Psicóloga":"Psychologist",
+    "Turnos":"Appointments",
+    "Terapia online y presencial":"Online and in-person therapy",
+    "Un espacio para hablar y sentirte mejor":"A space to talk and feel better",
+    "Pedí tu primer turno":"Book your first session",
+    "Ansiedad":"Anxiety",
+    "Vínculos":"Relationships",
+    "Adolescentes":"Teens",
+    "Lun a Vie · 9 a 20 h":"Mon to Fri · 9am to 8pm",
+    "Sobria y cálida: genera confianza y lleva directo a pedir turno.":"Calm and warm: builds trust and leads straight to booking.",
+    "Yoga para todos los niveles":"Yoga for every level",
+    "Lun 19:00":"Mon 7pm",
+    "Mié 18:30":"Wed 6:30pm",
+    "Sáb 10:00":"Sat 10am",
+    "Yoga suave":"Gentle yoga",
+    "Calma y mucho aire, con la grilla de horarios para reservar.":"Calm and spacious, with the class schedule for booking.",
+    "Mecánica general":"General repairs",
+    "Frenos":"Brakes",
+    "Tren delantero":"Suspension",
+    "Fuerte y directo: servicios a la vista y un botón grande para pedir turno.":"Bold and direct: services up front and a big button to book.",
     "Abierto hoy · 7 a 20 h":"Open today · 7am to 8pm",
     "Pedidos":"Orders",
     "$9.000 la docena":"$9.000 a dozen",
