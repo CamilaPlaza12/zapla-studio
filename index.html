@@ -32,7 +32,7 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{margin:0;background:var(--crema);color:var(--noche);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Outfit,system-ui,sans-serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
-h1{font-size:clamp(34px,5.2vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:22px}
+h1{font-size:clamp(34px,5.2vw,52px)}h1{margin-inline-start:-.02em}h2{margin-inline-start:-.035em}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:22px}
 p{margin:0}
 a{color:var(--coral2)}
 .wrap{max-width:1180px;margin:0 auto}
@@ -295,10 +295,10 @@ footer a{color:var(--crema)}
         <div class="ba">
           <div class="bar"><i></i><i></i><i></i><span>laespiga.com.ar</span>
             <div class="tabs" role="group" aria-label="Comparar la página">
-              <button type="button" data-v="old" aria-pressed="false">Antes</button><button type="button" data-v="new" aria-pressed="true">Después</button>
+              <button type="button" data-v="old" aria-pressed="true">Antes</button><button type="button" data-v="new" aria-pressed="false">Después</button>
             </div>
           </div>
-          <div class="ba-view show-new" id="baView">
+          <div class="ba-view show-old" id="baView">
             <div class="old" aria-hidden="true">
               <div class="o-head">Panadería La Espiga</div>
               <div class="o-nav"><span>Inicio</span><span>Nosotros</span><span>Productos</span><span>Contacto</span></div>
@@ -425,7 +425,7 @@ footer a{color:var(--crema)}
 
 <section class="band behind" id="nosotros" style="padding-top:0">
   <div class="wrap">
-    <div class="photo"><img src="assets/fotos/boceto.jpg" alt="Manos dibujando en papel el boceto de una página web" loading="lazy" width="1400" height="933"></div>
+    <div class="photo"><img src="assets/fotos/trabajando.jpg" alt="Mujer trabajando concentrada en su notebook" loading="lazy" width="1400" height="1190"></div>
     <div>
       <h2>Quién está detrás</h2>
       <div class="who">
@@ -433,7 +433,7 @@ footer a{color:var(--crema)}
         <p><b>Camila Plaza</b><span>Fundadora · Ingeniera en informática</span></p>
       </div>
       <p class="lead" style="margin-top:18px">Hola, soy Camila. Soy ingeniera en informática y crear cosas con código es algo que siempre me gustó.</p>
-      <p style="margin-top:14px">Armé Zapla Studio para que los negocios chicos tengan páginas tan cuidadas como las de las grandes marcas. Cada proyecto empieza en papel, pensado para tu negocio, y después lo programo a medida.</p>
+      <p style="margin-top:14px">Armé Zapla Studio para que los negocios chicos tengan páginas tan cuidadas como las de las grandes marcas. Cada página está pensada para tu negocio y programada a medida.</p>
       <p>Trabajo con pocos proyectos a la vez, así cada uno tiene la atención que merece.</p>
     </div>
   </div>
@@ -523,7 +523,9 @@ footer a{color:var(--crema)}
   // Ciclo solo: antes 2,5 s, después 6 s. Si tocan un botón, se frena.
   const cycle = () => { show("old"); timer = setTimeout(() => { show("new"); timer = setTimeout(cycle, 6000); }, 2500); };
   tabs.forEach(b => b.addEventListener("click", () => { auto = false; clearTimeout(timer); show(b.dataset.v); }));
-  if (auto) timer = setTimeout(cycle, 3500);
+  // Arranca en "Antes" y pasa sola a "Después" apenas carga la página
+  if (auto) timer = setTimeout(() => { show("new"); timer = setTimeout(cycle, 7000); }, 1400);
+  else show("new");
 
   // Traducciones al inglés: texto en español -> texto en inglés
   const EN = {
@@ -561,7 +563,7 @@ footer a{color:var(--crema)}
     "Inicio":"Home",
     "© 2014 Panadería La Espiga. Todos los derechos reservados.":"© 2014 Panadería La Espiga. All rights reserved.",
     "Hola, soy Camila. Soy ingeniera en informática y crear cosas con código es algo que siempre me gustó.":"Hi, I'm Camila. I'm a software engineer, and building things with code is something I've always loved.",
-    "Armé Zapla Studio para que los negocios chicos tengan páginas tan cuidadas como las de las grandes marcas. Cada proyecto empieza en papel, pensado para tu negocio, y después lo programo a medida.":"I started Zapla Studio so small businesses can have websites as polished as the big brands'. Every project starts on paper, designed for your business, and then I code it from scratch.",
+    "Armé Zapla Studio para que los negocios chicos tengan páginas tan cuidadas como las de las grandes marcas. Cada página está pensada para tu negocio y programada a medida.":"I started Zapla Studio so small businesses can have websites as polished as the big brands'. Every site is designed for your business and custom-built.",
     "Trabajo con pocos proyectos a la vez, así cada uno tiene la atención que merece.":"I take on a few projects at a time, so each one gets the attention it deserves.",
     "Fundadora · Ingeniera en informática":"Founder · Software engineer",
     "Fundé Zapla Studio para que los negocios chicos tengan páginas tan cuidadas como las de las grandes marcas.":"I started Zapla Studio so small businesses can have websites as polished as the big brands'.",
