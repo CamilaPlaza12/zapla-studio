@@ -44,7 +44,11 @@ nav .links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
 nav .links a{color:var(--noche);text-decoration:none;font-weight:500}
 nav .links a:hover{color:var(--coral2)}
 nav .btn{min-height:44px;padding:0 16px}
-@media(max-width:860px){nav .links{display:none}nav .btn{margin-left:auto}}
+.lang{min-height:44px;min-width:48px;padding:0 12px;border-radius:12px;border:2px solid var(--noche);background:transparent;color:var(--noche);font:600 15px Outfit,sans-serif;cursor:pointer}
+.lang:hover{background:var(--noche);color:var(--crema)}
+.lang:focus-visible{outline:3px solid var(--coral2);outline-offset:3px}
+@media(max-width:860px){nav .links{display:none}nav .lang{margin-left:auto}}
+@media(max-width:380px){nav .btn.wa{padding:0 12px;font-size:0;gap:0}nav .btn.wa svg{width:22px;height:22px}}
 /* hero */
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
 .hero p.lead{margin:20px 0 28px}
@@ -151,6 +155,7 @@ footer a{color:var(--crema)}
     <div class="links">
       <a href="#servicios">Servicios</a><a href="#ejemplos">Ejemplos</a><a href="#precios">Precios</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a>
     </div>
+    <button class="lang" id="lang" type="button" aria-label="Read in English">EN</button>
     <a class="btn wa" data-wa href="#contacto"><svg><use href="#i-wa"/></svg>WhatsApp</a>
   </nav>
 </header>
@@ -305,7 +310,7 @@ footer a{color:var(--crema)}
 <script>
 {
   // Número de WhatsApp con código de país, sin + ni espacios. Ej: 5491123456789
-  const WHATSAPP = "";
+  const WHATSAPP = "5491132811956";
   const MSG = "Hola Zapla Studio! Quiero consultar por una página web.";
 
   const examples = [
@@ -324,22 +329,107 @@ footer a{color:var(--crema)}
       <figcaption><b>${e.name}</b><span>${e.desc}</span></figcaption>
     </figure>`).join("");
 
+  // Traducciones al inglés: texto en español -> texto en inglés
+  const EN = {
+    "Servicios":"Services","Ejemplos":"Examples","Precios":"Pricing","Preguntas":"FAQ","Contacto":"Contact",
+    "Tu negocio, con una página web que da confianza":"A website that makes your business look trustworthy",
+    "En Zapla Studio hacemos páginas web para negocios chicos: claras, rápidas y lindas en la compu, la tablet y el celular. Vos nos contás qué hacés, nosotros nos ocupamos del resto.":"Zapla Studio builds websites for small businesses: clear, fast and good-looking on desktop, tablet and phone. You tell us what you do, we take care of the rest.",
+    "Escribinos por WhatsApp":"Message us on WhatsApp","Ver precios":"See pricing",
+    "Siempre responsiva":"Always responsive","Botón de WhatsApp":"WhatsApp button","Lista para Google":"Ready for Google",
+    "Tu Negocio":"Your Business","Lo que hacés, contado simple":"What you do, told simply",
+    "Horarios, productos y cómo llegar, todo en un lugar.":"Hours, products and directions, all in one place.","Pedí por WhatsApp":"Order on WhatsApp",
+    "Qué hacemos":"What we do","Dos servicios, bien hechos. Sin plantillas genéricas ni letra chica.":"Two services, done well. No generic templates, no fine print.",
+    "Página desde cero":"Website from scratch",
+    "Si todavía no tenés página, la armamos completa: diseño, textos, fotos acomodadas, dominio y publicación. Te la entregamos andando.":"No website yet? We build the whole thing: design, copy, photos, domain and launch. We hand it over up and running.",
+    "Rediseño":"Redesign",
+    "Si ya tenés una página pero quedó vieja, lenta o no se ve bien en el celular, la renovamos manteniendo lo que funciona.":"Already have a site that feels old, slow or looks off on phones? We refresh it and keep what works.",
+    "Todas las páginas incluyen":"Every website includes",
+    "Diseño que se adapta a compu, tablet y celular":"Design that adapts to desktop, tablet and phone",
+    "Botón directo a tu WhatsApp":"A direct button to your WhatsApp",
+    "Mapa y horarios, si atendés al público":"Map and opening hours, if you have a storefront",
+    "Carga rápida y configuración básica para Google":"Fast loading and basic Google setup",
+    "Links a tus redes sociales":"Links to your social media","Una ronda de cambios antes de publicar":"One round of changes before launch",
+    "Cómo trabajamos":"How we work","Simple y por WhatsApp o mail, a tu ritmo.":"Simple, over WhatsApp or email, at your pace.",
+    "Charlamos":"We talk","Nos contás de tu negocio, qué querés mostrar y a quién le vendés. Te pasamos un presupuesto cerrado.":"You tell us about your business, what you want to show and who you sell to. We send you a fixed quote.",
+    "Diseñamos":"We design","Te mostramos una primera versión para que la veas en tu celular y nos digas qué cambiar.":"We show you a first version so you can check it on your phone and tell us what to change.",
+    "Ajustamos":"We adjust","Hacemos los cambios que nos pidas y dejamos todo listo: textos, fotos y botones.":"We make the changes you ask for and get everything ready: copy, photos and buttons.",
+    "Publicamos":"We launch","Ponemos tu página online con tu dominio y te explicamos cómo seguir.":"We put your site online with your domain and show you what comes next.",
+    "Así pueden verse":"What they can look like",
+    "Algunas ideas de estilo para distintos rubros. Cada página se diseña a medida del negocio.":"Some style ideas for different kinds of business. Every site is designed to fit the business.",
+    "Son diseños de muestra hechos por Zapla Studio para mostrar el estilo. No son clientes reales.":"These are sample designs made by Zapla Studio to show our style. They are not real clients.",
+    "Panadería de barrio":"Neighborhood bakery","Productos del día, horarios y pedidos por WhatsApp.":"Daily products, hours and WhatsApp orders.",
+    "Pan fresco, todos los días":"Fresh bread, every day","Hacé tu pedido":"Place your order",
+    "Estudio de yoga":"Yoga studio","Clases, horarios y reserva de lugar.":"Classes, schedule and bookings.",
+    "Respirá, movete, volvé a vos":"Breathe, move, come back to yourself","Reservá tu clase":"Book your class",
+    "Taller mecánico":"Auto repair shop","Servicios, turnos y cómo llegar.":"Services, appointments and directions.",
+    "Tu auto en buenas manos":"Your car in good hands","Pedí un turno":"Book an appointment",
+    "Precios de referencia en pesos argentinos. Después de charlar te pasamos un presupuesto cerrado, sin sorpresas.":"Starting prices in Argentine pesos (ARS). After we talk, we send you a fixed quote with no surprises.",
+    "Página de una sola sección":"One-page website","desde":"from",
+    "Ideal para arrancar":"Great for getting started","Todo en una página: quiénes son, qué ofrecen, contacto":"Everything on one page: who you are, what you offer, contact",
+    "Botón de WhatsApp y redes":"WhatsApp button and social links","Consultar":"Ask us",
+    "Página completa":"Full website","Hasta 5 secciones (inicio, servicios, galería, nosotros, contacto)":"Up to 5 sections (home, services, gallery, about, contact)",
+    "Mapa, horarios y formulario":"Map, hours and contact form","La opción más elegida por comercios y profesionales":"The most popular choice for shops and professionals",
+    "Renovamos tu página actual":"We refresh your current site","La dejamos rápida y bien en el celular":"We make it fast and phone-friendly","Mantenemos tu dominio":"You keep your domain",
+    "El dominio y el hosting se pagan aparte y quedan a tu nombre. Te ayudamos a contratarlos.":"Domain and hosting are paid separately and registered in your name. We help you set them up.",
+    "Preguntas frecuentes":"Frequently asked questions",
+    "¿Cuánto tardan en hacer la página?":"How long does it take?",
+    "Depende del tamaño, pero una página de una sección suele estar lista en una o dos semanas desde que tenemos los textos y fotos.":"It depends on the size, but a one-page site is usually ready in one or two weeks once we have your copy and photos.",
+    "¿Tengo que saber algo de tecnología?":"Do I need to know anything technical?",
+    "No. Nos ocupamos de todo lo técnico. Vos solo nos contás de tu negocio y revisás cómo va quedando.":"No. We handle all the technical parts. You just tell us about your business and review how it's coming along.",
+    "¿La página se va a ver bien en el celular?":"Will it look good on phones?",
+    "Sí, siempre. Diseñamos pensando primero en el celular, que es desde donde entra la mayoría de la gente.":"Yes, always. We design for phones first, since that's where most visitors come from.",
+    "¿Qué necesito para arrancar?":"What do I need to get started?",
+    "Tu logo si tenés, algunas fotos de tu negocio o productos, y ganas de contarnos qué hacés. Si no tenés textos, te ayudamos a escribirlos.":"Your logo if you have one, a few photos of your business or products, and a little time to tell us what you do. If you don't have copy, we help you write it.",
+    "¿El dominio queda a mi nombre?":"Will the domain be in my name?",
+    "Sí. El dominio y el hosting son tuyos. Te guiamos para contratarlos y los configuramos por vos.":"Yes. The domain and hosting are yours. We guide you through buying them and set them up for you.",
+    "¿Cómo se paga?":"How does payment work?",
+    "Lo acordamos en el presupuesto. Normalmente es una parte al empezar y el resto al publicar.":"We agree on it in the quote. Usually part up front and the rest at launch.",
+    "¿Charlamos sobre tu página?":"Shall we talk about your website?",
+    "Escribinos y te respondemos con una idea y un presupuesto. Sin compromiso.":"Message us and we'll reply with an idea and a quote. No strings attached.",
+    "Páginas web para negocios · Argentina":"Websites for small businesses · Argentina",
+    "Hola Zapla Studio! Quiero consultar por una página web.":"Hi Zapla Studio! I'd like to ask about a website.",
+    "Hola! Quiero consultar por una página de una sección.":"Hi! I'd like to ask about a one-page website.",
+    "Hola! Quiero consultar por una página completa.":"Hi! I'd like to ask about a full website.",
+    "Hola! Quiero consultar por un rediseño de mi página.":"Hi! I'd like to ask about redesigning my website."
+  };
+  const META = {
+    es:{title:"Zapla Studio · Páginas web para negocios", btn:"EN", aria:"Read in English", wa:"Escribinos por WhatsApp"},
+    en:{title:"Zapla Studio · Websites for small businesses", btn:"ES", aria:"Ver en español", wa:"Message us on WhatsApp"}
+  };
+  let lang = "es";
+  const tr = t => lang === "en" ? (EN[t] || t) : t;
+
   const waText = document.getElementById("waText");
-  if (WHATSAPP) {
+  const setLinks = () => {
     for (const a of document.querySelectorAll("[data-wa]")) {
-      a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(a.dataset.msg || MSG);
+      a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(tr(a.dataset.msg || MSG));
       a.target = "_blank"; a.rel = "noopener";
     }
     const n = WHATSAPP.replace(/^549?(\d{2,4})(\d{4})(\d{4})$/, "+54 9 $1 $2-$3");
     waText.textContent = "WhatsApp: " + n;
-  } else {
-    // Mientras no haya número, los botones llevan al mail
-    for (const a of document.querySelectorAll("[data-wa]")) {
-      a.href = "mailto:zaplastudio@gmail.com?subject=" + encodeURIComponent("Consulta por página web") + "&body=" + encodeURIComponent(a.dataset.msg || MSG);
-    }
-    document.querySelector(".float").style.display = "none";
-    waText.textContent = "Escribinos a zaplastudio@gmail.com o por Instagram @zaplastudio.";
+  };
+
+  // Guarda el texto original en español de cada nodo de texto
+  const nodes = [];
+  const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (walk.nextNode()) {
+    const nd = walk.currentNode, k = nd.nodeValue.trim();
+    if (EN[k]) nodes.push([nd, nd.nodeValue, k]);
   }
+  const setLang = l => {
+    lang = l;
+    for (const [nd, orig, k] of nodes) nd.nodeValue = l === "en" ? orig.replace(k, EN[k]) : orig;
+    const m = META[l], b = document.getElementById("lang");
+    document.documentElement.lang = l === "en" ? "en" : "es-AR";
+    document.title = m.title; b.textContent = m.btn; b.setAttribute("aria-label", m.aria);
+    document.querySelector(".float").setAttribute("aria-label", m.wa);
+    setLinks();
+    try { localStorage.setItem("zapla-lang", l); } catch (e) {}
+  };
+  document.getElementById("lang").addEventListener("click", () => setLang(lang === "es" ? "en" : "es"));
+  let saved = null;
+  try { saved = localStorage.getItem("zapla-lang"); } catch (e) {}
+  setLang(saved === "en" || location.hash === "#en" ? "en" : "es");
 }
 </script>
 </body>
