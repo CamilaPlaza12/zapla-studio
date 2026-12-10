@@ -96,9 +96,9 @@ nav .btn{min-height:44px;padding:0 16px}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
 .stamp{position:absolute;left:4%;bottom:6%;background:var(--crema);color:var(--noche);border-radius:12px;padding:8px 14px;font:600 14px Outfit,sans-serif;box-shadow:0 10px 24px -12px #241b3a88}
 .people .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
-.collage{position:relative;padding:0 0 18% 0}
-.collage .photo:first-child{width:82%;aspect-ratio:4/3}
-.collage .photo+.photo{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:4/3;border:6px solid var(--crema)}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.collage .photo:first-child{grid-column:1/-1;aspect-ratio:16/9}
+.collage .photo+.photo{aspect-ratio:4/3}
 .promise{display:grid;gap:18px;margin-top:26px}
 .promise div{padding-left:18px;border-left:3px solid var(--coral)}
 .promise b{font:600 19px Outfit,sans-serif;display:block}
@@ -356,12 +356,13 @@ footer a{color:var(--crema)}
 <section class="band people" style="padding-top:0">
   <div class="wrap">
     <div class="collage">
-      <div class="photo"><img src="assets/fotos/pasteleria.jpg" alt="Pastelera sonriendo detrás del mostrador de su local" loading="lazy" width="1400" height="933"></div>
+      <div class="photo"><img src="assets/fotos/panaderia-local.jpg" alt="Panadero armando el pan en el obrador de su panadería" loading="lazy" width="1400" height="933"></div>
+      <div class="photo"><img src="assets/fotos/gimnasio.jpg" alt="Entrenador sonriendo mientras acompaña a una alumna en su gimnasio" loading="lazy" width="1400" height="933"></div>
       <div class="photo"><img src="assets/fotos/dietetica.jpg" alt="Dueña de una dietética acomodando frascos en los estantes" loading="lazy" width="1400" height="1050"></div>
     </div>
     <div>
       <h2>Para negocios como el tuyo</h2>
-      <p class="lead" style="margin-top:14px">Panaderías, almacenes, estudios, profesionales y emprendimientos que quieren que más gente los encuentre y les escriba.</p>
+      <p class="lead" style="margin-top:14px">Panaderías, dietéticas, gimnasios, estudios, profesionales y emprendimientos que quieren que más gente los encuentre y les escriba.</p>
       <div class="promise">
         <div><b>Te acompañamos en todo el proceso</b><span>Desde la primera charla hasta que tu página está online, y después también, si necesitás un cambio.</span></div>
         <div><b>Sin tecnicismos</b><span>Te explicamos todo en criollo y vos decidís cada paso.</span></div>
@@ -605,7 +606,7 @@ footer a{color:var(--crema)}
     "Lun":"Mon",
     "Hecha a mano, línea por línea":"Handmade, line by line",
     "Para negocios como el tuyo":"For businesses like yours",
-    "Panaderías, almacenes, estudios, profesionales y emprendimientos que quieren que más gente los encuentre y les escriba.":"Bakeries, corner shops, studios, professionals and small ventures that want more people to find them and get in touch.",
+    "Panaderías, dietéticas, gimnasios, estudios, profesionales y emprendimientos que quieren que más gente los encuentre y les escriba.":"Bakeries, health food stores, gyms, studios, professionals and small ventures that want more people to find them and get in touch.",
     "Hablás con una persona":"You talk to a real person",
     "Siempre la misma, de principio a fin. Nada de bots ni de pasarte de un área a otra.":"The same one, start to finish. No bots, no being passed around.",
     "Sin tecnicismos":"No tech jargon",
