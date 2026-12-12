@@ -234,6 +234,11 @@ nav .btn{min-height:44px;padding:0 16px}
 .price ul{margin:0;padding-left:20px;color:#3d3352;font-size:16px;flex:1}
 .price li{margin:4px 0}
 .price .btn{align-self:flex-start}
+.extra{margin-top:20px;background:var(--crema);border:2px dashed #241b3a33;border-radius:22px;padding:24px 28px;display:flex;gap:20px 32px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.extra>div{flex:1 1 420px}
+.extra .tag{display:inline-block;font:600 12px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--coral2);margin-bottom:6px}
+.extra h3{margin:0 0 6px}
+.extra p{margin:0;color:#3d3352;font-size:16px}
 /* faq */
 .faq{max-width:820px;margin-top:30px}
 details{border-bottom:1px solid #241b3a22;padding:18px 0}
@@ -363,7 +368,7 @@ footer a{color:var(--crema)}
       <h2>Para negocios como el tuyo</h2>
       <p class="lead" style="margin-top:14px">Pymes, panaderías, dietéticas, estudios, profesionales y emprendimientos que quieren que más gente los encuentre y les escriba.</p>
       <div class="promise">
-        <div><b>Te acompañamos en todo el proceso</b><span>Desde la primera charla hasta que tu página está online. Y si más adelante necesitás un cambio, seguimos ahí.</span></div>
+        <div><b>La armamos juntos</b><span>Es un trabajo en equipo: vos conocés tu negocio, nosotros el diseño. Vas viendo la página en cada paso y la ajustamos hasta que te encante.</span></div>
         <div><b>Sin tecnicismos</b><span>Te explicamos todo en criollo y vos decidís cada paso.</span></div>
         <div><b>Precio claro desde el principio</b><span>Antes de arrancar sabés cuánto sale y qué incluye.</span></div>
       </div>
@@ -460,6 +465,10 @@ footer a{color:var(--crema)}
         <ul><li>Renovamos tu página actual</li><li>La dejamos rápida y bien en el celular</li><li>Mantenemos tu dominio</li></ul>
         <a class="btn ghost" data-wa data-msg="Hola! Quiero consultar por un rediseño de mi página." href="#contacto">Consultar</a>
       </article>
+    </div>
+    <div class="extra">
+      <div><span class="tag">Extra opcional</span><h3>Mantenimiento mensual</h3><p>Una vez online, si querés, nos seguimos ocupando: actualizamos textos, fotos y precios, y cuidamos que tu página siga andando bien.</p></div>
+      <a class="btn ghost" data-wa data-msg="Hola! Quiero consultar por el mantenimiento mensual de mi página." href="#contacto">Consultar</a>
     </div>
     <p class="note">El dominio y el hosting se pagan aparte y quedan a tu nombre. Te ayudamos a contratarlos.</p>
   </div>
@@ -595,8 +604,8 @@ footer a{color:var(--crema)}
     "Presupuesto sin cargo":"Free quote",
     "Fuerte y directo: servicios, horarios y un botón grande para pedir turno.":"Bold and direct: services, hours and a big button to book.",
     "Son diseños de muestra hechos por Zapla Studio para mostrar distintos estilos. No son clientes reales.":"These are sample designs made by Zapla Studio to show different styles. They are not real clients.",
-    "Te acompañamos en todo el proceso":"We're with you every step of the way",
-    "Desde la primera charla hasta que tu página está online. Y si más adelante necesitás un cambio, seguimos ahí.":"From the first chat until your site is online. And if you need a change later on, we're still here.",
+    "La armamos juntos":"We build it together",
+    "Es un trabajo en equipo: vos conocés tu negocio, nosotros el diseño. Vas viendo la página en cada paso y la ajustamos hasta que te encante.":"It's teamwork: you know your business, we know design. You see the site at every step and we fine-tune it until you love it.",
     "Zapla Studio es un estudio de diseño y desarrollo web con base en ingeniería en informática.":"Zapla Studio is a web design and development studio grounded in software engineering.",
     "Cada página empieza en papel, pensada para tu negocio, y después se programa a medida. Nada de plantillas genéricas.":"Every site starts on paper, designed for your business, and is then custom-built. No generic templates.",
     "Trabajamos con pocos proyectos a la vez, así cada uno tiene la atención que merece.":"We take on a few projects at a time, so each one gets the attention it deserves.",
@@ -677,7 +686,10 @@ footer a{color:var(--crema)}
     "Hola Zapla Studio! Quiero consultar por una página web.":"Hi Zapla Studio! I'd like to ask about a website.",
     "Hola! Quiero consultar por una página de una sección.":"Hi! I'd like to ask about a one-page website.",
     "Hola! Quiero consultar por una página completa.":"Hi! I'd like to ask about a full website.",
-    "Hola! Quiero consultar por un rediseño de mi página.":"Hi! I'd like to ask about redesigning my website."
+    "Hola! Quiero consultar por un rediseño de mi página.":"Hi! I'd like to ask about redesigning my website.",
+    "Extra opcional":"Optional extra","Mantenimiento mensual":"Monthly maintenance",
+    "Una vez online, si querés, nos seguimos ocupando: actualizamos textos, fotos y precios, y cuidamos que tu página siga andando bien.":"Once you're online, we can keep taking care of it if you want: we update text, photos and prices, and make sure your site keeps running smoothly.",
+    "Hola! Quiero consultar por el mantenimiento mensual de mi página.":"Hi! I'd like to ask about monthly maintenance for my website."
   };
   const META = {
     es:{title:"Zapla Studio · Páginas web para negocios", btn:"EN", aria:"Read in English", wa:"Escribinos por WhatsApp"},
