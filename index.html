@@ -9,8 +9,8 @@
 <meta property="og:title" content="Zapla Studio · Páginas web para negocios">
 <meta property="og:description" content="Páginas web claras y rápidas para pymes y negocios chicos. Desde cero o rediseños, siempre responsivas.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://camilaplaza12.github.io/zapla-studio/">
-<meta property="og:image" content="https://camilaplaza12.github.io/zapla-studio/assets/og.png">
+<meta property="og:url" content="https://zaplastudio.com/">
+<meta property="og:image" content="https://zaplastudio.com/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -255,12 +255,14 @@ summary:focus-visible{outline:3px solid var(--coral2);outline-offset:4px}
 .contact .alt{color:#cfc6de;font-size:15px}
 .contact .alt a{color:var(--coral)}
 @media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
-footer{background:var(--noche);color:#cfc6de;border-top:1px solid #ffffff1a;padding:28px max(5vw,18px);font-size:15px}
+footer{background:var(--noche);color:#cfc6de;border-top:1px solid #ffffff1a;padding:28px max(5vw,18px) 92px;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
 footer img{height:32px;width:auto;display:block}
 footer a{color:var(--crema)}
 .float{position:fixed;right:18px;bottom:18px;z-index:6;width:58px;height:58px;border-radius:50%;background:var(--coral);display:grid;place-items:center;box-shadow:0 10px 24px -8px #241b3a99}
 .float svg{width:30px;height:30px}
+.float{transition:opacity .3s,transform .3s}
+.float.hide{opacity:0;transform:translateY(16px);pointer-events:none}
 @media(max-width:600px){body{font-size:16px}.lead{font-size:17px}.price.star{box-shadow:5px 5px 0 var(--coral)}}
 </style>
 </head>
@@ -292,7 +294,7 @@ footer a{color:var(--crema)}
         <a class="btn wa" data-wa href="#contacto"><svg><use href="#i-wa"/></svg>Escribinos por WhatsApp</a>
         <a class="btn ghost" href="#precios">Ver precios</a>
       </div>
-      <ul><li>Siempre responsiva</li><li>Botón de WhatsApp</li><li>Lista para Google</li></ul>
+      <ul><li>Se adapta a cualquier pantalla</li><li>Botón de WhatsApp</li><li>Lista para Google</li></ul>
     </div>
     <div>
       <div class="scene2">
@@ -333,7 +335,7 @@ footer a{color:var(--crema)}
 <section class="band" id="servicios" style="padding-top:0">
   <div class="wrap">
     <h2>Qué hacemos</h2>
-    <p class="lead" style="margin-top:12px">Dos servicios, bien hechos. Sin plantillas genéricas ni letra chica.</p>
+    <p class="lead" style="margin-top:12px">Servicios bien hechos. Sin plantillas genéricas ni letra chica.</p>
     <div class="grid">
       <article class="card">
         <div class="ico"><svg viewBox="0 0 28 28"><rect x="4" y="6" width="20" height="16" rx="3" fill="none" stroke="#FFF6EE" stroke-width="2.2"/><path d="M4 11h20" stroke="#FF6A4D" stroke-width="2.2"/><path d="M14 14v5M11.5 16.5h5" stroke="#FFF6EE" stroke-width="2.2" stroke-linecap="round"/></svg></div>
@@ -508,11 +510,10 @@ footer a{color:var(--crema)}
   <div class="wrap">
     <img src="assets/zapla-logo-una-tinta-blanco-web.svg" alt="Zapla Studio" width="87" height="32">
     <span>Páginas web para pymes y negocios · Argentina<br><span class="credit">Fotos de Pexels</span></span>
-    <span><a href="mailto:zaplastudio@gmail.com">zaplastudio@gmail.com</a> · <a href="https://www.instagram.com/zaplastudio/" target="_blank" rel="noopener">Instagram</a></span>
   </div>
 </footer>
 
-<a class="float" data-wa href="#contacto" aria-label="Escribinos por WhatsApp" style="color:var(--noche)"><svg><use href="#i-wa"/></svg></a>
+<a class="float hide" data-wa href="#contacto" aria-label="Escribinos por WhatsApp" style="color:var(--noche)"><svg><use href="#i-wa"/></svg></a>
 
 <script>
 {
@@ -631,10 +632,10 @@ footer a{color:var(--crema)}
     "Tu negocio, con una página web que da confianza":"A website that makes your business look trustworthy",
     "En Zapla Studio hacemos páginas web para pymes y negocios chicos: claras, rápidas y lindas en la compu, la tablet y el celular. Vos nos contás qué hacés, nosotros nos ocupamos del resto.":"Zapla Studio builds websites for small businesses: clear, fast and good-looking on desktop, tablet and phone. You tell us what you do, we take care of the rest.",
     "Escribinos por WhatsApp":"Message us on WhatsApp","Ver precios":"See pricing",
-    "Siempre responsiva":"Always responsive","Botón de WhatsApp":"WhatsApp button","Lista para Google":"Ready for Google",
+    "Se adapta a cualquier pantalla":"Fits any screen","Botón de WhatsApp":"WhatsApp button","Lista para Google":"Ready for Google",
     "Tu Negocio":"Your Business","Lo que hacés, contado simple":"What you do, told simply",
     "Horarios, productos y cómo llegar, todo en un lugar.":"Hours, products and directions, all in one place.","Pedí por WhatsApp":"Order on WhatsApp",
-    "Qué hacemos":"What we do","Dos servicios, bien hechos. Sin plantillas genéricas ni letra chica.":"Two services, done well. No generic templates, no fine print.",
+    "Qué hacemos":"What we do","Servicios bien hechos. Sin plantillas genéricas ni letra chica.":"Services done well. No generic templates, no fine print.",
     "Página desde cero":"Website from scratch",
     "Si todavía no tenés página, la armamos completa: diseño, textos, imágenes, dominio y publicación. Te la entregamos andando.":"No website yet? We build the whole thing: design, copy, images, domain and launch. We hand it over up and running.",
     "Rediseño":"Redesign",
@@ -687,7 +688,12 @@ footer a{color:var(--crema)}
     "Hola! Quiero consultar por una página de una sección.":"Hi! I'd like to ask about a one-page website.",
     "Hola! Quiero consultar por una página completa.":"Hi! I'd like to ask about a full website.",
     "Hola! Quiero consultar por un rediseño de mi página.":"Hi! I'd like to ask about redesigning my website.",
-    "Extra opcional":"Optional extra","Mantenimiento mensual":"Monthly maintenance",
+    "Mujer sonriendo mientras trabaja en su notebook":"Woman smiling while working on her laptop",
+    "Panadero armando el pan en el obrador de su panadería":"Baker shaping bread in his bakery",
+    "Dueña de una dietética acomodando frascos en los estantes":"Health food shop owner arranging jars on the shelves",
+    "Dos mujeres en un café charlando sobre una página web frente a una notebook":"Two women at a café talking about a website in front of a laptop",
+    "Manos de mujer con uñas pintadas escribiendo en una notebook":"A woman's hands with painted nails typing on a laptop",
+    "Extra opcional":"Optional extra","Pedí turno":"Book now","Mantenimiento mensual":"Monthly maintenance",
     "Una vez online, si querés, nos seguimos ocupando: actualizamos textos, fotos y precios, y cuidamos que tu página siga andando bien.":"Once you're online, we can keep taking care of it if you want: we update text, photos and prices, and make sure your site keeps running smoothly.",
     "Hola! Quiero consultar por el mantenimiento mensual de mi página.":"Hi! I'd like to ask about monthly maintenance for my website."
   };
@@ -725,10 +731,19 @@ footer a{color:var(--crema)}
     setLinks();
     try { localStorage.setItem("zapla-lang", l); } catch (e) {}
   };
+  // Botón flotante: aparece recién al bajar, así no tapa el ejemplo del inicio
+  const fl = document.querySelector(".float"), hero = document.querySelector(".hero");
+  const onScroll = () => fl.classList.toggle("hide", scrollY < hero.offsetTop + hero.offsetHeight - innerHeight * 0.4);
+  addEventListener("scroll", onScroll, {passive: true}); onScroll();
+  // Textos alternativos de las fotos
+  const alts = [...document.querySelectorAll("img[alt]")].filter(i => EN[i.alt]).map(i => [i, i.alt]);
+  const setAlts = l => { for (const [i, a] of alts) i.alt = l === "en" ? EN[a] : a; };
+  document.getElementById("lang").addEventListener("click", () => setTimeout(() => setAlts(lang)));
   document.getElementById("lang").addEventListener("click", () => setLang(lang === "es" ? "en" : "es"));
   let saved = null;
   try { saved = localStorage.getItem("zapla-lang"); } catch (e) {}
   setLang(saved === "en" || location.hash === "#en" ? "en" : "es");
+  setAlts(lang);
 }
 </script>
 </body>
