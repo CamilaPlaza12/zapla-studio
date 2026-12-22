@@ -226,46 +226,6 @@ nav .btn{min-height:44px;padding:0 16px}
 .n3 span{font:10px Inter,sans-serif;color:#8a6a55;white-space:nowrap}
 @media(max-width:600px){.n1 span{display:none}.ba-view{aspect-ratio:16/12.5}.n2>div{padding:8px 10px}.n2 h4{font-size:14px;margin:4px 0 6px}}
 @media(max-width:600px){.scene2{padding-bottom:42%;padding-top:12%}.ba{width:88%}.chat{max-width:200px;font-size:13px;top:0;left:0}}
-/* ejemplos variados */
-.mk{border-radius:8px;overflow:hidden;aspect-ratio:16/12;display:flex;flex-direction:column;font-family:Outfit,sans-serif}
-.mk .bar{background:#241B3A;padding:6px 8px}
-.mk img{display:block;object-fit:cover;width:100%;height:100%;min-height:0}
-.mk em{font-style:normal;display:inline-block;font-size:11px;font-weight:600;padding:5px 10px;border-radius:20px;white-space:nowrap}
-.mk h4{margin:4px 0 8px;line-height:1.1;font-size:clamp(14px,1.35vw,17px)}
-.mk small{font:500 10px Inter,sans-serif;opacity:.75;display:block}
-.m-top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 12px}
-.m-top b{font-size:14px;white-space:nowrap}
-.m-top .nav{font:10px Inter,sans-serif;opacity:.7;white-space:nowrap}
-.m-hero{flex:1;min-height:0;display:grid;grid-template-columns:1.05fr .95fr;gap:10px;padding:0 12px 10px;align-items:stretch}
-.m-hero>div{display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.m-hero img{border-radius:12px}
-.m-foot{display:flex;justify-content:space-between;gap:8px;padding:7px 12px;font:500 10px Inter,sans-serif;white-space:nowrap}
-.mk-psi{background:#FAF7FC;color:#2E2440}
-.mk-psi .m-top span{font:400 11px Inter,sans-serif;opacity:.65;margin-left:4px}
-.mk-psi em{background:#8C6BB1;color:#fff}
-.mk-psi .m-top em{background:transparent;color:#8C6BB1;box-shadow:inset 0 0 0 1.5px #8C6BB1}
-.mk-psi h4{font-family:Georgia,serif;font-weight:400}
-.m-chips{display:flex;gap:6px;padding:0 12px 10px;flex-wrap:wrap}
-.m-chips span{font:500 10px Inter,sans-serif;background:#EDE5F6;color:#5B3F86;border-radius:20px;padding:4px 10px}
-.mk-psi .m-foot{background:#EDE5F6;color:#5B3F86}
-.mk-yoga{background:#F1F4EE;color:#22362B}
-.mk-yoga .m-top b{font-size:17px;font-weight:400;letter-spacing:1px}
-.mk-yoga h4{font-weight:400}
-.mk-yoga em{background:#7FA88B;color:#fff}
-.mk-yoga img{border-radius:70px 70px 12px 12px}
-.m-sched{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 12px 12px}
-.m-sched div{background:#DCE7DA;border-radius:10px;padding:6px 8px;font:500 11px Inter,sans-serif}
-.m-sched b{display:block;font:600 10px Outfit,sans-serif;color:#4E7A5C}
-.mk-taller{background:#14161B;color:#fff}
-.mk-taller .m-top b{font-size:16px;letter-spacing:1px}.mk-taller .m-top b span{color:#FFC93C}
-.mk-taller em{background:#FFC93C;color:#14161B;border-radius:4px}
-.mk-taller small{color:#FFC93C;opacity:1}
-.mk-taller h4{font-weight:600;letter-spacing:.3px}
-.mk-taller img{border-radius:4px}
-.m-serv{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 12px 10px}
-.m-serv div{background:#22252C;border-radius:6px;padding:6px 8px;font:500 10px Inter,sans-serif;display:flex;align-items:center;gap:6px;white-space:nowrap}
-.m-serv i{width:8px;height:8px;background:#FFC93C;border-radius:2px;flex:none}
-.mk-taller .m-foot{background:#FFC93C;color:#14161B;font-weight:600}
 /* services */
 .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:36px}
 .card{background:var(--lila);border-radius:22px;padding:28px}
@@ -285,12 +245,15 @@ nav .btn{min-height:44px;padding:0 16px}
 .steps h3{font-size:20px;margin-bottom:8px}
 .steps p{color:#cfc6de;font-size:16px}
 /* examples */
-.ex{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin-top:36px}
+.ex{display:grid;gap:44px 36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-top:36px}
 .ex figure{margin:0}
-.ex .frame{background:var(--noche);padding:8px;border-radius:16px}
-.ex figcaption{margin-top:14px}
-.ex figcaption b{font-family:Outfit;font-size:20px;display:block}
-.ex figcaption span{color:var(--gris);font-size:15px}
+.ex figure img{display:block;width:100%;height:auto}
+.ex figcaption{margin-top:6px;padding-left:2%}
+.ex figcaption b{font-family:Outfit;font-size:22px;display:block;line-height:1.25}
+.ex figcaption span{color:var(--gris);font-size:16px}
+.ex figcaption i{display:inline-block;font:600 14px/1 Outfit,sans-serif;border-radius:99px;padding:8px 13px;margin-bottom:10px;background:var(--lila);color:var(--noche)}
+.ex .real i{background:var(--coral)}
+.ex figcaption a{display:inline-block;padding:10px 0;font-weight:500}
 .note{margin-top:22px;font-size:14px;color:var(--gris)}
 /* prices */
 .prices{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));margin-top:36px;align-items:stretch}
@@ -464,39 +427,26 @@ footer a{color:var(--crema)}
 <section class="band" id="ejemplos">
   <div class="wrap">
     <h2>Así pueden verse</h2>
-    <p class="lead" style="margin-top:12px">Algunas ideas de estilo para distintos rubros. Cada página se diseña a medida del negocio.</p>
+    <p class="lead" style="margin-top:12px">Una tienda que ya está vendiendo y tres ideas para otros rubros. Cada página se diseña a medida del negocio.</p>
     <div class="ex">
-      <figure>
-        <div class="frame"><div class="mk mk-psi">
-          <div class="bar"><i></i><i></i><i></i><span>sofiarios.zaplastudio.com</span></div>
-          <div class="m-top"><b>Sofía Ríos <span>Psicóloga</span></b><em>Turnos</em></div>
-          <div class="m-hero"><div><small>Terapia online y presencial</small><h4>Un espacio para hablar y sentirte mejor</h4><em>Pedí tu primer turno</em></div><img src="assets/fotos/ej-psico.jpg" alt="" loading="lazy"></div>
-          <div class="m-chips"><span>Ansiedad</span><span>Vínculos</span><span>Adolescentes</span></div>
-          <div class="m-foot"><span>Palermo, CABA</span><span>Lun a Vie · 9 a 20 h</span></div>
-        </div></div>
-        <figcaption><b>Psicóloga</b><span>Sobria y cálida: genera confianza y lleva directo a pedir turno.</span></figcaption>
+      <figure class="real">
+        <img src="assets/ejemplos/entre-hilos.webp" alt="Tienda online de Entre Hilos en la compu y en el celular" width="1212" height="1104" loading="lazy">
+        <figcaption><i>Caso real</i><b>Entre Hilos, tienda online</b><span>Prendas bordadas a mano, con catálogo, carrito y envíos a todo el país.</span><br><a href="https://entrehilos.zaplastudio.com" target="_blank" rel="noopener">Visitar la tienda</a></figcaption>
       </figure>
       <figure>
-        <div class="frame"><div class="mk mk-yoga">
-          <div class="bar"><i></i><i></i><i></i><span>prana.zaplastudio.com</span></div>
-          <div class="m-top"><b>prana</b><span class="nav">Clases · Horarios · Contacto</span></div>
-          <div class="m-hero"><div><small>Yoga para todos los niveles</small><h4>Respirá. Movete. Volvé a vos.</h4><em>Reservá tu clase</em></div><img src="assets/fotos/ej-yoga.jpg" alt="" loading="lazy"></div>
-          <div class="m-sched"><div><b>Lun 19:00</b>Hatha</div><div><b>Mié 18:30</b>Vinyasa</div><div><b>Sáb 10:00</b>Yoga suave</div></div>
-        </div></div>
-        <figcaption><b>Estudio de yoga</b><span>Calma y mucho aire, con la grilla de horarios para reservar.</span></figcaption>
+        <img src="assets/ejemplos/psicologa-es.webp" data-es="assets/ejemplos/psicologa-es.webp" data-en="assets/ejemplos/psicologa-en.webp" alt="Diseño de muestra para una psicóloga, en la compu y en el celular" width="1212" height="1104" loading="lazy">
+        <figcaption><i>Diseño de muestra</i><b>Psicóloga</b><span>Arranca por lo que le pasa al paciente y termina en un turno.</span></figcaption>
       </figure>
       <figure>
-        <div class="frame"><div class="mk mk-taller">
-          <div class="bar"><i></i><i></i><i></i><span>ruta3.zaplastudio.com</span></div>
-          <div class="m-top"><b>RUTA<span>3</span></b><em>Pedí turno</em></div>
-          <div class="m-hero"><div><small>Mecánica general</small><h4>TU AUTO, EN BUENAS MANOS</h4><em>Presupuesto sin cargo</em></div><img src="assets/fotos/ej-taller.jpg" alt="" loading="lazy"></div>
-          <div class="m-serv"><div><i></i>Service</div><div><i></i>Frenos</div><div><i></i>Tren delantero</div></div>
-          <div class="m-foot"><span>Lun a Vie 8 a 18 h</span><span>Ruta 3, km 45</span></div>
-        </div></div>
-        <figcaption><b>Taller mecánico</b><span>Fuerte y directo: servicios a la vista y un botón grande para pedir turno.</span></figcaption>
+        <img src="assets/ejemplos/yoga-es.webp" data-es="assets/ejemplos/yoga-es.webp" data-en="assets/ejemplos/yoga-en.webp" alt="Diseño de muestra para un estudio de yoga, en la compu y en el celular" width="1212" height="1104" loading="lazy">
+        <figcaption><i>Diseño de muestra</i><b>Estudio de yoga</b><span>Los horarios siguen al sol: ves la próxima clase y guardás tu lugar.</span></figcaption>
+      </figure>
+      <figure>
+        <img src="assets/ejemplos/taller-es.webp" data-es="assets/ejemplos/taller-es.webp" data-en="assets/ejemplos/taller-en.webp" alt="Diseño de muestra para un taller mecánico, en la compu y en el celular" width="1212" height="1104" loading="lazy">
+        <figcaption><i>Diseño de muestra</i><b>Taller mecánico</b><span>Como un cartel de ruta: cuánto tarda cada arreglo y por dónde va tu auto.</span></figcaption>
       </figure>
     </div>
-    <p class="note">Son diseños de muestra hechos por Zapla Studio para mostrar distintos estilos. No son clientes reales.</p>
+    <p class="note">Entre Hilos es una clienta real. Los otros tres son diseños de muestra hechos por Zapla Studio.</p>
   </div>
 </section>
 
@@ -721,6 +671,20 @@ footer a{color:var(--crema)}
     "Ajustamos":"We adjust","Hacemos los cambios que nos pidas y dejamos todo listo: textos, fotos y botones.":"We make the changes you ask for and get everything ready: copy, photos and buttons.",
     "Publicamos":"We launch","Ponemos tu página online con tu dominio, configuramos todo y te explicamos cómo seguir.":"We put your site online with your domain, set everything up and show you what comes next.",
     "Así pueden verse":"What they can look like",
+    "Una tienda que ya está vendiendo y tres ideas para otros rubros. Cada página se diseña a medida del negocio.":"One store that's already selling and three ideas for other kinds of business. Every site is designed to fit the business.",
+    "Caso real":"Real client",
+    "Diseño de muestra":"Sample design",
+    "Entre Hilos, tienda online":"Entre Hilos, online store",
+    "Prendas bordadas a mano, con catálogo, carrito y envíos a todo el país.":"Hand-embroidered clothing, with a catalog, cart and shipping across Argentina.",
+    "Visitar la tienda":"Visit the store",
+    "Arranca por lo que le pasa al paciente y termina en un turno.":"It starts with what the patient is going through and ends with a booking.",
+    "Los horarios siguen al sol: ves la próxima clase y guardás tu lugar.":"The schedule follows the sun: see the next class and save your spot.",
+    "Como un cartel de ruta: cuánto tarda cada arreglo y por dónde va tu auto.":"Like a road sign: how long each repair takes and where your car is at.",
+    "Entre Hilos es una clienta real. Los otros tres son diseños de muestra hechos por Zapla Studio.":"Entre Hilos is a real client. The other three are sample designs by Zapla Studio.",
+    "Tienda online de Entre Hilos en la compu y en el celular":"Entre Hilos online store on desktop and phone",
+    "Diseño de muestra para una psicóloga, en la compu y en el celular":"Sample design for a psychologist, on desktop and phone",
+    "Diseño de muestra para un estudio de yoga, en la compu y en el celular":"Sample design for a yoga studio, on desktop and phone",
+    "Diseño de muestra para un taller mecánico, en la compu y en el celular":"Sample design for a car repair shop, on desktop and phone",
     "Algunas ideas de estilo para distintos rubros. Cada página se diseña a medida del negocio.":"Some style ideas for different kinds of business. Every site is designed to fit the business.",
     "Son diseños de muestra hechos por Zapla Studio para mostrar el estilo. No son clientes reales.":"These are sample designs made by Zapla Studio to show our style. They are not real clients.",
     "Panadería de barrio":"Neighborhood bakery","Productos del día, horarios y pedidos por WhatsApp.":"Daily products, hours and WhatsApp orders.",
@@ -797,6 +761,7 @@ footer a{color:var(--crema)}
     document.documentElement.lang = l === "en" ? "en" : "es-AR";
     document.title = m.title; b.textContent = m.btn; b.setAttribute("aria-label", m.aria);
     document.querySelector(".float").setAttribute("aria-label", m.wa);
+    for (const i of document.querySelectorAll("img[data-en]")) i.src = i.dataset[l];
     setLinks();
     try { localStorage.setItem("zapla-lang", l); } catch (e) {}
   };
