@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Propuesta para La Playita | Zapla Studio</title>
+<meta name="claude:search" content="Propuesta de diseño de Zapla Studio para la escuela náutica La Playita, en San Isidro. Se elige cuánto viento hay y una vela cruza la pantalla para mostrar qué deporte conviene. Incluye disciplinas, cursos, servicios y una reserva de prueba.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Propuesta de página de Zapla Studio para la Escuela Náutica La Playita, San Isidro.">
+<meta property="og:title" content="Una página para La Playita">
+<meta property="og:description" content="Muestra de diseño de Zapla Studio">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zaplastudio.com/propuestas/la-playita/">
+<meta property="og:image" content="https://zaplastudio.com/propuestas/la-playita/og.jpg">
+<meta name="theme-color" content="#14201f">
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:block}
+:root{color-scheme:light;--hondo:#14201f;--arena:#dcd5c6;--claro:#f3f0e8;--vela:#d9e225;--borde:max(5vw,20px);--sale:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{background:var(--hondo);scroll-behavior:smooth}
+html:has(dialog[open]){overflow:hidden}
+body{margin:0;background:var(--claro);color:var(--hondo);font:430 17px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1,h2,.marca,#que li>button{font-stretch:122%;font-weight:800;line-height:1;letter-spacing:-.025em}
+h1,h2{text-wrap:balance}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--vela);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:6px;background:var(--hondo);color:#fff;font-weight:650;font-size:18px;text-decoration:none;transition:background .2s,transform .25s var(--sale)}
+.btn:hover{background:#2c403e}.btn:active{transform:scale(.97)}
+
+/* portada */
+#portada{position:relative;height:calc(100vh - 92px);height:calc(100svh - 92px);min-height:540px;overflow:hidden;background:var(--hondo);color:#fff}
+.foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;visibility:hidden}
+.foto.va{visibility:visible;z-index:1}.foto.llega{visibility:visible;z-index:2}
+#f-calma{object-position:56% 50%}#f-brisa{object-position:64% 50%}#f-viento{object-position:74% 50%}
+#sombra{position:absolute;z-index:3;inset:0;background:linear-gradient(rgba(12,20,20,.6),transparent 24%),linear-gradient(transparent 38%,rgba(12,20,20,.5) 64%,rgba(12,20,20,.86))}
+#vela{position:absolute;z-index:6;top:-4%;height:108%;width:max(62vw,64vh);left:0;visibility:hidden;will-change:transform}
+nav{position:absolute;z-index:5;top:16px;left:var(--borde);right:var(--borde);display:flex;align-items:center;gap:28px}
+.marca{margin-right:auto;text-decoration:none;font-size:clamp(21px,2vw,29px);line-height:1.02}
+.marca img{display:block;width:clamp(178px,24vw,330px);height:auto}
+nav a:not(.marca){white-space:nowrap;font-weight:600;text-decoration:none;padding:11px 0}nav a:not(.marca):hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+#dice{position:absolute;z-index:4;left:var(--borde);right:var(--borde);bottom:clamp(20px,3.4vw,44px)}
+#texto{transition:opacity .3s,transform .6s var(--sale)}
+.cambia #texto{opacity:0;transform:translateX(34px)}
+h1{font-size:clamp(40px,min(6.3vw,12svh),104px);max-width:12.5em}
+#texto p{font-size:clamp(17px,1.5vw,21px);margin-top:16px;max-width:46ch}
+#rio{margin-top:22px}
+#rio>span{display:block;font-weight:600;margin-bottom:9px}
+#niveles{display:inline-flex;gap:4px;padding:5px;border-radius:10px;background:rgba(12,20,20,.72)}
+#niveles button{min-height:50px;padding:0 20px;border-radius:6px;font-weight:650;display:flex;align-items:center;justify-content:center;gap:10px;transition:background .25s,color .25s}
+#niveles svg{width:26px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+#niveles button:hover{background:rgba(255,255,255,.14)}
+#niveles button[aria-pressed=true]{background:var(--vela);color:var(--hondo)}
+
+/* dos botones iguales */
+#acciones{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px var(--borde);background:var(--hondo);color:#fff}
+#acciones>*{min-height:60px;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:6px;box-shadow:inset 0 0 0 2px #fff;font-size:18px;font-weight:650;line-height:1.15;text-decoration:none;padding:0 12px;transition:background .2s,color .2s,transform .25s var(--sale)}
+#acciones>*:active{background:#fff;color:var(--hondo);transform:scale(.98)}
+@media(hover:hover){#acciones>*:hover{background:#fff;color:var(--hondo)}}
+#datos{background:var(--vela);padding:22px var(--borde);display:flex;flex-wrap:wrap;align-items:center;gap:14px clamp(32px,6vw,90px)}
+#datos b{display:block;font-size:19px}#datos a{margin-left:auto;font-weight:650;padding:12px 0;text-underline-offset:6px;text-decoration-thickness:2px}
+
+/* disciplinas */
+#deportes{padding:clamp(56px,8vw,120px) var(--borde);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,80px);align-items:center}
+h2{font-size:clamp(34px,4.3vw,66px)}
+#que{list-style:none;margin:clamp(22px,3vw,40px) 0 0;padding:0}
+#que li>button{display:block;width:100%;text-align:left;font-size:clamp(25px,2.75vw,42px);padding:9px 0;color:#756f62;transition:color .2s,transform .4s var(--sale)}
+#que li>button:hover{color:var(--hondo)}
+#que svg{display:none}#pie b{display:block;font-size:clamp(24px,2vw,32px);font-stretch:115%;font-weight:780;line-height:1.1;letter-spacing:-.015em;margin-bottom:6px}
+#que li>button[aria-expanded=true]{color:var(--hondo);transform:translateX(14px)}
+#ver{position:relative;aspect-ratio:1/1.02;border-radius:10px;overflow:hidden;background:var(--hondo);color:#fff}
+#ver img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#ver::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 48%,rgba(12,20,20,.88))}
+#pie{position:absolute;z-index:3;left:0;right:0;bottom:0;padding:clamp(20px,2.4vw,34px);display:flex;gap:18px;align-items:end;justify-content:space-between}
+#pie p{font-size:19px;line-height:1.4;max-width:30ch}
+#pie .btn{background:var(--vela);color:var(--hondo);flex:none}#pie .btn:hover{background:#fff}
+
+/* cursos */
+#cursos{background:var(--arena);padding:clamp(56px,8vw,120px) var(--borde)}
+#cursos>p{font-size:19px;max-width:56ch;margin-top:18px}
+#tres{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(12px,1.4vw,20px);margin-top:clamp(28px,4vw,52px)}
+#tres article{background:var(--claro);border-radius:10px;padding:clamp(24px,2.8vw,42px);display:flex;flex-direction:column}
+#tres h3{font-size:clamp(25px,2.3vw,34px);font-stretch:115%;font-weight:780;letter-spacing:-.015em;line-height:1.1}
+#tres p{margin-top:12px;max-width:44ch}
+#tres .btn{margin-top:auto;align-self:start}
+#bautismo{grid-row:span 2;background:var(--hondo)!important;color:#fff}
+#bautismo .btn{background:var(--vela);color:var(--hondo)}#bautismo .btn:hover{background:#fff}
+#horas{display:grid;grid-template-columns:1.7fr 1fr;gap:6px;margin:clamp(28px,4vw,56px) 0 clamp(30px,4vw,56px)}
+#horas div{border-radius:6px;padding:16px 18px;min-height:clamp(120px,13vw,190px);display:flex;flex-direction:column;justify-content:space-between;font-weight:600;line-height:1.25}
+#horas b{white-space:nowrap;font-size:clamp(38px,4.4vw,68px);font-stretch:122%;font-weight:800;line-height:1;letter-spacing:-.03em}
+#horas div:first-child{background:#b9a57f;color:var(--hondo)}#horas div:last-child{background:#5f8f94;color:#08110f}
+#tres article:not(#bautismo) .btn{margin-top:26px;background:none;color:var(--hondo);box-shadow:inset 0 0 0 2px var(--hondo)}#tres article:not(#bautismo) .btn:hover{background:var(--hondo);color:#fff}
+
+/* la base */
+#base{color:#fff;background:var(--hondo);padding:clamp(56px,8vw,120px) var(--borde) clamp(48px,6vw,90px)}
+#fotos{display:grid;grid-template-columns:2.06fr 1fr;grid-template-rows:1fr 1fr;gap:clamp(8px,.9vw,14px);margin-top:clamp(26px,3.4vw,48px)}
+#fotos img{display:block;width:100%;height:100%;object-fit:cover;border-radius:10px;aspect-ratio:5/3}#fotos img:first-child{grid-row:span 2}
+#base ul{list-style:none;margin:clamp(26px,3.4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,64px)}
+#base li b{display:block;font-size:21px;margin-bottom:4px}#base li{color:#d5dbd7;max-width:36ch}#base b{color:#fff}
+
+#contacto{background:var(--vela);padding:clamp(48px,7vw,100px) var(--borde);display:flex;flex-wrap:wrap;gap:28px 60px;align-items:end;justify-content:space-between}
+#contacto p{margin-top:16px;font-size:19px}
+#contacto div:last-child{display:flex;flex-wrap:wrap;gap:12px}
+#nota{color:#c5ccc8;padding:18px var(--borde);font-size:15px;background:var(--hondo)}
+
+/* reserva */
+dialog{border:0;padding:0;margin:auto;color:var(--hondo);background:var(--claro);overflow:hidden auto;overscroll-behavior:contain;width:min(450px,100vw - 20px);max-width:none;max-height:calc(100dvh - 20px);border-radius:14px}
+dialog::backdrop{background:rgba(12,20,20,.78)}
+dialog[open]{animation:sube .45s var(--sale)}@keyframes sube{from{transform:translateY(60px);opacity:0}}
+.cab{display:flex;align-items:center;padding:14px 14px 4px 24px}.cab h2{font-size:27px;margin-right:auto;outline:0}
+.x{width:46px;height:46px;border-radius:6px;display:grid;place-items:center;flex:none}.x:hover:not(:disabled){background:var(--arena)}.x:disabled{opacity:.25;cursor:default}
+.x svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+dialog form,#listo{padding:4px 24px 24px}
+label{display:block;font-weight:650}
+select{display:block;width:100%;min-height:50px;margin-top:6px;border:0;border-radius:6px;background:var(--arena);color:inherit;font:600 17px Archivo,sans-serif;padding:0 14px}
+.mes{display:flex;align-items:center;font-weight:700;font-size:18px;margin:10px -10px 0 0}.mes span{margin-right:auto}
+#dias{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
+#dias i{font-style:normal;font-size:14px;color:#6a6456;padding:2px 0 4px}
+#dias button{height:40px;border-radius:6px;font-weight:600}#dias button:hover:not(:disabled){background:var(--arena)}#dias button:disabled{color:#a39c8c;font-weight:400;cursor:default}
+#turnos{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0 8px}
+#turnos button{min-height:46px;border-radius:6px;background:var(--arena);font-weight:650}#turnos button:disabled{color:#8b8474;cursor:default}
+#dias button[aria-pressed=true],#turnos button[aria-pressed=true]{background:var(--hondo);color:#fff}
+.gente{display:flex;align-items:center;font-weight:650;margin-right:-10px}.gente span{margin-right:auto}.gente output{min-width:30px;text-align:center;font-size:20px;font-weight:700}
+dialog .btn{width:100%;margin-top:12px}dialog .btn:disabled{background:#cfc8b8;color:#5d5749;cursor:default}
+#listo{outline:0;padding-top:12px}#listo b{display:block;font-size:22px;line-height:1.3}#listo p{margin-top:12px}
+
+/* en compu los botones van sobre la portada */
+@media(min-width:861px){
+ #portada{height:calc(100vh - 88px);height:calc(100svh - 88px)}
+ #dice{padding-right:0}
+ #rio{display:flex;align-items:center;gap:18px}#rio>span{margin:0}
+ #acciones{position:relative;z-index:4;width:max-content;height:0;padding:0;margin-left:auto;margin-right:var(--borde);background:none;top:calc((clamp(20px,3.4vw,44px) + 60px)*-1);align-items:start}
+ #acciones>*{padding:0 26px;background:rgba(12,20,20,.55)}
+}
+@media(max-width:860px){
+ .foto{height:80%}#sombra{background:linear-gradient(rgba(12,20,20,.55),transparent 22%),linear-gradient(transparent 34%,rgba(20,32,31,.55) 56%,var(--hondo) 79%)}#f-viento{object-position:78% 50%}
+ .marca img{width:min(46vw,300px)}nav{gap:14px;top:12px}nav a:not(.marca){font-size:16px}
+ h1{font-size:clamp(34px,min(10vw,6.4svh),62px)}#texto p{margin-top:12px}
+ #texto{min-height:9.4em;display:flex;flex-direction:column;justify-content:end}
+ #niveles{display:flex}#niveles button{flex:1;flex-direction:column;gap:4px;padding:9px 4px;line-height:1.1}
+ #datos{display:grid}#datos a{margin:0}
+ #deportes{display:block}#ver{aspect-ratio:1/1.06;margin:4px 0 18px}#pie b{display:none}#ver::after{background:linear-gradient(transparent 30%,rgba(12,20,20,.78) 62%,rgba(12,20,20,.94))}
+ #horas{grid-template-columns:1.25fr 1fr}
+ #que li{border-top:1px solid #cfc8b8}#que li:last-child{border-bottom:1px solid #cfc8b8}
+ #que li>button[aria-expanded=true]{transform:none}
+ #que svg{display:block;flex:none;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;transition:rotate .35s var(--sale)}#que [aria-expanded=true] svg{rotate:180deg}
+ #que li>button{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding:8px 0;font-size:min(6.5vw,36px);color:var(--hondo)}
+ #pie{display:grid}
+ #tres{grid-template-columns:1fr}
+ #base ul{grid-template-columns:1fr;gap:20px}#fotos{grid-template-columns:1fr 1fr;grid-template-rows:auto auto}#fotos img:first-child{grid-row:auto;grid-column:span 2}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<main>
+<section id="portada">
+ <img class="foto" id="f-calma" src="calma.webp" alt="Una persona en canoa sobre un río planchado, al amanecer">
+ <img class="foto va" id="f-brisa" src="brisa.webp" alt="Windsurf con vela amarilla sobre un río picado">
+ <img class="foto" id="f-viento" src="viento.webp" alt="Kitesurf a toda velocidad sobre el agua plateada">
+ <div id="sombra"></div>
+ <svg id="vela" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M55 0C38 18 14 48 6 78L10 96 88 100C99 72 90 30 70 0Z" fill="#d9e225"/>
+  <path d="M51 6C40 22 25 44 18 64L74 60C79 40 74 20 66 6Z" fill="#f4f3df"/>
+  <path d="M17 68 73 64 70 82 14 84Z" fill="#aeb80f"/>
+  <g fill="none" stroke="#14201f" vector-effect="non-scaling-stroke" stroke-linecap="round"><path d="M70 0C90 30 99 72 88 100" stroke-width="2.2"/><g stroke-width=".7"><path d="M44 14 78 14M31 32 87 28M19 51 92 46M10 70 95 64M8 88 94 84"/></g></g>
+ </svg>
+ <nav><a class="marca" href="#portada"><img src="logo.png" width="408" height="54" alt="Escuela La Playita, deportes náuticos"></a><a href="#deportes">Deportes</a><a href="#base">La base</a></nav>
+ <div id="dice">
+  <div id="texto" aria-live="polite"><h1></h1><p></p></div>
+  <div id="rio"><span id="r-l">¿Cómo está el río hoy?</span>
+   <div id="niveles" role="group" aria-labelledby="r-l">
+    <button data-v="calma"><svg viewBox="0 0 26 18" aria-hidden="true"><path d="M2 9h22"/></svg>Planchado</button>
+    <button data-v="brisa"><svg viewBox="0 0 26 18" aria-hidden="true"><path d="M2 10q5.5-6 11 0t11 0"/></svg>Con brisa</button>
+    <button data-v="viento"><svg viewBox="0 0 26 18" aria-hidden="true"><path d="M2 6q5.500-7 11 0t11 0M2 14q5.500-7 11 0t11 0"/></svg>Con viento</button>
+   </div></div>
+ </div>
+</section>
+<section id="acciones" aria-label="Cursos y reservas"><a href="#cursos">Ver los cursos</a><button data-reserva="">Reservar clase</button></section>
+<section id="datos">
+ <p><b>Todos los días de 10 a 19</b>Clases individuales o en grupo</p>
+ <p><b>Gaetán Gutiérrez 1400</b>San Isidro, en la playita del CASI</p>
+ <a href="https://www.google.com/maps/search/?api=1&query=Escuela+Nautica+La+Playita+Gaetan+Gutierrez+1400+San+Isidro" target="_blank" rel="noopener">Cómo llegar</a>
+</section>
+
+<section id="deportes">
+ <div><h2>Elegí cómo meterte al agua</h2><ul id="que"></ul></div>
+ <div id="ver"><img alt=""><div id="pie"><p aria-live="polite"><b></b><span></span></p><button class="btn">Reservar</button></div></div>
+</section>
+
+<section id="cursos">
+ <h2>De la arena al agua</h2>
+ <p>Para adultos, adolescentes y chicos. Las clases se toman en San Isidro, en los viajes o combinando las dos.</p>
+ <div id="tres">
+  <article id="bautismo"><h3>Fin de semana de bautismo</h3><p>Para saber si este es tu deporte, sin gastar de más. Primero en tierra y después en el río.</p>
+   <div id="horas"><div><b>2 h</b>en tierra</div><div><b>1 h</b>en el agua</div></div>
+   <button class="btn" data-reserva="Bautismo">Reservar el bautismo</button></article>
+  <article><h3>Curso para principiantes</h3><p>Aprendés a manejar el barrilete y te subís a la tabla. Después seguís con prácticas supervisadas.</p><button class="btn" data-reserva="Principiantes">Reservar</button></article>
+  <article><h3>Curso para avanzados</h3><p>Para dominar el deporte con seguridad y confianza, en San Isidro o donde haya viento.</p><button class="btn" data-reserva="Avanzados">Reservar</button></article>
+ </div>
+</section>
+
+<section id="base">
+ <h2>Una base propia, a metros del río</h2>
+ <div id="fotos"><img src="base1.webp" alt="La base de La Playita desde arriba: la casita amarilla, las tablas y el pasto"><img src="base2.webp" alt="Un instructor enseña a manejar la barra del kite"><img src="base3.webp" alt="La camioneta y las tablas frente a la casita de la escuela"></div>
+ <ul>
+  <li><b>Guardería</b>Para tu equipo de windsurf, SUP, kayak o kite.</li>
+  <li><b>Gomón de rescate</b>Para acompañarte cuando estás en el agua.</li>
+  <li><b>Vestuarios y estacionamiento</b>Llegás, te cambiás y salís.</li>
+  <li><b>Viajes en grupo</b>Si acá no hay viento, a buscarlo: lagunas, costa atlántica, Brasil y Caribe.</li>
+  <li><b>Compra y venta</b>Equipos nuevos y usados, y shop de kite.</li>
+  <li><b>Reparaciones</b>Para que tu equipo vuelva al agua.</li>
+ </ul>
+</section>
+<section id="contacto">
+ <div><h2>¿Salimos al río?</h2><p>WhatsApp 11 5165-8178<br>info@laplayita.com.ar</p></div>
+ <div><button class="btn" data-reserva="">Reservar una clase</button><a class="btn" href="https://wa.me/5491151658178" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
+</section>
+</main>
+<p id="nota">Página de muestra hecha por Zapla Studio para La Playita. El logo y las fotos de la base son de su página actual, y las de los deportes, de su Instagram. Las de la portada, kayak y windsurf son de ejemplo, del banco Pexels.</p>
+
+<dialog id="reserva" aria-labelledby="r-t">
+ <div class="cab"><h2 id="r-t" tabindex="-1" autofocus></h2><button class="x" data-cierra aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+ <form>
+  <label>¿Qué querés hacer?<select id="dep"></select></label>
+  <div class="mes"><span id="mes"></span><button type="button" class="x" id="antes" aria-label="Mes anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="x" id="despues" aria-label="Mes siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  <div id="dias"></div>
+  <div id="turnos" role="group" aria-label="Horario"></div>
+  <div class="gente"><span>Personas</span><button type="button" class="x" id="menos" aria-label="Una persona menos"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><output id="cuantos"></output><button type="button" class="x" id="mas" aria-label="Una persona más"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button></div>
+  <button class="btn" id="confirma"></button>
+ </form>
+ <div id="listo" tabindex="-1"><b></b><p>Es una reserva de prueba: no se envió nada. En la página final, el aviso le llega a la escuela.</p><button class="btn" data-cierra>Cerrar</button></div>
+</dialog>
+
+<script>
+{
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const HOY=new Date().toLocaleDateString('en-CA',{timeZone:'America/Argentina/Buenos_Aires'});
+
+// --- el viento elige el deporte
+const TXT={calma:['Sin viento, salimos a remar','Kayak, SUP y canoa polinesia, con el río quieto.'],
+ brisa:['Con brisa, armamos la vela','Windsurf y wing foil, para empezar o para mejorar.'],
+ viento:['Con viento, se vuela','Kitesurf y kite foil, con gomón de rescate.']};
+let nivel='brisa',ocupado=false;
+const vela=$('#vela'),marca=v=>$$('#niveles button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
+const escribe=v=>[$('h1').textContent,$('#texto p').textContent]=TXT[v];
+marca(nivel);escribe(nivel);
+// la vela cruza de izquierda a derecha y deja atrás la foto nueva; el corte queda siempre tapado por la vela
+function cruza(img,desde,ms){return new Promise(r=>{const W=$('#portada').clientWidth,V=vela.clientWidth;let t0;vela.style.visibility='visible';
+ const paso=t=>{t0??=t;const k=Math.min(1,(t-t0)/ms),e=desde?1-Math.pow(1-k,2.2):k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2,x=-V+(W+V)*(desde+(1-desde)*e);
+  vela.style.transform=`translateX(${x}px)`;
+  if(img)img.style.clipPath=`polygon(0 0,${x+V*.62}px 0,${x+V*.5}px 100%,0 100%)`;
+  k<1?requestAnimationFrame(paso):(vela.style.visibility='hidden',r())};requestAnimationFrame(paso)})}
+$('#niveles').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;if(v===nivel||ocupado)return;
+ const vieja=$('#f-'+nivel),nueva=$('#f-'+v);nivel=v;marca(v);
+ if(quieto){vieja.classList.remove('va');nueva.classList.add('va');return escribe(v)}
+ ocupado=true;$('#portada').classList.add('cambia');nueva.style.clipPath='inset(0 100% 0 0)';nueva.classList.add('llega');await nueva.decode().catch(()=>{});
+ setTimeout(()=>{escribe(v);$('#portada').classList.remove('cambia')},620);
+ await cruza(nueva,0,1050);vieja.classList.remove('va');nueva.classList.add('va');nueva.classList.remove('llega');nueva.style.clipPath='';ocupado=false};
+// al entrar, la vela ya está pasando
+if(!quieto){ocupado=true;$('#portada').classList.add('cambia');setTimeout(()=>$('#portada').classList.remove('cambia'),380);cruza(null,.48,1000).then(()=>ocupado=false)}
+
+// --- disciplinas
+const D=[['Kitesurf y kite foil','kite.webp','El barrilete tira y la tabla vuela. Pide viento firme.'],
+ ['Wing foil','wing.webp','Un ala en las manos y la tabla por encima del agua.'],
+ ['Wakefoil','wakefoil.webp','La tabla se despega del agua, sin depender del viento.'],
+ ['Windsurf','windsurf.webp','La clásica: tabla, vela y a sentir la brisa.'],
+ ['SUP','sup.webp','Parado sobre la tabla, a tu ritmo. Ideal con el río quieto.'],
+ ['Kayak','kayak.webp','Para salir solo o en grupo.'],
+ ['Canoa polinesia','canoa.webp','Todos reman juntos, en la misma canoa.'],
+ ['Colonia de verano','chicos.webp','A la mañana, primaria, con almuerzo. A la tarde, secundaria.']];
+let cual=0;
+$('#que').innerHTML=D.map((d,i)=>`<li><button data-i="${i}" aria-controls="ver">${d[0]}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button></li>`).join('');
+D.forEach(d=>{new Image().src=d[1]});
+const celu=matchMedia('(max-width:860px)'),caja=$('#ver');
+// en el celu la foto vive adentro del deporte elegido; en la compu, al costado de la lista
+function ubica(){celu.matches?$$('#que li')[cual].append(caja):$('#deportes').append(caja)}
+celu.addEventListener('change',ubica);
+function muestra(i,anima){cual=i;const ims=$$('#ver img'),im=ims.at(-1);$$('#que li>button').forEach((b,j)=>b.setAttribute('aria-expanded',j===i));$('#pie b').textContent=D[i][0];$('#pie span').textContent=D[i][2];
+ if(!anima||quieto){im.src=D[i][1];im.alt=D[i][0];return}
+ const n=im.cloneNode();n.src=D[i][1];n.alt=D[i][0];im.after(n);
+ n.animate(celu.matches?[{opacity:0,scale:1.06},{opacity:1,scale:1}]:[{clipPath:'polygon(0 0,-20% 0,-40% 100%,0 100%)'},{clipPath:'polygon(0 0,140% 0,120% 100%,0 100%)'}],{duration:celu.matches?420:560,easing:'cubic-bezier(.2,.7,.2,1)'}).finished.then(()=>ims.forEach(x=>x.remove()))}
+muestra(1);ubica();
+function elige(b){const i=+b.dataset.i;if(i===cual)return;const y=b.getBoundingClientRect().top;muestra(i,true);
+ if(!celu.matches)return;ubica();
+ // el nombre tocado se queda donde está el dedo y la foto se abre abajo
+ scrollBy({top:b.getBoundingClientRect().top-y,behavior:'instant'});
+ const falta=caja.getBoundingClientRect().bottom+16-innerHeight;if(falta>0)scrollBy({top:Math.min(falta,b.getBoundingClientRect().top-12),behavior:quieto?'auto':'smooth'})}
+$('#que').onclick=e=>{const b=e.target.closest('button[data-i]');if(b)elige(b)};
+if(matchMedia('(hover:hover)').matches)$('#que').addEventListener('pointerover',e=>{const b=e.target.closest('button[data-i]');if(b&&!celu.matches)elige(b)});
+$('#pie .btn').onclick=()=>abre(D[cual][0]);
+
+// --- reserva de muestra: no envía nada
+const OPC=['Bautismo','Principiantes','Avanzados',...D.map(d=>d[0])],TURNOS=['10:00','12:00','15:00','17:00'],[ANIO,MES]=HOY.split('-').map(Number);let salto,dia,turno,gente;
+const mayus=t=>t[0].toUpperCase()+t.slice(1),largo=f=>new Date(f+'T12:00').toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long'}).replace(',','');
+$('#dep').innerHTML=OPC.map((o,i)=>`<option value="${o}">${i<3?['Fin de semana de bautismo','Curso para principiantes','Curso para avanzados'][i]:o}</option>`).join('');
+function abre(q){salto=0;dia=turno='';gente=1;$('#dep').value=q||'Bautismo';$('#r-t').textContent='Reservar una clase';$('#reserva form').hidden=false;$('#listo').hidden=true;dibuja();while(salto<3&&!$('#dias button:not(:disabled)')){salto++;dibuja()}$('#reserva').showModal();$('#reserva').scrollTop=0}
+$$('[data-reserva]').forEach(b=>b.onclick=()=>abre(b.dataset.reserva));
+$$('[data-cierra]').forEach(b=>b.onclick=()=>$('#reserva').close());$('#reserva').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
+function dibuja(){const f=new Date(ANIO,MES-1+salto,1),a=f.getFullYear(),m=f.getMonth(),corre=(f.getDay()+6)%7;
+ $('#mes').textContent=mayus(f.toLocaleDateString('es-AR',{month:'long'}))+' '+a;$('#antes').disabled=salto===0;$('#despues').disabled=salto===3;
+ let h=['lu','ma','mi','ju','vi','sá','do'].map(x=>`<i>${x}</i>`).join('');
+ for(let i=1,n=new Date(a,m+1,0).getDate();i<=n;i++){const d=`${a}-${String(m+1).padStart(2,'0')}-${String(i).padStart(2,'0')}`,finde=[0,6].includes(new Date(a,m,i).getDay());
+  h+=`<button type="button" data-f="${d}" aria-label="${largo(d)}" aria-pressed="${d===dia}" ${d<=HOY||($('#dep').value==='Bautismo'&&!finde)?'disabled':''} ${i===1?`style="grid-column:${corre+1}"`:''}>${i}</button>`}
+ $('#dias').innerHTML=h;$('#turnos').innerHTML=TURNOS.map(x=>`<button type="button" ${dia?'':'disabled'} aria-pressed="${x===turno}">${x}</button>`).join('');
+ $('#cuantos').textContent=gente;$('#menos').disabled=gente===1;$('#mas').disabled=gente===10;
+ $('#confirma').disabled=!turno;$('#confirma').textContent=!dia?'Elegí un día':!turno?'Elegí un horario':'Confirmar reserva'}
+$('#dep').onchange=()=>{dia=turno='';dibuja();while(salto<3&&!$('#dias button:not(:disabled)')){salto++;dibuja()}};
+$('#dias').onclick=e=>{const f=e.target.dataset.f;if(!f)return;dia=f;dibuja();$(`[data-f="${f}"]`).focus({focusVisible:false})};
+$('#turnos').onclick=e=>{if(!e.target.matches('button'))return;turno=e.target.textContent;dibuja();$('#turnos [aria-pressed=true]').focus({focusVisible:false})};
+$('#antes').onclick=()=>{salto--;dibuja()};$('#despues').onclick=()=>{salto++;dibuja()};$('#menos').onclick=()=>{gente--;dibuja()};$('#mas').onclick=()=>{gente++;dibuja()};
+$('#reserva form').onsubmit=e=>{e.preventDefault();$('#r-t').textContent='¡Clase reservada!';$('#listo b').textContent=`${$('#dep').selectedOptions[0].text}. ${mayus(largo(dia))}, ${turno} hs, ${gente} ${gente===1?'persona':'personas'}`;$('#reserva form').hidden=true;$('#listo').hidden=false;$('#listo').focus()};
+}
+</script>
+</body>
+</html>
