@@ -132,36 +132,10 @@ nav .btn{min-height:44px;padding:0 16px}
 .hero ul{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--gris);font-size:15px}
 .hero li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--coral);margin-right:8px;vertical-align:middle}
 @media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-/* device scene */
-.scene{position:relative;padding:0 0 40px 0}
-.laptop{background:var(--noche);border-radius:18px 18px 6px 6px;padding:12px;box-shadow:0 30px 60px -30px #241b3a88}
-.laptop::after{content:"";display:block;height:14px;margin:12px -26px -26px;background:linear-gradient(#3a2f55,#241B3A);border-radius:0 0 18px 18px}
-.phone{position:absolute;right:-6px;bottom:0;width:30%;background:var(--noche);border-radius:26px;padding:8px;box-shadow:0 24px 50px -20px #241b3a99}
-.phone .mini{border-radius:19px}
-/* mini sitio de muestra */
-.mini{--a:#FF6A4D;--b:#FFF6EE;--c:#241B3A;--d:#ECE6F6;background:var(--b);border-radius:8px;overflow:hidden;font-family:Outfit,sans-serif;color:var(--c)}
-.mini .bar{display:flex;align-items:center;gap:5px;padding:7px 10px;background:var(--c)}
-.mini .bar i{width:7px;height:7px;border-radius:50%;background:var(--b);opacity:.6}
-.mini .bar span{margin-left:8px;flex:1;height:12px;border-radius:6px;background:#ffffff26;font:10px/12px Inter,sans-serif;color:#fff;padding:0 8px;overflow:hidden;white-space:nowrap}
-.mini .top{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font-weight:600;font-size:13px}
-.mini .top b{display:flex;gap:6px}.mini .top b i{width:22px;height:5px;border-radius:3px;background:currentColor;opacity:.25}
-.mini .hi{display:grid;grid-template-columns:1.2fr 1fr;gap:12px;padding:6px 14px 14px;align-items:center}
-.mini .hi h4{margin:0;font-size:clamp(13px,1.7vw,20px);line-height:1.1}
-.mini .hi p{font:11px/1.4 Inter,sans-serif;opacity:.7;margin:6px 0 8px}
-.mini .hi em{display:inline-block;font-style:normal;font-size:10px;background:var(--a);color:var(--c);padding:4px 9px;border-radius:7px}
-.mini .art{aspect-ratio:1/.85;border-radius:10px;background:var(--a);position:relative;overflow:hidden}
-.mini .art::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:var(--d);left:15%;top:28%}
-.mini .art::after{content:"";position:absolute;inset:auto 0 0 0;height:26%;background:var(--c);opacity:.85}
-.mini .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 14px 14px}
-.mini .cards i{height:38px;border-radius:7px;background:var(--d)}
-.phone .mini .hi{grid-template-columns:1fr}.phone .mini .art{order:-1;aspect-ratio:1/.7}
-.phone .mini .cards{grid-template-columns:1fr}.phone .mini .cards i{height:16px}.phone .mini .cards i+i+i{display:none}
-.phone .mini .top b{display:none}
 .tag{font-size:13px;color:var(--gris);margin-top:10px}
 /* fotos */
 .photo{border-radius:24px;overflow:hidden;background:var(--lila);box-shadow:0 30px 60px -34px #241b3a99}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
-.stamp{position:absolute;left:4%;bottom:6%;background:var(--crema);color:var(--noche);border-radius:12px;padding:8px 14px;font:600 14px Outfit,sans-serif;box-shadow:0 10px 24px -12px #241b3a88}
 .people .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
 .collage{position:relative;padding:0 0 18% 0}
 .collage .photo:first-child{width:82%;aspect-ratio:4/3}
@@ -283,12 +257,10 @@ summary:focus-visible{outline:3px solid var(--coral2);outline-offset:4px}
 .contact .btn{justify-content:flex-start}
 .contact .btn.ghost{border-color:var(--crema);color:var(--crema)}
 .contact .alt{color:#cfc6de;font-size:15px}
-.contact .alt a{color:var(--coral)}
 @media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 footer{background:var(--noche);color:#cfc6de;border-top:1px solid #ffffff1a;padding:28px max(5vw,18px) 92px;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
 footer img{height:32px;width:auto;display:block}
-footer a{color:var(--crema)}
 .float{position:fixed;right:18px;bottom:18px;z-index:6;width:58px;height:58px;border-radius:50%;background:var(--coral);display:grid;place-items:center;box-shadow:0 10px 24px -8px #241b3a99}
 .float svg{width:30px;height:30px}
 .float{transition:opacity .3s,transform .3s}
@@ -565,31 +537,8 @@ footer a{color:var(--crema)}
     "$8.500 la docena":"$8.500 a dozen",
     "Pan de campo":"Country bread",
     "Psicóloga":"Psychologist",
-    "Turnos":"Appointments",
-    "Terapia online y presencial":"Online and in-person therapy",
-    "Un espacio para hablar y sentirte mejor":"A space to talk and feel better",
-    "Pedí tu primer turno":"Book your first session",
-    "Ansiedad":"Anxiety",
-    "Vínculos":"Relationships",
-    "Adolescentes":"Teens",
-    "Lun a Vie · 9 a 20 h":"Mon to Fri · 9am to 8pm",
-    "Sobria y cálida: genera confianza y lleva directo a pedir turno.":"Calm and warm: builds trust and leads straight to booking.",
-    "Yoga para todos los niveles":"Yoga for every level",
-    "Lun 19:00":"Mon 7pm",
-    "Mié 18:30":"Wed 6:30pm",
-    "Sáb 10:00":"Sat 10am",
-    "Yoga suave":"Gentle yoga",
-    "Calma y mucho aire, con la grilla de horarios para reservar.":"Calm and spacious, with the class schedule for booking.",
-    "Mecánica general":"General repairs",
-    "Frenos":"Brakes",
-    "Tren delantero":"Suspension",
-    "Fuerte y directo: servicios a la vista y un botón grande para pedir turno.":"Bold and direct: services up front and a big button to book.",
     "Abierto hoy · 7 a 20 h":"Open today · 7am to 8pm",
     "Pedidos":"Orders",
-    "$9.000 la docena":"$9.000 a dozen",
-    "por encargo":"made to order",
-    "Panadería de barrio desde 1987":"Neighborhood bakery since 1987",
-    "Productos · Pedidos · Cómo llegar":"Products · Orders · Directions",
     "Abierto hoy · 7 a 20 h":"Open today · 7am to 8pm",
     "Bienvenidos a nuestro sitio web":"Welcome to our website",
     "Somos una panadería familiar con más de 30 años de trayectoria. Elaboramos pan, facturas, tortas y masas finas. Para realizar pedidos comuníquese telefónicamente.":"We are a family bakery with over 30 years of history. We make bread, pastries, cakes and petit fours. To place an order, please call us.",
@@ -601,59 +550,26 @@ footer a{color:var(--crema)}
     "Armé Zapla Studio para que los negocios chicos tengan páginas tan cuidadas como las de las grandes marcas. Cada página está pensada para tu negocio y programada a medida.":"I started Zapla Studio so small businesses can have websites as polished as the big brands'. Every site is designed for your business and custom-built.",
     "Trabajo con pocos proyectos a la vez, así cada uno tiene la atención que merece.":"I take on a few projects at a time, so each one gets the attention it deserves.",
     "Fundadora · Ingeniera en informática":"Founder · Software engineer",
-    "Fundé Zapla Studio para que los negocios chicos tengan páginas tan cuidadas como las de las grandes marcas.":"I started Zapla Studio so small businesses can have websites as polished as the big brands'.",
-    "Vengo del desarrollo de sistemas. Cada proyecto empieza en papel, pensado para tu negocio, y después se programa a medida. Nada de plantillas genéricas.":"My background is in software development. Every project starts on paper, designed for your business, and is then custom-built. No generic templates.",
     "Hola! Queremos renovar la página, casi nadie nos encuentra":"Hi! We want to refresh our website, hardly anyone finds us",
     "Antes":"Before",
     "Después":"After",
-    "Pan de masa madre, todos los días":"Sourdough bread, every day",
-    "Facturas, tortas y pedidos para eventos.":"Pastries, cakes and orders for events.",
-    "Desde 1987 en el barrio":"In the neighborhood since 1987",
-    "Pan de masa madre, como el de antes":"Sourdough bread, the old-fashioned way",
-    "Masa madre":"Sourdough",
     "Facturas":"Pastries",
-    "Tortas":"Cakes",
-    "Panadería":"Bakery",
-    "Foto grande y cálida, productos a la vista y pedidos por WhatsApp.":"A big, warm photo, products up front and WhatsApp orders.",
-    "Clases · Horarios · Contacto":"Classes · Schedule · Contact",
-    "Respirá. Movete. Volvé a vos.":"Breathe. Move. Come back to yourself.",
-    "Diseño calmo, mucho aire y la grilla de horarios para reservar.":"A calm design, lots of space and the class schedule for booking.",
-    "Mecánica general · Frenos · Service":"General repairs · Brakes · Servicing",
-    "TU AUTO, EN BUENAS MANOS":"YOUR CAR, IN GOOD HANDS",
-    "Lun a Vie 8 a 18 h":"Mon to Fri 8am to 6pm",
-    "Presupuesto sin cargo":"Free quote",
-    "Fuerte y directo: servicios, horarios y un botón grande para pedir turno.":"Bold and direct: services, hours and a big button to book.",
-    "Son diseños de muestra hechos por Zapla Studio para mostrar distintos estilos. No son clientes reales.":"These are sample designs made by Zapla Studio to show different styles. They are not real clients.",
     "La armamos juntos":"We build it together",
     "Es un trabajo en equipo: vos conocés tu negocio, nosotros el diseño. Vas viendo la página en cada paso y la ajustamos hasta que te encante.":"It's teamwork: you know your business, we know design. You see the site at every step and we fine-tune it until you love it.",
-    "Zapla Studio es un estudio de diseño y desarrollo web con base en ingeniería en informática.":"Zapla Studio is a web design and development studio grounded in software engineering.",
-    "Cada página empieza en papel, pensada para tu negocio, y después se programa a medida. Nada de plantillas genéricas.":"Every site starts on paper, designed for your business, and is then custom-built. No generic templates.",
-    "Trabajamos con pocos proyectos a la vez, así cada uno tiene la atención que merece.":"We take on a few projects at a time, so each one gets the attention it deserves.",
-    "Mié":"Wed",
-    "Sáb":"Sat",
-    "Lun":"Mon",
-    "Hecha a mano, línea por línea":"Handmade, line by line",
     "Para negocios como el tuyo":"For businesses like yours",
     "Pymes, comercios, panaderías, dietéticas, gimnasios, estudios, profesionales y emprendedores que quieren que más gente los encuentre y les escriba.":"SMEs, shops, bakeries, health food stores, gyms, studios, professionals and entrepreneurs who want more people to find them and get in touch.",
-    "Hablás con una persona":"You talk to a real person",
-    "Siempre la misma, de principio a fin. Nada de bots ni de pasarte de un área a otra.":"The same one, start to finish. No bots, no being passed around.",
     "Sin tecnicismos":"No tech jargon",
     "Te explicamos todo en criollo y vos decidís cada paso.":"We explain everything in plain words and you decide every step.",
     "Precio claro desde el principio":"Clear pricing from day one",
     "Antes de arrancar sabés cuánto sale y qué incluye.":"Before we start, you know what it costs and what's included.",
     "Nosotros":"About",
     "Quién está detrás":"Who's behind it",
-    "Detrás de Zapla Studio hay una ingeniera en informática que programa todos los días.":"Behind Zapla Studio is a software engineer who writes code every day.",
-    "Por eso cada página está hecha a mano, pensada para tu negocio y no armada con una plantilla genérica.":"That's why every site is handmade, designed for your business instead of pieced together from a generic template.",
-    "Trabajamos con pocos clientes a la vez, así cada proyecto tiene la atención que merece.":"We work with a few clients at a time, so every project gets the attention it deserves.",
     "Fotos de Pexels":"Photos from Pexels",
     "Servicios":"Services","Ejemplos":"Examples","Precios":"Pricing","Preguntas":"FAQ","Contacto":"Contact",
     "Tu negocio, con una página web que da confianza":"A website that makes your business look trustworthy",
     "En Zapla Studio hacemos páginas web para pymes, negocios y emprendedores: claras, rápidas y lindas en la compu, la tablet y el celular. Vos nos contás qué hacés, nosotros nos ocupamos del resto.":"Zapla Studio builds websites for SMEs, businesses and entrepreneurs: clear, fast and good-looking on desktop, tablet and phone. You tell us what you do, we take care of the rest.",
     "Escribinos por WhatsApp":"Message us on WhatsApp","Ver precios":"See pricing",
     "Se adapta a cualquier pantalla":"Fits any screen","Botón de WhatsApp":"WhatsApp button","Lista para Google":"Ready for Google",
-    "Tu Negocio":"Your Business","Lo que hacés, contado simple":"What you do, told simply",
-    "Horarios, productos y cómo llegar, todo en un lugar.":"Hours, products and directions, all in one place.","Pedí por WhatsApp":"Order on WhatsApp",
     "Qué hacemos":"What we do","Servicios bien hechos, personalizados a tu gusto.":"Services done well, tailored to you.",
     "Página desde cero":"Website from scratch",
     "Si todavía no tenés página, la armamos completa: diseño, textos, imágenes, dominio y publicación. Te la entregamos andando.":"No website yet? We build the whole thing: design, copy, images, domain and launch. We hand it over up and running.",
@@ -685,14 +601,9 @@ footer a{color:var(--crema)}
     "Diseño de muestra para una psicóloga, en la compu y en el celular":"Sample design for a psychologist, on desktop and phone",
     "Diseño de muestra para un estudio de yoga, en la compu y en el celular":"Sample design for a yoga studio, on desktop and phone",
     "Diseño de muestra para un taller mecánico, en la compu y en el celular":"Sample design for a car repair shop, on desktop and phone",
-    "Algunas ideas de estilo para distintos rubros. Cada página se diseña a medida del negocio.":"Some style ideas for different kinds of business. Every site is designed to fit the business.",
-    "Son diseños de muestra hechos por Zapla Studio para mostrar el estilo. No son clientes reales.":"These are sample designs made by Zapla Studio to show our style. They are not real clients.",
-    "Panadería de barrio":"Neighborhood bakery","Productos del día, horarios y pedidos por WhatsApp.":"Daily products, hours and WhatsApp orders.",
-    "Pan fresco, todos los días":"Fresh bread, every day","Hacé tu pedido":"Place your order",
-    "Estudio de yoga":"Yoga studio","Clases, horarios y reserva de lugar.":"Classes, schedule and bookings.",
-    "Respirá, movete, volvé a vos":"Breathe, move, come back to yourself","Reservá tu clase":"Book your class",
-    "Taller mecánico":"Auto repair shop","Servicios, turnos y cómo llegar.":"Services, appointments and directions.",
-    "Tu auto en buenas manos":"Your car in good hands","Pedí un turno":"Book an appointment",
+    "Hacé tu pedido":"Place your order",
+    "Estudio de yoga":"Yoga studio",
+    "Taller mecánico":"Auto repair shop",
     "Precios de referencia en dólares. Después de charlar te pasamos un presupuesto cerrado, sin sorpresas.":"Starting prices in US dollars (USD). After we talk, we send you a fixed quote with no surprises.",
     "Página de una sola sección":"One-page website","desde":"from",
     "Ideal para arrancar":"Great for getting started","Todo en una página: quiénes son, qué ofrecen, contacto":"Everything on one page: who you are, what you offer, contact",
@@ -726,7 +637,7 @@ footer a{color:var(--crema)}
     "Dueña de una dietética acomodando frascos en los estantes":"Health food shop owner arranging jars on the shelves",
     "Dos mujeres en un café charlando sobre una página web frente a una notebook":"Two women at a café talking about a website in front of a laptop",
     "Manos de mujer con uñas pintadas escribiendo en una notebook":"A woman's hands with painted nails typing on a laptop",
-    "Extra opcional":"Optional extra","Pedí turno":"Book now","Mantenimiento mensual":"Monthly maintenance",
+    "Extra opcional":"Optional extra","Mantenimiento mensual":"Monthly maintenance",
     "Una vez online, si querés, nos seguimos ocupando: actualizamos textos, fotos y precios, y cuidamos que tu página siga andando bien.":"Once you're online, we can keep taking care of it if you want: we update text, photos and prices, and make sure your site keeps running smoothly.",
     "Hola! Quiero consultar por el mantenimiento mensual de mi página.":"Hi! I'd like to ask about monthly maintenance for my website."
   };
