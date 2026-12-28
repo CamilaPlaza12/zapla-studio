@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Japón en flor</title>
+<meta name="claude:search" content="App de viaje de muestra: un recorrido inventado por Japón en época de cerezos. Se entra por las puertas de un tren y tiene cuenta regresiva, itinerario con paisaje que cambia al bajar, pasajes, libreta de sellos, frases en japonés, conversor de yenes y gastos compartidos. Estilo afiche ilustrado, rosa, índigo y bermellón.">
+<meta name="description" content="App de viaje de muestra hecha por Zapla Studio: itinerario, pasajes, sellos, frases y gastos de un viaje inventado a Japón.">
+<meta name="theme-color" content="#1d2466">
+<meta property="og:title" content="Japón en flor · app de viaje de muestra">
+<meta property="og:description" content="Subite al tren: itinerario, pasajes, sellos, frases y gastos, todo en el celular.">
+<meta property="og:image" content="https://zaplastudio.com/japon/og.jpg">
+<meta property="og:url" content="https://zaplastudio.com/japon/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono-192.png">
+<link rel="apple-touch-icon" href="icono-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<div id="puertas" aria-label="Puertas del tren">
+  <div class="hoja izq"><i></i><span class="franja"></span></div>
+  <div class="hoja der"><i></i><span class="franja"></span></div>
+  <button id="subir" type="button"><b>Subir al tren</b><span>ご乗車ください</span></button>
+</div>
+
+<main>
+  <section class="panel" id="inicio">
+    <header class="portada">
+      <div id="paisaje" aria-hidden="true"></div>
+      <canvas id="petalos" aria-hidden="true"></canvas>
+      <div class="titulo">
+        <h1>Japón<br>en flor</h1>
+        <p id="fechas"></p>
+      </div>
+    </header>
+
+    <div class="tablero" id="tablero"></div>
+
+    <div class="caja demo">
+      <p>Es una muestra: probala en otro momento del viaje.</p>
+      <div class="opciones" id="momentos"></div>
+    </div>
+
+    <section class="caja">
+      <h2>El mismo reloj, al revés</h2>
+      <p class="bajada">Entre Argentina y Japón hay 12 horas justas: las agujas coinciden, pero allá es otro momento del día.</p>
+      <div class="relojes" id="relojes"></div>
+    </section>
+
+    <section class="caja">
+      <h2>Los que viajan</h2>
+      <p class="bajada">Cada uno tiene su daruma. Se le pinta un ojo al pedir el deseo y el otro cuando se cumple. Tocalo para pintarlo.</p>
+      <div class="darumas" id="darumas"></div>
+    </section>
+
+    <section class="suerte">
+      <div class="caja">
+        <div>
+          <h2>La suerte de hoy</h2>
+          <p class="bajada">En los templos se agita una caja y sale un papelito: el omikuji. Agitá la tuya.</p>
+          <button class="btn" id="agitar" type="button">Agitar la caja</button>
+        </div>
+        <div class="omikuji" id="omikuji" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="caja instalar">
+      <h2>Llevala como app</h2>
+      <p class="bajada">Se abre con un link y queda en la pantalla del celular con su ícono, sin tienda de aplicaciones.</p>
+      <button class="btn" id="instalar" type="button" hidden>Instalar</button>
+      <dl>
+        <div><dt>Android</dt><dd>Menú de Chrome, “Agregar a pantalla principal”.</dd></div>
+        <div><dt>iPhone</dt><dd>Compartir en Safari, “Agregar a inicio”.</dd></div>
+      </dl>
+    </section>
+
+    <footer>
+      <p><b>Muestra hecha por Zapla Studio.</b> El viaje, las personas, los vuelos y las reservas son inventados.</p>
+      <a class="btn claro" href="https://zaplastudio.com" target="_blank" rel="noopener">Quiero una así</a>
+    </footer>
+  </section>
+
+  <section class="panel" id="plan">
+    <div class="ventana" id="ventana">
+      <div class="vista" aria-hidden="true">
+        <div class="astro"></div>
+        <div class="capa lejos"></div>
+        <div class="suelo"></div>
+        <div class="capa medio"></div>
+        <div class="cerca"></div>
+        <div class="reflejo"></div>
+      </div>
+      <div class="cartel" id="cartel"></div>
+    </div>
+    <div class="caja">
+      <h1 class="oculto">Itinerario</h1>
+      <div class="via" id="dias"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="reservas">
+    <div class="estacion"><h1>Reservas</h1><p>予約</p></div>
+    <div class="caja">
+      <h2>Trenes</h2>
+      <div class="boletos" id="trenes"></div>
+      <h2>Vuelos</h2>
+      <div class="vuelos" id="vuelos"></div>
+      <h2>Dónde dormimos</h2>
+      <div class="hoteles" id="hoteles"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="sellos">
+    <div class="estacion"><h1>Libreta de sellos</h1><p>駅スタンプ</p></div>
+    <div class="caja">
+      <p class="bajada">En Japón muchas estaciones tienen un sello propio para llevarse de recuerdo. Cuando pasen por cada una, tocá su lugar y sellá la libreta.</p>
+      <p class="cuenta" id="cuenta-sellos" aria-live="polite"></p>
+      <div class="libreta" id="libreta"></div>
+      <button class="btn claro" id="borrar-sellos" type="button">Empezar una libreta nueva</button>
+    </div>
+  </section>
+
+  <section class="panel" id="mochila">
+    <div class="estacion"><h1>Mochila</h1><p>かばん</p></div>
+    <div class="caja">
+      <div class="opciones" id="secciones"></div>
+      <div id="frases" class="seccion">
+        <p class="bajada">Tocá el parlante para escucharla, o la frase para mostrarla en grande.</p>
+        <div class="frases" id="lista-frases"></div>
+      </div>
+      <div id="plata" class="seccion">
+        <h2>Pasar yenes a dólares</h2>
+        <div class="cambio">
+          <label for="yenes">Yenes<input id="yenes" inputmode="decimal" value="1200" autocomplete="off"></label>
+          <label for="dolares">Dólares<input id="dolares" inputmode="decimal" autocomplete="off"></label>
+          <label for="cotiz">Yenes por dólar<input id="cotiz" inputmode="decimal" autocomplete="off"></label>
+        </div>
+        <p class="chico">Cotización de referencia de diciembre de 2026. Cambiala por la del día.</p>
+        <h2>Gastos entre todos</h2>
+        <form id="gasto">
+          <label for="g-que">Qué fue<input id="g-que" required maxlength="40" autocomplete="off"></label>
+          <label for="g-cuanto">Yenes<input id="g-cuanto" inputmode="numeric" required autocomplete="off"></label>
+          <label for="g-quien">Pagó<select id="g-quien"></select></label>
+          <button class="btn" type="submit">Sumar</button>
+        </form>
+        <p class="error" id="g-error" role="alert"></p>
+        <ul class="gastos" id="lista-gastos"></ul>
+        <div class="saldo" id="saldo"></div>
+      </div>
+      <div id="valija" class="seccion">
+        <p class="cuenta" id="cuenta-valija"></p>
+        <ul class="valija" id="lista-valija"></ul>
+      </div>
+      <div id="datos" class="seccion">
+        <dl class="datos" id="lista-datos"></dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<nav id="pestanas" aria-label="Secciones"></nav>
+
+<dialog id="modal"><div id="modal-cuerpo"></div><button class="btn" id="modal-cerrar" type="button">Cerrar</button></dialog>
+
+<script src="escenas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
