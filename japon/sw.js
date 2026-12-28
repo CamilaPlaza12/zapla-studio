@@ -1,5 +1,5 @@
 // Guarda la app en el celular para que abra sin señal. Responde de lo guardado y actualiza por detrás.
-const CACHE = 'japon-1';
+const CACHE = 'japon-2';
 const BASE = ['./', 'estilo.css', 'escenas.js', 'app.js', 'manifest.webmanifest', 'icono-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(

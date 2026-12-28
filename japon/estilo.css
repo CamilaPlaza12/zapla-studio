@@ -1,4 +1,4 @@
-:root{color-scheme:light;--rosa:#ffeef1;--petalo:#ffc9d6;--tinta:#1d2466;--noche:#141a4a;--rojo:#d62f16;--gris:#565c8c;--blanco:#fff;--grande:"Dela Gothic One","Arial Black",sans-serif;--texto:"Zen Kaku Gothic New","Hiragino Sans",system-ui,sans-serif}
+:root{color-scheme:light;--vista:clamp(96px,15svh,170px);--rosa:#ffeef1;--petalo:#ffc9d6;--tinta:#1d2466;--noche:#141a4a;--rojo:#d62f16;--gris:#565c8c;--blanco:#fff;--grande:"Dela Gothic One","Arial Black",sans-serif;--texto:"Zen Kaku Gothic New","Hiragino Sans",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
@@ -103,25 +103,25 @@ footer p{max-width:46ch;margin:0 auto}
 #pestanas a[aria-current]{color:#fff;background:var(--tinta)}
 
 /* Ventanilla */
-.ventana{position:sticky;top:0;z-index:10;background:#e9ecf6;padding:max(12px,env(safe-area-inset-top)) 12px 0;border-bottom:5px solid #b9c0dc;box-shadow:0 10px 22px #1d246626}
-.vista{position:relative;height:clamp(190px,36svh,330px);max-width:1180px;margin:0 auto;border-radius:30px;overflow:hidden;box-shadow:0 0 0 5px #b9c0dc;isolation:isolate}
+.ventana{position:sticky;top:0;z-index:10;background:#e9ecf6;padding:max(9px,env(safe-area-inset-top)) 10px 0;border-bottom:4px solid #b9c0dc;box-shadow:0 10px 22px #1d246626}
+.vista{position:relative;height:var(--vista);max-width:1180px;margin:0 auto;border-radius:20px;overflow:hidden;box-shadow:0 0 0 4px #b9c0dc;isolation:isolate}
 .capa,.cerca,.reflejo{position:absolute;inset:0}
 .capa svg{position:absolute;left:0;top:0;height:100%;width:auto;aspect-ratio:8/3;overflow:visible}
 .suelo{position:absolute;left:0;right:0;bottom:0;height:17.4%}
 .astro{position:absolute;left:0;top:0;width:17%;max-width:86px;aspect-ratio:1;border-radius:50%}
 .cerca{right:auto;display:flex}.cerca svg{height:100%;width:auto;flex:none;aspect-ratio:64/30}
-.reflejo{background:linear-gradient(112deg,#fff0 30%,#ffffff2e 31% 40%,#fff0 41% 45%,#ffffff1f 46% 48%,#fff0 49%);border-radius:30px;box-shadow:inset 0 5px 0 #1d246630}
+.reflejo{background:linear-gradient(112deg,#fff0 30%,#ffffff2e 31% 40%,#fff0 41% 45%,#ffffff1f 46% 48%,#fff0 49%);border-radius:20px;box-shadow:inset 0 5px 0 #1d246630}
 .vista::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6%;background:var(--noche);border-top:3px solid #c4cbe8}
-.cartel{max-width:640px;margin:0 auto;height:46px;overflow:hidden;display:flex;justify-content:center;align-items:center;font-weight:700}
+.cartel{max-width:640px;margin:0 auto;height:38px;overflow:hidden;display:flex;justify-content:center;align-items:center;font-weight:700}
 .corre{display:flex;gap:14px;align-items:baseline;white-space:nowrap;animation:entra .4s ease-out}
-.corre b{font:400 20px/1 var(--grande)}
+.corre b{font:400 18px/1 var(--grande)}
 @keyframes entra{from{transform:translateX(50px);opacity:0}}
 
 /* Días */
 .via{position:relative;padding:4px 0 45vh}
 .riel{position:absolute;left:23px;top:20px;bottom:45vh;width:10px;background:repeating-linear-gradient(var(--tinta) 0 6px,#fff0 6px 16px)}
 .riel::before,.riel::after{content:"";position:absolute;top:0;bottom:0;width:3px;background:var(--tinta)}.riel::before{left:0}.riel::after{right:0}
-.trencito{position:sticky;top:calc(clamp(190px,36svh,330px) + 222px);z-index:1;width:30px;margin-left:-10px;height:44px}
+.trencito{position:sticky;top:calc(var(--vista) + 214px);z-index:1;width:30px;margin-left:-10px;height:44px}
 .via article{position:relative;display:grid;grid-template-columns:56px 1fr;gap:16px;margin-bottom:26px}
 .punto{z-index:1;align-self:start;width:56px;padding:7px 0;border-radius:10px;background:var(--l);color:#fff;text-align:center;line-height:1.1;box-shadow:0 0 0 4px var(--rosa)}
 .punto b{display:block;font:400 25px/1.1 var(--grande)}.punto span{font-size:14px;font-weight:700}
@@ -133,7 +133,7 @@ footer p{max-width:46ch;margin:0 auto}
 .ficha h2{font-size:clamp(21px,5.4vw,29px)}
 .ficha dl{margin-top:12px;display:grid;gap:9px}.ficha dt{color:var(--l)}
 .alsello{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:8px;font-weight:900}.alsello svg{width:38px}
-@media(min-width:800px){.ficha dl{grid-template-columns:repeat(3,1fr);gap:20px}.vista{border-radius:44px}}
+@media(min-width:800px){.ficha dl{grid-template-columns:repeat(3,1fr);gap:20px}.vista{border-radius:28px}}
 
 /* Reservas */
 .estacion{background:#fff;text-align:center;padding:max(34px,calc(env(safe-area-inset-top) + 18px)) 18px 0}
