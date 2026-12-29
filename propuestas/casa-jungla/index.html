@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Jungla, taller de cerámica en San Isidro</title>
+<meta name="claude:search" content="Propuesta de diseño de Zapla Studio para Casa Jungla, taller de San Isidro. En la portada hay un torno: se moldea una pieza con el dedo, se elige el esmalte y se hornea. Incluye horarios de clases con inscripción de prueba, qué está incluido, workshops y una gift card que se arma en la página.">
+<meta name="description" content="Clases de alfarería en torno y modelado en mesa. Cosme Beccar 353, San Isidro.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f3eee0">
+<meta property="og:title" content="Una página para Casa Jungla">
+<meta property="og:description" content="Muestra de diseño de Zapla Studio">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zaplastudio.com/propuestas/casa-jungla/">
+<meta property="og:image" content="https://zaplastudio.com/propuestas/casa-jungla/og.jpg">
+<style>
+@font-face{font-family:Letra;src:url(letra.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Marca;src:url(logo.woff2) format('woff2');font-display:swap}
+:root{--verde:#274630;--salvia:#9db089;--hoja:#5d7a5c;--sol:#eec27e;--barro:#b05f38;--fondo:#f2f5ec;--lado:clamp(18px,4.5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px;-webkit-text-size-adjust:100%}
+body{background:var(--fondo);color:#22301f;font:500 18px/1.5 Letra,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,canvas{display:block;max-width:100%}
+button,input,select{font:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+a{color:inherit}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--barro);outline-offset:3px}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.04;text-wrap:balance}
+h2{font-size:clamp(38px,5.2vw,76px)}
+.marca{font-family:Marca,serif;color:var(--verde);line-height:.9;letter-spacing:-.035em;position:relative;display:inline-block}
+.marca small{position:absolute;font:500 .2em/1 Letra;letter-spacing:.2em;left:1.72em;top:-.05em}
+.boton{display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border-radius:28px;background:#fff;box-shadow:0 0 0 2px var(--verde) inset;color:var(--verde);font-weight:700;text-decoration:none;transition:background .2s,color .2s}
+.lleno{background:var(--verde);color:#fff}
+@media(hover:hover){.boton:hover{background:var(--verde);color:#fff}.lleno:hover{background:var(--barro);box-shadow:none}}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#arriba{position:fixed;z-index:20;inset:0 0 auto;height:64px;padding:0 var(--lado);display:flex;align-items:center;gap:28px;transition:background .3s}
+#arriba .marca{font-size:34px;opacity:0;visibility:hidden;transition:opacity .3s;margin-top:4px}
+#arriba.fija{background:var(--fondo);box-shadow:0 1px #22301f22}#arriba.fija .marca{opacity:1;visibility:visible}
+#arriba nav{margin-left:auto;display:flex;gap:28px}#arriba nav a{text-decoration:none;font-weight:650;padding:12px 0}#arriba nav a:hover{text-decoration:underline;text-underline-offset:6px}
+
+/* el mural y el torno */
+#taller{position:relative;overflow:hidden;min-height:max(100svh,700px);background:linear-gradient(#f3eee0,#ece4d0 74%);display:grid;grid-template-columns:minmax(360px,.8fr) 1.2fr;padding:0 0 0 var(--lado)}
+#taller::after{content:"";position:absolute;inset:auto 0 0;height:15%;background:linear-gradient(#a97b57,#8f6343)}
+#taller .sol{position:absolute;right:16%;top:7%;width:min(46vw,66vh);aspect-ratio:.86;border-radius:50% 46% 52% 48%;background:var(--sol);opacity:.75}
+.fronda{position:absolute;fill:var(--hoja);z-index:0}
+#fr1{right:-2%;bottom:7%;height:66%;opacity:.85}#fr2{left:40%;top:-9%;height:44%;fill:#7d8d78;opacity:.5;transform:rotate(168deg)}#fr3{left:-3%;bottom:9%;height:34%;fill:#7f9a72;opacity:.55}
+#dice{position:relative;z-index:3;align-self:center;padding:80px 0 14vh}
+#dice .marca{font-size:clamp(110px,12.5vw,196px)}
+h1{font-size:clamp(25px,2.4vw,36px);margin-top:46px;letter-spacing:-.02em}
+#dice p{margin-top:8px;max-width:34ch}
+#dice .dos{max-width:420px;margin-top:26px}
+#rueda{position:relative;z-index:2;display:flex;flex-direction:column;min-width:0}
+#rueda canvas{flex:1;width:100%;min-height:0;height:0;touch-action:pan-y;cursor:grab}#rueda canvas:active{cursor:grabbing}
+#mandos{position:relative;z-index:3;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:center;padding:0 20px 22px;min-height:78px}
+#formas{display:flex;background:#fffdf7;border-radius:28px;padding:4px}
+#formas button{min-height:46px;padding:0 17px;border-radius:24px;font-weight:650}#formas button[aria-pressed=true]{background:var(--sol)}
+#colores{display:flex;gap:2px;background:#fffdf7;border-radius:28px;padding:4px 7px}
+#colores button{width:46px;height:46px;display:grid;place-items:center;border-radius:50%}
+#colores button::before{content:"";width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff9 0 9%,#fff0 26%),var(--c);transition:.2s;box-shadow:inset 0 0 0 1px #0002}
+#colores button[aria-pressed=true]::before{width:36px;height:36px;box-shadow:0 0 0 2px #fffdf7,0 0 0 4px var(--verde)}
+#hornear{background:var(--barro);color:#fff;box-shadow:none}#hornear:disabled{background:#8a4526}
+#guia{position:absolute;z-index:3;left:50%;top:86px;translate:-50% 0;background:#fffdf7;border-radius:22px;padding:9px 18px;font-weight:650;white-space:nowrap}
+#botones-celu{display:none}
+
+/* clases */
+#clases{background:var(--salvia);padding:clamp(64px,8vw,116px) var(--lado)}
+.cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 60px}.cab p{max-width:40ch}
+#semana{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:38px}
+#semana>div{background:#fffdf7;border-radius:18px;padding:18px 14px 16px;display:flex;flex-direction:column;gap:8px}
+#semana h3{font-size:22px;margin-bottom:4px;padding-left:4px}
+#semana button{min-height:50px;border-radius:25px;background:#e6ecdc;font-weight:650;font-variant-numeric:tabular-nums;transition:.2s}
+@media(hover:hover){#semana button:hover{background:var(--verde);color:#fff}}
+#incluye{display:grid;grid-template-columns:repeat(4,1fr);gap:0 26px;margin-top:34px;list-style:none;padding:0}
+#incluye li{border-top:2px solid var(--verde);padding-top:12px;font-weight:650;line-height:1.3}
+
+/* camino */
+#camino{padding:clamp(64px,8vw,116px) var(--lado)}
+#pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:38px;padding:0;list-style:none;counter-reset:p}
+#pasos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+#pasos h3{font-size:24px;margin:16px 0 5px}#pasos p{font-size:17px;line-height:1.4;max-width:30ch}
+
+/* regalo */
+#regalo{background:#c98949;padding:clamp(64px,8vw,116px) var(--lado);display:grid;grid-template-columns:1fr 1.1fr;gap:44px clamp(36px,6vw,100px);align-items:center;color:#2a1508}
+#regalo p.i{margin:16px 0 26px;max-width:40ch}
+#tarjeta{position:relative;aspect-ratio:1.55;perspective:1400px}
+#cara{position:absolute;inset:0;background:#f4f1e6;border-radius:14px;overflow:hidden;box-shadow:0 26px 44px -18px #3b1b0699;padding:clamp(20px,3.4vw,46px);display:flex;flex-direction:column;transition:transform .25s ease-out}
+#cara .sol{position:absolute;right:-6%;top:-22%;width:52%;aspect-ratio:1;border-radius:50%;background:var(--sol)}
+#cara .fronda{right:3%;bottom:-6%;height:88%}
+#cara .marca{font-size:clamp(44px,5.6vw,84px);align-self:flex-start;margin-top:.12em;z-index:1}
+#cara b{position:relative;margin-top:auto;font-size:clamp(23px,2.6vw,38px);line-height:1.1;letter-spacing:-.02em;overflow-wrap:anywhere;max-width:66%}
+#cara span.q{position:relative;font-size:clamp(15px,1.3vw,18px);margin-top:6px;max-width:66%;line-height:1.35}
+label{display:block;font-weight:650;font-size:16.5px}
+.campo{display:block;width:100%;min-width:0;height:54px;margin-top:6px;border:1.5px solid #6d7c64;border-radius:14px;background:#fff;padding:0 16px;font-size:17px;font-weight:500}
+#regalo .campo{border-color:#6e431c}
+#regalo form{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:520px}#regalo .boton{grid-column:1/-1}
+/* grupos y visita */
+#grupos{display:grid;grid-template-columns:1fr 1fr;background:var(--verde);color:#fff}
+#grupos :focus-visible{outline-color:#fff}
+#grupos .t{padding:clamp(60px,8vw,116px) var(--lado);align-self:center}
+#grupos img{width:100%;height:100%;object-fit:cover;max-height:760px}
+#grupos p{margin-top:16px;max-width:44ch}#grupos address{font-style:normal;font-size:22px;margin:26px 0;line-height:1.35}
+#grupos .dos{max-width:440px}#grupos .boton{box-shadow:none}#grupos .boton:hover{background:var(--sol);color:var(--verde)}
+footer{background:var(--verde);color:#d5dfcd;border-top:1px solid #ffffff2e;padding:30px var(--lado) 44px;font-size:15.5px}footer p{max-width:88ch}
+.nota{font-size:15.5px;line-height:1.4}
+dialog{border:0;padding:0;margin:auto;width:min(540px,calc(100% - 24px));max-height:92dvh;border-radius:22px;background:var(--fondo);color:inherit;overflow-y:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#16241bb8}dialog[open]{animation:sube .4s cubic-bezier(.2,.85,.3,1)}@keyframes sube{from{transform:translateY(40px);opacity:0}}
+.d{padding:26px}.d h2{font-size:36px;padding-right:56px}
+.cerrar{position:absolute;right:16px;top:16px;width:48px;height:48px;border-radius:50%;background:#fff;font-size:26px;line-height:1}
+.d form{display:grid;gap:16px;margin-top:18px}
+.op{display:grid;grid-template-columns:1fr 1fr;gap:8px;border:0;padding:0}.op legend{font-weight:650;font-size:16.5px;margin-bottom:6px;padding:0}
+.op label{display:grid;place-items:center;min-height:52px;border-radius:14px;background:#fff;box-shadow:0 0 0 1.5px #a5b39b inset;cursor:pointer;text-align:center}
+.op input{position:absolute;opacity:0}.op label:has(:checked){background:var(--sol);box-shadow:0 0 0 2px var(--verde) inset}.op label:has(:focus-visible){outline:3px solid var(--barro);outline-offset:2px}
+@media(max-width:560px){dialog{width:100%;max-width:none;margin:auto 0 0;border-radius:28px 28px 0 0}.d{padding:28px 20px 26px}.op{grid-template-columns:minmax(0,1fr);min-width:0}.op legend{margin-bottom:8px}.op label{min-height:58px;grid-template-columns:1fr 24px;justify-items:start;padding:0 20px;border-radius:29px;font-size:18px}.op label::after{content:'';width:24px;height:24px;border-radius:50%;box-shadow:0 0 0 2px #a5b39b inset;background:#fff}.op label:has(:checked)::after{box-shadow:0 0 0 7px var(--verde) inset}}
+pre{font:inherit;white-space:pre-wrap;background:#fff;border-radius:18px 18px 18px 4px;padding:16px 18px;margin:14px 0 20px}
+
+@media(max-width:860px){
+ #arriba{height:58px}#arriba nav{gap:0}#arriba nav a:not(.k){display:none}#arriba nav a.k{background:var(--verde);color:#fff;border-radius:22px;padding:0 18px;min-height:44px;display:flex;align-items:center}
+ #taller{display:block;min-height:0;padding:0}
+ #dice{padding:74px 18px 0;text-align:center}#dice .marca{font-size:104px}#dice .dos{display:none}#dice p{margin:4px auto 0}h1{margin-top:26px;font-size:24px}
+ #rueda canvas{flex:none;height:min(86vw,46svh);margin-top:-6px}
+ #guia{position:static;translate:none;display:table;margin:14px auto 0;font-size:16.5px}
+ #mandos{padding:0 12px 18px;gap:9px}#formas button{padding:0 14px;font-size:17px}#colores button{width:44px;height:44px}#hornear{flex:1 0 100%;min-height:52px;padding:0 14px}
+ #taller .sol{right:8%;top:20%;width:78vw}#fr2{display:none}#fr1{height:40%;right:-14%;bottom:20%}#fr3{height:30%;left:-16%;bottom:24%}
+ #taller::after{height:23%}
+ #botones-celu{display:grid;padding:16px 16px 22px}#botones-celu .boton{padding:0 8px}
+ #semana{grid-template-columns:1fr;gap:8px;margin-top:26px}#semana>div{flex-direction:row;align-items:center;flex-wrap:wrap;padding:10px 12px}#semana h3{width:86px;margin:0;font-size:19px}#semana button{flex:1;min-width:0;font-size:16.5px;min-height:48px}
+ #incluye{grid-template-columns:1fr 1fr;gap:18px}
+ #pasos{grid-template-columns:repeat(4,68vw);overflow-x:auto;scroll-snap-type:x mandatory;margin-right:calc(var(--lado)*-1);padding-right:var(--lado);scrollbar-width:none}#pasos li{scroll-snap-align:start}
+ #regalo,#grupos{grid-template-columns:minmax(0,1fr)}#grupos img{aspect-ratio:5/4;order:-1}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header id="arriba"><a href="#taller" aria-label="Casa Jungla, inicio" style="text-decoration:none"><span class="marca">Jungla</span></a><nav><a class="k" href="#clases">Clases</a><a href="#camino">Cómo se hace</a><a href="#regalo">Regalar</a><a href="#grupos">Workshops</a></nav></header>
+<main>
+<section id="taller"><div class="sol"></div>
+ <svg class="fronda" id="fr1" viewBox="0 0 200 400"></svg><svg class="fronda" id="fr2" viewBox="0 0 200 400"></svg><svg class="fronda" id="fr3" viewBox="0 0 200 400"></svg>
+ <div id="dice"><span class="marca" role="img" aria-label="Casa Jungla">Jungla<small>casa</small></span><h1>Taller de cerámica en San Isidro</h1><p>Torno y modelado, sin experiencia previa.</p><div class="dos"><a class="boton" href="#clases">Ver clases</a><a class="boton" href="#regalo">Regalar</a></div></div>
+ <div id="rueda"><p id="guia" aria-live="polite">Apoyá el dedo y movelo de costado</p><canvas id="torno" aria-label="Un torno con una pieza de barro que se puede moldear"></canvas>
+ <div id="mandos"><div id="formas" role="group" aria-label="Forma de la pieza"></div><div id="colores" role="group" aria-label="Color del esmalte" hidden></div><button class="boton" id="hornear" type="button">Hornear</button></div></div>
+</section>
+<div class="dos" id="botones-celu"><a class="boton" href="#clases">Ver clases</a><a class="boton" href="#regalo">Regalar</a></div>
+
+<section id="clases"><div class="cab"><h2>Elegí tu día y tu hora</h2><p>Clases de 2 horas, con día y horario fijo, todo el año. Tocá un horario para anotarte.</p></div><div id="semana"></div>
+<ul id="incluye"><li>Arcilla y herramientas incluidas</li><li>Esmaltes y horneados incluidos</li><li>Torno y modelado en mesa</li><li>Desde cero, sin conocimientos previos</li></ul></section>
+
+<section id="camino"><div class="cab"><h2>Del barro a tu mesa</h2><p>Una pieza lleva varias clases. Esto es lo que vas a hacer con cada una.</p></div>
+<ol id="pasos"><li><img src="centrar.webp" alt="Manos dándole forma a un jarrón de barro en el torno del taller" loading="lazy"><h3>Darle forma</h3><p>En el torno o en la mesa, con las manos.</p></li><li><img src="secar.webp" alt="Cuencos de barro en el estante de piezas para secar del taller" loading="lazy"><h3>Dejarla secar</h3><p>Descansa en el estante hasta la primera horneada.</p></li><li><img src="estante.webp" alt="Dos platitos de cerámica con flores pintadas a mano" loading="lazy"><h3>Esmaltarla</h3><p>Elegís el color y la textura.</p></li><li><img src="piezas.webp" alt="Dos platos terminados, pintados en verde y con flores" loading="lazy"><h3>Llevártela</h3><p>Sale del horno lista para usar.</p></li></ol></section>
+
+<section id="regalo"><div><h2>Regalá un mes de clases</h2><p class="i">Escribí el nombre y mirá cómo queda la tarjeta.</p><form><label>Para<input class="campo" id="para" maxlength="22" required autocomplete="off"></label><label>De parte de<input class="campo" id="de" maxlength="22" required autocomplete="off"></label><button class="boton lleno">Pedir la gift card</button></form></div>
+<div id="tarjeta"><div id="cara"><div class="sol"></div><svg class="fronda" viewBox="0 0 200 400"></svg><span class="marca">Jungla<small>casa</small></span><b>Para vos</b><span class="q">Un mes de clases de cerámica</span></div></div></section>
+
+<section id="grupos"><img src="rueda.webp" alt="Manos centrando el barro en el torno del taller" loading="lazy"><div class="t"><h2>Workshops y eventos</h2><p>Encuentros de un día, como el de Navidad, y el taller para tu grupo: cumpleaños, amigas o el equipo del trabajo.</p><address>Cosme Beccar 353<br>San Isidro</address><div class="dos"><button class="boton" id="consulta" type="button">Consultar</button><a class="boton" href="https://www.google.com/maps/search/?api=1&query=Cosme+Beccar+353+San+Isidro" target="_blank" rel="noopener">Cómo llegar</a></div></div></section>
+</main>
+<footer><p>Página de muestra hecha por Zapla Studio para Casa Jungla. Los horarios y lo que incluye cada clase son de su Instagram y hay que confirmarlos. Las fotos son de su Instagram. Las inscripciones y los pedidos son de prueba y no se envían.</p></footer>
+<dialog aria-labelledby="d-t"><button class="cerrar" type="button" aria-label="Cerrar">×</button><div class="d"><h2 id="d-t"></h2><form><fieldset class="op"><legend></legend><label><input type="radio" name="o" checked><span></span></label><label><input type="radio" name="o"><span></span></label></fieldset><label>Tu nombre<input class="campo" id="nombre" autocomplete="name" required maxlength="40"></label><button class="boton lleno">Enviar</button><p class="nota">Es una prueba: no se envía nada.</p></form><div id="ok" tabindex="-1" hidden><p style="margin-top:14px">Este es el mensaje que les llegaría:</p><pre></pre><button class="boton lleno" type="button" style="width:100%">Listo</button></div></div></dialog>
+<script src="torno.min.js"></script>
+<script>
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// hojas del mural
+$$('.fronda').forEach(s=>{let p='<path d="M97 400C92 270 104 140 100 24l4 0C110 140 100 270 105 400Z"/>';for(let i=0;i<8;i++){const y=60+i*40,l=52+22*Math.sin(i/7*2.7);for(const k of[-1,1])p+=`<path transform="translate(100 ${y}) rotate(${k*(26+i*4)}) scale(${k} 1)" d="M0 0C${l*.35} ${-l*.18} ${l*.55} ${-l*.7} ${l*.3} ${-l*1.25}C${-l*.12} ${-l*.8} ${-l*.16} ${-l*.35} 0 0Z"/>`}s.innerHTML=p+'<path d="M102 40C122 18 116 -4 102 -24C88 -4 84 18 102 40Z"/>'});
+// torno
+const F={cuenco:'Cuenco',taza:'Vaso',florero:'Florero',plato:'Plato'},E={cobalto:'#2c5f9e',turquesa:'#2f9a9b',celadon:'#a9c4a4',miel:'#a8641f',nieve:'#efe9dc'},EN={cobalto:'Azul cobalto',turquesa:'Turquesa',celadon:'Verde celadón',miel:'Miel',nieve:'Blanco'};
+$('#formas').innerHTML=Object.entries(F).map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="false">${n}</button>`).join('');
+$('#colores').innerHTML=Object.entries(E).map(([k,c],i)=>`<button type="button" data-k="${k}" style="--c:${c}" aria-label="${EN[k]}" aria-pressed="${!i}"></button>`).join('');
+const guia=t=>$('#guia').textContent=t,H=$('#hornear');let to;
+const marca=(g,k)=>$$(g+' button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==k));
+function cambio(q){if(q=='mano'){marca('#formas','');guia('Muy bien. Cuando te guste, al horno')}
+ if(q=='horno'){H.disabled=true;H.textContent='Horneando';$('#formas').style.visibility='hidden';guia('Al horno, a más de mil grados')}
+ if(q=='listo'){H.disabled=false;H.textContent='Hacer otra';$('#formas').hidden=true;$('#formas').style.visibility='';$('#colores').hidden=false;guia('Tu primera pieza. Probá otro esmalte')}
+ if(q=='barro'){H.textContent='Hornear';$('#colores').hidden=true;$('#formas').hidden=false;guia('Apoyá el dedo y movelo de costado')}}
+try{to=Torno($('#torno'),{quieto,cambio});setTimeout(()=>{to.forma('cuenco');marca('#formas','cuenco')},quieto?0:900)}catch(e){$('#rueda').innerHTML='<img src="mesa.webp" alt="Un cuenco de cerámica sobre la mesa del taller" style="width:100%;height:100%;object-fit:cover">'}
+if(to){$('#formas').onclick=e=>{const b=e.target.closest('button');if(b){to.forma(b.dataset.k);marca('#formas',b.dataset.k)}};
+$('#colores').onclick=e=>{const b=e.target.closest('button');if(b){to.color(b.dataset.k);marca('#colores',b.dataset.k);guia(EN[b.dataset.k])}};
+H.onclick=()=>to.cocido?to.barro():to.hornear()}
+// clases (horarios de su Instagram)
+const S=[['Lunes','17 a 19','19 a 21'],['Martes','10 a 12','17 a 19','19 a 21'],['Miércoles','16 a 18','18 a 20'],['Jueves','17 a 19','19 a 21'],['Viernes','10 a 12'],['Sábado','10 a 12']];
+$('#semana').innerHTML=S.map(([d,...h])=>`<div><h3>${d}</h3>${h.map(x=>`<button type="button" data-d="${d}" data-h="${x}" aria-label="${d} de ${x}">${x}</button>`).join('')}</div>`).join('');
+const dl=$('dialog');let msj;
+function abre(t,l,a,b,f){$('#d-t').textContent=t;$('.op legend').textContent=l;const s=$$('.op span');s[0].textContent=a;s[1].textContent=b;$('.op input').checked=true;msj=f;$('.d form').hidden=false;$('#ok').hidden=true;dl.showModal()}
+const elige=()=>$('.op label:has(:checked) span').textContent.toLowerCase();
+$('#semana').onclick=e=>{const b=e.target.closest('button');if(!b)return;const{d,h}=b.dataset;abre(`${d}, ${h} hs`,'¿Hiciste cerámica antes?','Es mi primera vez','Ya hice',n=>`Hola, soy ${n}. Quiero anotarme a la clase de los ${d.toLowerCase().replace('sábado','sábados')} de ${h} hs. ${elige()=='ya hice'?'Ya hice cerámica antes.':'Es mi primera vez.'}`)};
+$('#consulta').onclick=()=>abre('Consultar fecha','¿Qué te interesa?','Un workshop','Un evento privado',n=>`Hola, soy ${n}. Quiero consultar por ${elige()}.`);
+$('.d form').onsubmit=e=>{e.preventDefault();fin(msj($('#nombre').value.trim()))};
+function fin(t){$('#ok pre').textContent=t;$('.d form').hidden=true;$('#ok').hidden=false;$('#d-t').textContent='¡Gracias!';if(!dl.open)dl.showModal();$('#ok').focus()}
+$('.cerrar').onclick=$('#ok button').onclick=()=>dl.close();dl.onclick=e=>{if(e.target==dl)dl.close()};
+// gift card
+const tj=()=>{$('#cara b').textContent=$('#para').value.trim()?'Para '+$('#para').value.trim():'Para vos';$('#cara .q').textContent='Un mes de clases de cerámica'+($('#de').value.trim()?', de parte de '+$('#de').value.trim():'')};$('#para').oninput=$('#de').oninput=tj;
+$('#regalo form').onsubmit=e=>{e.preventDefault();fin(`Hola, quiero regalar un mes de clases.\nPara: ${$('#para').value.trim()}\nDe parte de: ${$('#de').value.trim()}`)};
+if(!quieto){const t=$('#tarjeta');t.onpointermove=e=>{const b=t.getBoundingClientRect();$('#cara').style.transform=`rotateY(${((e.clientX-b.left)/b.width-.5)*14}deg) rotateX(${(.5-(e.clientY-b.top)/b.height)*12}deg)`};t.onpointerleave=()=>$('#cara').style.transform=''}
+addEventListener('scroll',()=>$('#arriba').classList.toggle('fija',scrollY>innerHeight*.3),{passive:true});
+</script>
+</body>
+</html>
