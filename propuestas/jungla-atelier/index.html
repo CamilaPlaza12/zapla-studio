@@ -166,8 +166,8 @@ $('#colores').innerHTML=Object.entries(E).map(([k,c],i)=>`<button type="button" 
 const guia=t=>$('#guia').textContent=t,H=$('#hornear');let to;
 const marca=(g,k)=>$$(g+' button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==k));
 function cambio(q){if(q=='mano'){marca('#formas','');guia('Muy bien. Cuando te guste, al horno')}
- if(q=='horno'){H.disabled=true;H.textContent='Horneando';$('#formas').hidden=true;guia('Al horno, a más de mil grados')}
- if(q=='listo'){H.disabled=false;H.textContent='Hacer otra';$('#colores').hidden=false;guia('Tu primera pieza. Probá otro esmalte')}
+ if(q=='horno'){H.disabled=true;H.textContent='Horneando';$('#formas').style.visibility='hidden';guia('Al horno, a más de mil grados')}
+ if(q=='listo'){H.disabled=false;H.textContent='Hacer otra';$('#formas').hidden=true;$('#formas').style.visibility='';$('#colores').hidden=false;guia('Tu primera pieza. Probá otro esmalte')}
  if(q=='barro'){H.textContent='Hornear';$('#colores').hidden=true;$('#formas').hidden=false;guia('Apoyá el dedo y movelo de costado')}}
 try{to=Torno($('#torno'),{quieto,cambio});setTimeout(()=>{to.forma('cuenco');marca('#formas','cuenco')},quieto?0:900)}catch(e){$('#rueda').innerHTML='<img src="mesa.webp" alt="Un cuenco de cerámica sobre la mesa del taller" style="width:100%;height:100%;object-fit:cover">'}
 if(to){$('#formas').onclick=e=>{const b=e.target.closest('button');if(b){to.forma(b.dataset.k);marca('#formas',b.dataset.k)}};
