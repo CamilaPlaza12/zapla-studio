@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Granero, cocina y grill en Rincón de Milberg</title>
+<meta name="claude:search" content="Propuesta de diseño de Zapla Studio para Granero, restaurante de Rincón de Milberg. En la portada se elige salón o jardín, de día o de noche. El menú de diciembre de 2026 se abre completo, con precios. Siguen la huerta, el pedido de presupuesto para eventos y una reserva de prueba.">
+<meta name="description" content="Restaurante con jardín y huerta. También eventos. Olivares 190, Rincón de Milberg. Martes a domingos desde las 12.">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#cfe0e4">
+<meta property="og:title" content="Una página para Granero"><meta property="og:description" content="Muestra de diseño de Zapla Studio"><meta property="og:type" content="website">
+<meta property="og:url" content="https://zaplastudio.com/propuestas/granero/"><meta property="og:image" content="https://zaplastudio.com/propuestas/granero/og.jpg">
+<style>
+@font-face{font-family:Titulo;src:url(titulo.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Texto;src:url(texto.woff2) format('woff2');font-weight:300 900;font-display:swap}
+:root{--fondo:#fff;--claro:#fff;--tinta:#261a15;--acento:#a8431f;--suave:#eef3f4;--radio:14px;--peso:400;--lado:clamp(18px,5vw,84px);--barra:#fff;--barra-t:#261a15}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{background:var(--fondo);color:var(--tinta);font:400 17.5px/1.5 Texto,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}a{color:inherit}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
+h1,h2,h3,.t{font-family:Titulo,Georgia,serif;text-wrap:balance;font-weight:var(--peso,600);line-height:1.02}
+h2{font-size:clamp(40px,5.6vw,80px)}
+.boton{display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 24px;border-radius:var(--radio);background:var(--claro);box-shadow:0 0 0 2px var(--tinta) inset;color:var(--tinta);font-weight:600;text-decoration:none;text-align:center;line-height:1.2;transition:background .2s,color .2s,box-shadow .2s}
+.lleno{background:var(--acento);color:var(--sobre,#fff);box-shadow:none}
+@media(hover:hover){.boton:hover{background:var(--tinta);color:var(--claro);box-shadow:none}}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nota{font-size:15.5px;opacity:.82}
+#arriba{position:fixed;z-index:20;inset:0 0 auto;height:66px;padding:0 var(--lado);display:flex;align-items:center;gap:30px;background:var(--barra,var(--tinta));color:var(--barra-t,var(--claro));transform:translateY(-100%);visibility:hidden;transition:transform .3s,visibility .3s}
+#arriba.fija{transform:none;visibility:visible}
+#arriba>a{font:var(--peso,600) 25px/1 Titulo;text-decoration:none;white-space:nowrap}
+#arriba nav{margin-left:auto;display:flex;gap:28px}#arriba nav a{text-decoration:none;font-weight:550;padding:12px 0}#arriba nav a:hover{text-decoration:underline;text-underline-offset:6px}
+#arriba button{min-height:44px;padding:0 20px;border-radius:var(--radio);background:var(--acento);color:var(--sobre,#fff);font-weight:600}
+footer{padding:30px var(--lado) 44px;font-size:15.5px}footer p{max-width:90ch}
+dialog{border:0;padding:0;margin:auto;width:min(600px,100%);max-width:none;max-height:min(94dvh,900px);background:var(--claro);color:var(--tinta);border-radius:calc(var(--radio) + 4px);overflow-y:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#0d0c0cb8}dialog[open]{animation:sube .4s cubic-bezier(.2,.85,.3,1)}@keyframes sube{from{transform:translateY(40px);opacity:0}}
+.d-cab{position:sticky;top:0;z-index:2;background:var(--acento);color:var(--sobre,#fff);padding:14px 14px 14px 26px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.d-cab h2{font-size:34px}.d-cab button{flex:none;width:48px;height:48px;border-radius:var(--radio);background:var(--claro);color:var(--tinta);font-size:26px;line-height:1}
+.d-c{padding:20px 26px 28px}.et{font-weight:650;margin:18px 0 8px;display:block}.d-c .et:first-child{margin-top:0}
+.fechas{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin:0 -26px;padding:3px 26px}
+.fechas button{flex:none;width:66px;height:72px;font-size:15px;line-height:1.15}.fechas b{display:block;font:var(--peso,600) 25px/1.05 Titulo}
+.horas{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:7px}.horas button{min-height:46px;font-weight:550}
+.fechas button,.horas button,.op button{border-radius:var(--radio);background:#fff;box-shadow:0 0 0 1.5px #0004 inset}
+.op{display:flex;flex-wrap:wrap;gap:7px}.op button{min-height:46px;padding:0 16px;font-weight:550}
+.fechas [aria-pressed=true],.horas [aria-pressed=true],.op [aria-pressed=true]{background:var(--tinta);color:var(--claro);box-shadow:none}
+.aviso{background:var(--suave);padding:12px 16px;border-radius:var(--radio);margin-top:12px;font-weight:550;line-height:1.35}
+.fila{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:16px}.fila>span{font-weight:650}
+.paso{display:flex;align-items:center;gap:6px}.paso button{width:48px;height:48px;border-radius:var(--radio);box-shadow:0 0 0 1.5px var(--tinta) inset;font-size:22px}.paso span{min-width:44px;text-align:center;font:var(--peso,600) 28px/1 Titulo}
+.campo{width:100%;min-height:52px;border:1.5px solid #0008;border-radius:var(--radio);background:#fff;padding:0 14px;font-size:17px}textarea.campo{padding:12px 14px;height:86px;resize:vertical}
+.d-c form .lleno{width:100%;margin:20px 0 10px}.d-c .boton:disabled{background:#0002;color:var(--tinta);opacity:.75;cursor:default}
+pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;box-shadow:0 0 0 1.5px #0003;border-radius:var(--radio);padding:16px 18px;margin:14px 0 20px}
+.listo .t{font-size:34px;margin-bottom:8px}
+#botones-celu{display:none}
+@media(max-width:860px){#arriba nav{display:none}#arriba button{margin-left:auto}#arriba{height:60px}
+#botones-celu{display:grid;padding:16px 16px 20px}#botones-celu .boton{padding:0 8px}
+dialog{margin:auto 0 0;width:100%;max-height:94dvh;border-radius:12px 12px 0 0}.d-c{padding:18px 18px 24px}.fechas{margin:0 -18px;padding:3px 18px}.d-cab{padding-left:18px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* sin recorte en celulares angostos */@media(max-width:860px){#arriba{gap:12px}#arriba>a{font-size:clamp(18px,5.4vw,24px);min-width:0;flex:0 1 auto}#arriba button{flex:none;padding:0 16px;font-size:16.5px}}
+.paso input{width:76px;height:48px;border:1.5px solid currentColor;border-radius:14px;background:#fff;color:inherit;text-align:center;font:600 22px/1 Texto,sans-serif}
+
+/* terminaciones: botones, campos y aire */
+:root{--fle:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 12' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 6h17M13 1l5 5-5 5'/%3E%3C/svg%3E") center/contain no-repeat}
+.boton{min-height:60px;border-radius:99px;box-shadow:none;background:var(--claro);color:var(--tinta);font-weight:600;letter-spacing:-.005em;padding:0 28px;gap:14px}
+.boton::after,.fle::after{content:"";width:20px;height:12px;flex:none;background:currentColor;-webkit-mask:var(--fle);mask:var(--fle);transition:transform .3s}
+@media(hover:hover){.boton:hover{background:var(--tinta);color:var(--claro)}.boton:hover::after,.fle:hover::after{transform:translateX(5px)}}
+.boton.osc,.lleno{background:var(--tinta);color:var(--claro)}@media(hover:hover){.boton.osc:hover,.lleno:hover{background:var(--acento);color:var(--sobre,#fff)}}
+.d-c .boton::after{display:none}
+#arriba button{border-radius:99px;padding:0 22px}
+.paso button{border-radius:50%;box-shadow:none;background:var(--suave)}
+.d-cab{background:var(--claro);color:var(--tinta);padding-top:22px}.d-cab button{border-radius:50%;background:var(--suave)}
+.fechas button,.horas button{border-radius:14px;box-shadow:none;background:var(--suave)}.op button{border-radius:99px;box-shadow:none;background:var(--suave);padding:0 20px}
+.fechas button{width:68px;height:78px}.horas{grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:9px}.horas button{min-height:50px;font-variant-numeric:tabular-nums}.et{margin-top:24px}
+.campo{border-radius:14px;border-color:#0003}dialog{border-radius:26px}pre{border-radius:18px;box-shadow:none;background:var(--suave)}.aviso{border-radius:14px}
+.sec{padding:clamp(92px,10.5vw,168px) var(--lado)}
+.sec>.cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 60px;margin-bottom:clamp(38px,4.6vw,72px)}.cab p{max-width:30em}
+.rd{border-radius:clamp(20px,2vw,30px);overflow:hidden}
+@media(max-width:860px){.boton{min-height:58px}.dos .boton{padding:0 12px;gap:10px;white-space:nowrap}dialog{border-radius:26px 26px 0 0}}
+
+h1,h2,h3,.t{letter-spacing:-.03em}h2{font-size:clamp(44px,6.4vw,100px)}
+#arriba{box-shadow:0 1px 0 #261a151a}
+/* portada */
+#porta{--f:#cfe0e4;--x:#261a15;position:relative;background:var(--f);color:var(--x);min-height:max(100svh,720px);padding:26px var(--lado) 26px;display:flex;flex-direction:column;transition:background 1s,color 1s;overflow:hidden}
+#porta.noche{--f:#21140f;--x:#fbead2}
+#porta::before{content:"";position:absolute;left:62.4%;top:44%;width:92vw;aspect-ratio:1;translate:-50% -50%;background:radial-gradient(circle,#ff9d3c70,#ff8c2826 34%,#0000 66%);opacity:0;transition:opacity 1s}#porta.noche::before{opacity:1}
+#porta nav{display:flex;gap:34px;font-weight:550;position:relative;z-index:4}#porta nav a{text-decoration:none;padding:10px 0}#porta nav a:hover{text-decoration:underline;text-underline-offset:7px}
+#porta h1{font-size:clamp(120px,min(21.4vw,40vh),420px);line-height:.92;letter-spacing:-.055em;margin:1vh 0 2vh -.035em;position:relative}
+#base{margin-top:auto;display:grid;grid-template-columns:1.12fr 1fr 1fr 1fr;gap:clamp(12px,1.4vw,24px);align-items:end;position:relative}
+#ctl p{font-size:clamp(19px,1.5vw,23px);line-height:1.35;max-width:16em;margin-bottom:26px}
+.sg{display:flex;background:#fff;color:#261a15;border-radius:99px;padding:6px;margin-bottom:10px;width:min(100%,300px)}.sg button{flex:1;min-height:46px;border-radius:99px;font-weight:600;transition:background .3s,color .3s}.sg [aria-pressed=true]{background:#261a15;color:#fff}
+#ctl .dos{margin-top:22px;width:min(100%,330px)}#ctl .boton{padding:0 14px;white-space:nowrap}
+.v{position:relative;height:clamp(300px,47vh,560px)}.v:nth-child(3){height:clamp(210px,31vh,380px)}
+.v img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05);transition:opacity .9s,transform 1.6s cubic-bezier(.2,.7,.2,1)}.v img.on{opacity:1;transform:none}
+#lampara{position:absolute;z-index:3;top:0;left:62.4%;translate:-50% 0;width:27vw;height:calc(100% - 26px - clamp(210px,31vh,380px) + 3vw);pointer-events:none}
+/* tapas del menú */
+#carta .cab .boton{background:var(--tinta);color:#fff}@media(hover:hover){#carta .cab .boton:hover{background:var(--acento)}}
+#tapas{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.4vw,22px)}
+#tapas button{position:relative;aspect-ratio:1.16;text-align:left;color:#fff}#tapas img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}#tapas button::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(#21140f00,#21140fd0)}
+#tapas span{position:absolute;z-index:1;left:24px;bottom:18px;font:400 clamp(28px,2.6vw,42px)/1.05 Titulo;letter-spacing:-.02em}@media(hover:hover){#tapas button:hover img{transform:scale(1.05)}}
+/* menú a pantalla completa */
+#menu{width:100%;height:100dvh;max-width:none;max-height:none;margin:0;border-radius:0;background:#fff}
+#menu .tapa{display:flex;justify-content:space-between;align-items:center;padding:22px var(--lado) 8px}#menu h2{font-size:clamp(44px,5vw,76px)}
+#menu .x{width:52px;height:52px;border-radius:50%;background:var(--tinta);color:#fff;display:grid;place-items:center;position:fixed;z-index:4;right:var(--lado);top:20px}#menu .x svg{width:20px}
+#cats{position:sticky;top:0;z-index:3;background:#fff;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:12px calc(var(--lado) + 70px) 12px var(--lado)}#cats button{flex:none;min-height:48px;padding:0 20px;border-radius:99px;background:var(--suave);font-weight:600;transition:background .25s,color .25s}#cats [aria-pressed=true]{background:var(--tinta);color:#fff}
+#hoja{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(30px,5vw,90px);padding:18px var(--lado) 70px;align-items:start}#hoja .rd{position:sticky;top:90px;height:calc(100dvh - 130px)}#hoja img{width:100%;height:100%;object-fit:cover;animation:en .6s both}@keyframes en{from{opacity:0;transform:scale(1.03)}}
+#lista{list-style:none;padding:0}#lista li{display:grid;grid-template-columns:1fr auto;gap:2px 26px;padding:18px 0;border-bottom:1px solid #261a151f}#lista h3{font-size:clamp(23px,1.9vw,29px);letter-spacing:-.02em;line-height:1.15}#lista p{grid-column:1;max-width:36em;line-height:1.4;opacity:.8}#lista .p{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;padding-top:5px}
+#hoja .nota{margin-top:24px}
+#porta .es,#arriba .mh{display:none}
+/* huerta */
+#huerta{background:#dfe8cf;display:grid;grid-template-columns:repeat(12,1fr);gap:0 clamp(14px,2vw,32px);align-items:end}
+#huerta .a{grid-column:1/7;aspect-ratio:.86}#huerta .b{grid-column:8/13}#huerta .b .rd{aspect-ratio:1.05;margin-bottom:clamp(44px,5vw,84px)}#huerta img{width:100%;height:100%;object-fit:cover}#huerta p{margin-top:24px;font-size:19px;max-width:28em}
+/* eventos */
+#eventos{background:#21140f;color:#fbead2;display:grid;grid-template-columns:1fr minmax(0,520px);gap:clamp(44px,8vw,140px);align-items:center}#eventos :focus-visible{outline-color:#fbead2}
+#eventos ul{list-style:none;padding:0;margin-top:44px;font:400 clamp(24px,2.1vw,32px)/1.2 Titulo}#eventos li{padding:15px 0}#eventos li+li{border-top:1px solid #fbead22e}
+#pres{background:#fff;color:var(--tinta);padding:clamp(26px,2.8vw,44px)}#pres :focus-visible{outline-color:var(--acento)}#pres .et:first-child{margin-top:0}
+.op button{background:var(--suave)}.op [aria-pressed=true]{background:var(--tinta);color:#fff}
+#pres output{display:block;font:400 46px/1 Titulo;margin:4px 0 12px}
+input[type=range]{width:100%;height:44px;accent-color:var(--tinta);background:none}#pres .lleno{width:100%;margin-top:28px}select.campo{background:var(--suave);border:0}
+/* lugar */
+#lugar{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,120px);align-items:center}#lugar .rd{aspect-ratio:.92}#lugar img{width:100%;height:100%;object-fit:cover}
+dl{display:grid;grid-template-columns:auto 1fr;gap:12px 34px;margin:36px 0 38px}dt{font-weight:600}dd{margin:0}
+#lugar .dos .boton{background:var(--suave)}@media(hover:hover){#lugar .dos .boton:hover{background:var(--tinta)}}
+footer{opacity:.85}
+@media(max-width:1180px) and (min-width:861px){#base{grid-template-columns:1.3fr 1fr 1fr}#base .v:nth-child(4){display:none}#lampara,#porta::before{left:82%}#ctl .dos{grid-template-columns:1fr}#lampara{width:32vw}}
+@media(max-width:860px){
+ .sec{padding-top:64px;padding-bottom:64px}#carta{padding-top:34px}
+ #porta{--p:76px;min-height:0;padding:16px 16px 14px}#porta .es{display:block;height:var(--p);max-width:69vw;font-size:16px;line-height:1.35;font-weight:550}
+ #arriba .mh{display:block;margin-left:auto;font:600 16.5px/1 Texto;padding:14px 4px}#arriba button{margin-left:0}
+#porta nav,#ctl p,#ctl .dos{display:none}#porta h1{font-size:27vw;margin:0 0 6px -.03em}
+ #base{grid-template-columns:1fr 1fr;gap:12px;margin:0}#ctl{grid-column:1/-1;order:3;display:grid;grid-template-columns:1fr 1fr;gap:8px}.sg{margin:0;width:auto;padding:5px}.sg button{min-height:44px;font-size:16px}
+ .v:nth-child(n){height:min(104vw,47svh)}.v:nth-child(3){height:min(56vw,25svh)}.v:nth-child(4){display:none}
+ #lampara{left:74%;width:64vw;height:calc(16px + 24.9vw + 6px + var(--p) + min(104vw,47svh) - min(56vw,25svh) + 6vw)}#porta::before{left:74%;width:190vw}
+ #botones-celu{padding-top:14px}#botones-celu .boton{background:var(--tinta);color:#fff}
+ #carta .cab{margin-bottom:24px;gap:16px}#carta .cab .boton{width:100%}#tapas{grid-template-columns:1fr 1fr}#tapas button{aspect-ratio:.94}#tapas span{left:16px;bottom:13px;font-size:25px}
+ #menu .tapa{padding-top:16px}#menu .x{top:14px}#hoja{display:block;padding-top:6px}#hoja .rd{position:static;height:54vw;margin-bottom:8px}#lista li{padding:16px 0;column-gap:16px}#cats button{min-height:46px;padding:0 17px}
+ #huerta{display:block}#huerta .a{aspect-ratio:.95}#huerta .b{margin-top:44px}#huerta .b .rd{margin-bottom:44px;margin-left:22%}#huerta .b{display:flex;flex-direction:column-reverse}#huerta .b .rd{margin:44px 0 0 22%}
+ #eventos,#lugar{grid-template-columns:minmax(0,1fr)}#lugar .rd{aspect-ratio:1}
+}
+</style></head><body>
+<header id="arriba"><a href="#porta">Granero</a><nav><a href="#menu" data-menu>Menú</a><a href="#huerta">Huerta</a><a href="#eventos">Eventos</a><a href="#lugar">Cómo llegar</a></nav><a class="mh" href="#menu" data-menu>Menú</a><button class="reservar" type="button">Reservar</button></header>
+<main>
+<section id="porta" data-portada><nav><a href="#menu" data-menu>Menú</a><a href="#huerta">Huerta</a><a href="#eventos">Eventos</a><a href="#lugar">Cómo llegar</a></nav><h1>Granero</h1><p class="es">Restaurante con jardín y huerta en Rincón de Milberg. Hacemos eventos.</p>
+ <div id="base"><div id="ctl"><p>Restaurante con jardín y huerta en Rincón de Milberg. También hacemos eventos.</p><div class="sg" role="group" aria-label="Lugar"><button type="button" data-l="s">Salón</button><button type="button" data-l="j">Jardín</button></div><div class="sg" role="group" aria-label="Momento"><button type="button" data-m="d">Día</button><button type="button" data-m="n">Noche</button></div><div class="dos"><a class="boton" href="#menu" data-menu>Ver menú</a><button class="boton reservar" type="button">Reservar</button></div></div><div class="v rd"></div><div class="v rd"></div><div class="v rd"></div></div>
+ <canvas id="lampara" aria-hidden="true"></canvas></section>
+<div class="dos" id="botones-celu"><a class="boton" href="#menu" data-menu>Ver menú</a><button class="boton reservar" type="button">Reservar</button></div>
+<section id="carta" class="sec"><div class="cab"><h2>Del fuego<br>a la mesa</h2><a class="boton" href="#menu" data-menu>Ver el menú completo</a></div><div id="tapas"></div></section>
+<section id="huerta" class="sec"><div class="a rd"><img src="jd3.webp" alt="Cosecha de hojas verdes en la mesa larga del jardín" loading="lazy"></div><div class="b"><div class="rd"><img src="quinotos.webp" alt="Cosecha de quinotos al lado del granero" loading="lazy"></div><div><h2>La huerta está al lado</h2><p>Hojas, aromáticas y cítricos salen de los canteros del jardín. Parte del granero está hecha con materiales recuperados y tiene paneles solares.</p></div></div></section>
+<section id="eventos" class="sec"><div><h2>Tu fiesta,<br>en el granero</h2><ul><li>Salón exclusivo</li><li>Espacio al aire libre</li><li>Galería calefaccionada</li><li>Capilla en el predio</li><li>Estacionamiento para invitados</li></ul></div>
+ <form id="pres" class="rd"><span class="et">Qué festejan</span><div class="op"><button type="button" aria-pressed="true">Casamiento</button><button type="button" aria-pressed="false">Cumpleaños</button><button type="button" aria-pressed="false">Empresa</button><button type="button" aria-pressed="false">Otro</button></div><label class="et" for="inv">Cuántas personas</label><input class="campo" id="inv" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="Escribí el número" required><label class="et" for="mes">Para cuándo</label><select class="campo" id="mes"></select><button class="boton lleno">Pedir presupuesto</button><div id="pr-ok" tabindex="-1" hidden><p style="margin-top:18px">Este es el mensaje que les llegaría. Es una prueba: no se envía nada.</p><pre style="margin-bottom:0"></pre></div></form></section>
+<section id="lugar" class="sec"><div class="rd"><img src="cocina.webp" alt="La cocina a la vista, con el cartel de letras y el horno de barro" loading="lazy"></div><div><h2>Te esperamos</h2><dl><dt>Dónde</dt><dd>Olivares 190, Rincón de Milberg, Tigre</dd><dt>Martes a jueves</dt><dd>de 12 a 24</dd><dt>Viernes a domingos</dt><dd>de 12 a 1</dd><dt>Auto</dt><dd>Estacionamiento propio</dd></dl><div class="dos"><a class="boton" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Granero+Cocina+Grill+Olivares+190+Rinc%C3%B3n+de+Milberg">Cómo llegar</a><a class="boton" target="_blank" rel="noopener" href="https://wa.me/5491161837401">WhatsApp</a></div></div></section>
+</main>
+<dialog id="menu" aria-labelledby="m-t"><div class="tapa"><h2 id="m-t">Menú</h2><button class="x" type="button" aria-label="Cerrar el menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div><div id="cats" role="group" aria-label="Partes del menú"></div><div id="hoja"><div class="rd"></div><div><ul id="lista"></ul><p class="nota">Servicio de mesa, $4.000. En efectivo, 15% de descuento. Hay opciones sin TACC: consultalas al pedir.</p></div></div></dialog>
+<footer><p>Página de muestra hecha por Zapla Studio para Granero. Las fotos son de su Instagram. El menú y los precios son los de su carta de diciembre de 2026. Los horarios de reserva son de ejemplo y hay que confirmarlos con ustedes. Las reservas y los pedidos son de prueba y no se envían.</p></footer>
+<script src="lampara.min.js"></script>
+<script>
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
+const DIAS=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const ya=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'America/Argentina/Buenos_Aires'})),fecha=i=>{const f=ya();f.setHours(0,0,0,0);f.setDate(f.getDate()+i);return f};
+const pers=n=>n==1?'1 persona':n+' personas',quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+new IntersectionObserver(([e])=>$('#arriba').classList.toggle('fija',!e.isIntersecting),{rootMargin:'-70px 0px 0px'}).observe($('[data-portada]'));
+/* cantidad que se escribe: avisa con cada número válido y al salir muestra el que quedó */
+function escribe(q,pone,vale){q.onfocus=()=>q.select();q.oninput=()=>{q.value=q.value.replace(/[^0-9]/g,'');if(+q.value)pone(+q.value)};q.onblur=()=>q.value=vale()}
+/* reserva de prueba: no envía nada. o={titulo,boton,horas(fecha)->[],extra,aviso(e,f),mensaje(e,f),max} */
+function Reserva(o){const d=document.createElement('dialog');d.id='reserva';d.setAttribute('aria-labelledby','r-t');
+ d.innerHTML=`<div class="d-cab"><h2 id="r-t">${o.titulo}</h2><button type="button" aria-label="Cerrar">×</button></div><div class="d-c"><form><span class="et">Día</span><div class="fechas"></div><p class="aviso" hidden></p><span class="et">Hora</span><div class="horas"></div><div class="fila"><span>Personas</span><div class="paso"><button type="button" data-p="-1" aria-label="Una persona menos">−</button><input inputmode="numeric" autocomplete="off" maxlength="3" aria-label="Cuántas personas"><button type="button" data-p="1" aria-label="Una persona más">+</button></div></div>${o.extra||''}<label class="et" for="nombre">Tu nombre</label><input class="campo" id="nombre" autocomplete="given-name" required maxlength="40"><button class="boton lleno ok"></button><p class="nota">Es una prueba: no se envía nada.</p></form><div class="listo" tabindex="-1" hidden><p class="t">${o.ok||'¡Mesa lista!'}</p><p>Este es el mensaje que les llegaría:</p><pre></pre><button class="boton" type="button">Hacer otra reserva</button></div></div>`;
+ document.body.append(d);const e={i:0,h:'',p:2,d},H=i=>{const f=fecha(i),n=ya(),a=n.getHours()+n.getMinutes()/60+.5;return o.horas(f).filter(x=>i||x>=a)},T=x=>`${Math.floor(x)}:${x%1?'30':'00'}`;
+ const L=[...Array(24).keys()].filter(i=>H(i).length).slice(0,14);e.i=L[0];
+ $('.fechas',d).innerHTML=L.map(i=>{const f=fecha(i);return`<button type="button" data-i="${i}" aria-label="${DIAS[f.getDay()]} ${f.getDate()}">${i?DIAS[f.getDay()].slice(0,3):'hoy'}<b>${f.getDate()}</b></button>`}).join('');
+ const cu=()=>{const f=fecha(e.i);return`${DIAS[f.getDay()]} ${f.getDate()} de ${MES[f.getMonth()]}`};
+ function pinta(){const l=H(e.i).map(T);if(!l.includes(e.h))e.h='';$$('.fechas button',d).forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==e.i));$('.horas',d).innerHTML=l.map(x=>`<button type="button" aria-pressed="${x==e.h}">${x}</button>`).join('');{const q=$('.paso input',d);if(q!=document.activeElement)q.value=e.p}
+  const a=o.aviso?o.aviso(e,fecha(e.i)):'';$('.aviso',d).hidden=!a;$('.aviso',d).textContent=a||'';const k=$('.ok',d);k.disabled=!e.h;k.textContent=e.h?`Reservar ${DIAS[fecha(e.i).getDay()]} ${e.h}, ${pers(e.p)}`:'Elegí una hora'}
+ d.addEventListener('click',ev=>{const b=ev.target.closest('button');if(ev.target==d||b&&b.closest('.d-cab'))return d.close();if(!b)return;if(b.dataset.i){e.i=+b.dataset.i;pinta()}else if(b.closest('.horas')){e.h=b.textContent;pinta()}else if(b.dataset.p){e.p=Math.min(o.max||999,Math.max(1,e.p+ +b.dataset.p));pinta()}else if(b.closest('.listo')){$('form',d).hidden=false;$('.listo',d).hidden=true}});
+ escribe($('.paso input',d),n=>{e.p=Math.min(o.max||999,n);pinta()},()=>e.p);
+ d.addEventListener('change',pinta);
+ $('form',d).onsubmit=ev=>{ev.preventDefault();$('pre',d).textContent=o.mensaje(e,cu(),$('#nombre',d).value.trim());$('form',d).hidden=true;const l=$('.listo',d);l.hidden=false;d.scrollTop=0;l.focus()};
+ const abre=(x={})=>{if(x.dia!=null){const i=L.find(i=>fecha(i).getDay()==x.dia);if(i!=null)e.i=i}if(x.hora)e.h=x.hora;if(x.p)e.p=x.p;$('form',d).hidden=false;$('.listo',d).hidden=true;pinta();d.showModal();const b=$('.fechas [aria-pressed=true]',d);b&&b.scrollIntoView({block:'nearest',inline:'center'});};
+ $$('.reservar').forEach(b=>b.addEventListener('click',()=>abre()));return{abre,e,pinta,rango:(a,b,s=.5)=>{const r=[];for(let x=a;x<=b;x+=s)r.push(x);return r}}}
+const rango=(a,b,s=.5)=>{const r=[];for(let x=a;x<=b;x+=s)r.push(x);return r};
+
+const V={sd:['sd1.webp','sd3.webp','sd2.webp'],sn:['sn3.webp','sn2.webp','sn1.webp'],jd:['jd1.webp','jd3.webp','jd2.webp'],jn:['jn2.webp','jn1.webp','jn3.webp']};
+const ALT={sd:'El salón de día',sn:'El salón de noche',jd:'El jardín de día',jn:'El jardín de noche'};
+$$('.v').forEach((d,i)=>d.innerHTML=Object.keys(V).map(k=>`<img data-k="${k}" src="${V[k][i]}" alt="${i?'':ALT[k]}">`).join(''));
+const hr=ya().getHours();let mo=hr>=19||hr<6?'n':'d',lu='s',lam;
+function porta(){$('#porta').classList.toggle('noche',mo=='n');$$('.v img').forEach(i=>{const v=i.dataset.k==lu+mo;i.classList.toggle('on',v);i.setAttribute('aria-hidden',!v)});$$('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==lu));$$('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==mo));lam&&lam.luz(mo=='n')}
+try{lam=Lampara($('#lampara'),{quieto,toca(){}})}catch(e){$('#lampara').hidden=true}
+$('#ctl').onclick=e=>{const b=e.target.closest('.sg button');if(!b)return;if(b.dataset.l)lu=b.dataset.l;else mo=b.dataset.m;porta()};
+porta();
+// menú: nombre|precio|detalle. De su carta "Menú Granero diciembre", vista el 28/12/2026
+const CARTA=[['Entradas','tartar.webp',`Empanada de carne|8000|Frita.
+Empanada de surubí|9000|Frita.
+Chorizo de cerdo|9000|Con morrones.
+Morcilla|9000|Con ananá grillado e hinojos encurtidos.
+Salchicha parrillera de Tandil|10000|Con criolla de mango y pimientos.
+Tartar Angus|25000|De bife angosto, sobre el hueso y su tuétano asado.
+Jamón español|34000|18 meses, con pan de campo y manteca trufada.
+Provoleta Natalio Alba|19000|Con pesto de albahaca y tomates secos.
+Camembert tibio|21000|Flambeado, con miel, dátiles y cognac.
+Berenjena ahumada|14000|A la parmesana, con pomodoro.
+Mollejas grilladas|44000|Con puré de boniato y naranjas, y papas pay.
+Tortilla de papa|24000|Con alioli de cebolla, gel de morrón y chorizo colorado.`],
+['Carnes','brasa.webp',`Vacío del fino|63000|Novillo Angus al quebracho, 400 g.
+Chuletón de ojo de bife|87000|800 g, para dos.
+Ceja de ojo de bife|70000|400 g.
+Ojo de bife|67000|400 g.
+Bife de chorizo|62000|500 g.
+Lomo tournedos|64000|
+Asado del centro|62000|Cinco costillas.
+Entraña de novillo|68000|
+Vacío a la estaca|63000|Cocción lenta, 8 horas.
+Costilla a la estaca|67000|Cocción lenta, 8 horas.
+Matambrito de cerdo|42000|
+Pollo de granja al limón|35000|`],
+['Pastas','pesto.webp',`Fettuccine a la carbonara|32000|Al huevo.
+Ñoquis de sémola romanos|35000|Con crema de espinaca, champiñones y albahaca.
+Lasagna a la bolognese|35000|
+Raviolini de espinaca y ricota|37000|En estofado de picaña y pomodoro.
+Canelones de cordero|39000|Con espinacas de la huerta, pomodoro y crema. Se pueden pedir de harina de arroz.
+Fusilli fierrito al pesto|36000|Con frutos secos, cherrys asados y burrata.`],
+['Cocina','braseado.webp',`Hamburguesa de asado|34000|Con provoleta, cebolla caramelizada y papas rejilla.
+Risotto azafranado|49000|Con langostinos, tomates secos y limones encurtidos.
+Cochinillo deshuesado|64000|Con hinojos asados y puré de batatas.`],
+['Pesca','pesca.webp',`Pesca del día|47000|
+Trucha patagónica|49000|`],
+['Pizzas','cocina.webp',`Italiana|33000|Jamón de Parma, burratina, cherrys y rúcula. Al horno de barro, 26 cm.
+Fugazzetta de la nona|29000|Mozzarella, cebollas asadas y provolone.
+Margarita|29000|Mozzarella, tomates de la huerta y albahaca.`],
+['Huerta','jd3.webp',`De granja|28000|Huevos a 63°, lechugas, parmesano, zanahorias fritas y pollo confitado.
+Francesa|28000|Endivias, queso azul, espinacas, peras asadas y nuez garrapiñada.
+Granero|35000|Carpaccio de trucha ahumada, hojas verdes, mango y leche de tigre.
+Norte|30000|Remolacha asada, kale, naranja, hinojo y queso de cabra.
+Printemps|31000|Tomates orgánicos, palta, choclo y huevos de codorniz.
+Tierra|26000|Chauchas, papines andinos, huevo y portobellos grillados.`],
+['Guarniciones','tortilla.webp',`Papas fritas|9000|
+Puré de papa cremoso|10000|Con papines al hierro.
+Puré de zapallo|11000|Con cuña de calabaza.
+Vegetales grillados|12000|Al quebracho.
+Papas rejilla|12000|Con parmesano y pimentón ahumado.
+Boniatos al horno de barro|13000|Con queso azul y nueces.
+Espinacas a la crema|13000|Gratinadas con parmesano.
+Arroz basmati|14000|Con castañas y pasas de cranberry.
+Papas gratín|16000|Con crema y queso sardo, al horno de barro.`],
+['Postres','helado.webp',`Flan de dulce de leche|13000|Con crema de coco y crocante de avena.
+Milhojas de manzana invertida|14000|Con helado de americana y crema inglesa.
+Tiramisú al estilo Granero|15000|Con mascarpone de arándanos.
+Zapallos de Salta en almíbar|15000|Con queso de cabra y avellanas.
+Profiterol|16000|Con helado de cereza y salsa de chocolate.
+Degustación de crème brûlée|17000|Tradicional, banana y dulce de leche.
+Mousse de chocolate|19000|70% cacao, con castañas de cajú y naranja.
+Carro de quesos y dulces|38000|Regionales, de autor.
+Café con petit four|5500|
+Té negro o de hierbas|5000|`],
+['Cócteles','sn1.webp',`Chico Estrella|14000|Gancia, lemoncello, vino blanco, manzana verde y tomillo.
+Devils Margarita|15000|Tequila, Cointreau, lima, chile y sal cítrica.
+Caipi Mandarin|14000|Vodka, Aperol, mandarina y lima.
+Pink Tonic Granero|15000|Gin con frutos rojos, tónica y menta.
+Granero amarillo|15000|Gin, lemoncello, cordial de lima y tónica.
+Granero rojo|15000|Gin, licor de sauco y frutos rojos.
+Magic Green|15000|Gin, manzana verde, piña y coco tostado.
+Tiki Granero Colada|16000|Ron, Cointreau, Malibu y piña fresca.
+Spritz de arándanos|15000|Aperol, arándano, espumante y soda de naranja.
+Sangría en Texas|15000|Frutos rojos, tequila, pomelo y vino tinto.
+Gran pasión|14000|Ron, granada, maracuyá y naranja.
+Gold edition|15000|Martini dry, ron, limón, miel y maracuyá.
+Coquito|15000|Malibu, lima y menta.
+Negroni perfecto|17000|
+Cynar julep|13000|
+Branca sour|13000|
+Fernet con cola|13000|
+Vermouth Carpano|13000|
+Mrs. Romeberry's, sin alcohol|11000|Arándanos, romero, limón y jengibre.
+Waldorf, sin alcohol|11000|Manzana verde, lemongrass, anís y canela.
+Tropical Detox, sin alcohol|12000|Maracuyá, lima, menta y albahaca.`],
+['Bebidas','sn3.webp',`Limonada clásica o con menta y jengibre|8000|500 cc. El litro, $14.000.
+Limonada de hibiscus|8000|500 cc. El litro, $14.000.
+Limonada con frutos rojos|9000|500 cc. El litro, $17.000.
+Soda de pomelo rosado|6500|Hecha en casa, 500 cc. El litro, $12.000.
+Soda de naranja y maracuyá|7500|Hecha en casa, 500 cc. El litro, $14.000.
+Soda de ananá y frutillas|7500|Hecha en casa, 500 cc. El litro, $14.000.
+Cerveza tirada|8000|Grolsch o Blue Moon, pinta.
+Heineken sin alcohol|7000|Lata.
+Agua|5000|San Pellegrino o Acqua Panna, 750 cc, $9.500.
+Gaseosa|5000|`]].map(([n,f,t])=>({n,f,i:t.split('\n').map(l=>l.split('|'))}));
+const plata=n=>'$'+(+n).toLocaleString('es-AR'),mn=$('#menu');
+$('#cats').innerHTML=CARTA.map(c=>`<button type="button">${c.n}</button>`).join('');
+function hoja(i){const c=CARTA[i];$$('#cats button').forEach((b,j)=>b.setAttribute('aria-pressed',i==j));$('#hoja .rd').innerHTML=`<img src="${c.f}" alt="">`;$('#lista').innerHTML=c.i.map(([n,p,d])=>`<li><h3>${n}</h3><span class="p">${plata(p)}</span>${d?`<p>${d}</p>`:''}</li>`).join('')}hoja(0);
+$('#cats').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=$('#cats');hoja([...c.children].indexOf(b));c.scrollTo({left:b.offsetLeft-20,behavior:quieto?'auto':'smooth'});mn.scrollTop=0};
+// se abre en su pantalla y el botón de volver del celu lo cierra
+let propio=false;function abreMenu(i=0){if(mn.open)return;hoja(i);mn.showModal();mn.scrollTop=0;$('#cats').scrollLeft=i?$$('#cats button')[i].offsetLeft-20:0;if(location.hash!='#menu'){propio=true;location.hash='menu'}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-menu]');if(b){e.preventDefault();abreMenu()}});
+addEventListener('hashchange',()=>{if(location.hash=='#menu')abreMenu();else{propio=false;if(mn.open)mn.close()}});
+mn.addEventListener('close',()=>{if(location.hash!='#menu')return;if(propio)history.back();else try{history.replaceState(null,'',location.pathname+location.search)}catch{}propio=false});$('#menu .x').onclick=()=>mn.close();
+const TA=['Entradas','Carnes','Pastas','Pesca','Huerta','Postres'].map(n=>CARTA.findIndex(c=>c.n==n));$('#tapas').innerHTML=TA.map(i=>`<button type="button" class="rd"><img src="${CARTA[i].f}" alt="" loading="lazy"><span>${CARTA[i].n}</span></button>`).join('');
+$('#tapas').onclick=e=>{const b=e.target.closest('button');if(b)abreMenu(TA[$$('#tapas button').indexOf(b)])};
+// eventos
+const f0=ya();$('#mes').innerHTML=[...Array(12).keys()].map(i=>{const f=new Date(f0.getFullYear(),f0.getMonth()+1+i,1);return`<option>${MES[f.getMonth()]} de ${f.getFullYear()}</option>`}).join('');
+let inv='';escribe($('#inv'),n=>inv=n,()=>inv);
+$('#pres .op').onclick=e=>{const b=e.target.closest('button');if(b)$$('#pres .op button').forEach(x=>x.setAttribute('aria-pressed',x==b))};
+$('#pres').onsubmit=e=>{e.preventDefault();if(!inv)return $('#inv').focus();const t=$('#pres .op [aria-pressed=true]').textContent.toLowerCase();$('#pr-ok pre').textContent=`Hola Granero, quiero un presupuesto para ${t=='otro'?'un evento':t=='empresa'?'un evento de empresa':'un '+t}, para ${pers(inv)}, en ${$('#mes').value}. ¿Me cuentan opciones y fechas libres?`;$('#pr-ok').hidden=false;$('#pr-ok').focus()};
+// reserva
+const R=Reserva({titulo:'Reservar mesa',horas:f=>{const d=f.getDay();return d==1?[]:rango(12,15).concat(rango(20,d==0||d>4?23.5:22.5))},
+ extra:'<span class="et">Dónde</span><div class="op" id="donde"><button type="button" data-v="s">Salón</button><button type="button" data-v="j">Jardín</button></div>',
+ aviso:(e,f)=>e.p>=12?'Para 12 o más conviene pedir presupuesto de evento.':'',
+ mensaje:(e,d,n)=>`Hola Granero, soy ${n}. Quiero reservar para ${pers(e.p)} el ${d} a las ${e.h}, en el ${$('#donde [aria-pressed=true]').textContent.toLowerCase()}. ¿Me confirman?`});
+const donde=v=>$$('#donde button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v==v));donde('s');$('#donde').onclick=e=>{const b=e.target.closest('button');if(b)donde(b.dataset.v)};$$('.reservar').forEach(b=>b.addEventListener('click',()=>donde(lu)));
+if(location.hash=='#menu')abreMenu();
+</script></body></html>
