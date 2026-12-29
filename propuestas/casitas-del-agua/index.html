@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casitas del Agua, casas flotantes en San Fernando</title>
+<meta name="claude:search" content="Propuesta de diseño de Zapla Studio para Casitas del Agua, casas flotantes en alquiler en San Fernando. La portada es el río con las siete casitas dibujadas: se tocan para conocerlas y se cambia de mañana a atardecer y noche. Incluye ficha de cada casita, cómo se llega, gift card y reserva de prueba con calendario.">
+<meta name="description" content="Siete casas flotantes para dos o tres personas en San Fernando, a 40 minutos de Buenos Aires.">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0f3238">
+<meta property="og:title" content="Una página para Casitas del Agua"><meta property="og:description" content="Muestra de diseño de Zapla Studio"><meta property="og:type" content="website">
+<meta property="og:url" content="https://zaplastudio.com/propuestas/casitas-del-agua/"><meta property="og:image" content="https://zaplastudio.com/propuestas/casitas-del-agua/og.jpg">
+<style>
+@font-face{font-family:Titulo;src:url(titulo.woff2) format('woff2');font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:Texto;src:url(titulo.woff2) format('woff2');font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+:root{--fondo:#edf3f3;--claro:#fff;--tinta:#0f3238;--acento:#cf3f1f;--suave:#fbe4d9;--radio:10px;--peso:650;--lado:clamp(18px,4.5vw,72px);--barra:#0f3238}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{background:var(--fondo);color:var(--tinta);font:400 17.5px/1.5 Texto,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}a{color:inherit}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
+h1,h2,h3,.t{font-family:Titulo,Georgia,serif;text-wrap:balance;font-weight:var(--peso,600);line-height:1.02}
+h2{font-size:clamp(40px,5.6vw,80px)}
+.boton{display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 24px;border-radius:var(--radio);background:var(--claro);box-shadow:0 0 0 2px var(--tinta) inset;color:var(--tinta);font-weight:600;text-decoration:none;text-align:center;line-height:1.2;transition:background .2s,color .2s,box-shadow .2s}
+.lleno{background:var(--acento);color:var(--sobre,#fff);box-shadow:none}
+@media(hover:hover){.boton:hover{background:var(--tinta);color:var(--claro);box-shadow:none}}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nota{font-size:15.5px;opacity:.82}
+#arriba{position:fixed;z-index:20;inset:0 0 auto;height:66px;padding:0 var(--lado);display:flex;align-items:center;gap:30px;background:var(--barra,var(--tinta));color:var(--barra-t,var(--claro));transform:translateY(-100%);visibility:hidden;transition:transform .3s,visibility .3s}
+#arriba.fija{transform:none;visibility:visible}
+#arriba>a{font:var(--peso,600) 25px/1 Titulo;text-decoration:none;white-space:nowrap}
+#arriba nav{margin-left:auto;display:flex;gap:28px}#arriba nav a{text-decoration:none;font-weight:550;padding:12px 0}#arriba nav a:hover{text-decoration:underline;text-underline-offset:6px}
+#arriba button{min-height:44px;padding:0 20px;border-radius:var(--radio);background:var(--acento);color:var(--sobre,#fff);font-weight:600}
+footer{padding:30px var(--lado) 44px;font-size:15.5px}footer p{max-width:90ch}
+dialog{border:0;padding:0;margin:auto;width:min(600px,100%);max-width:none;max-height:min(94dvh,900px);background:var(--claro);color:var(--tinta);border-radius:calc(var(--radio) + 4px);overflow-y:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#0d0c0cb8}dialog[open]{animation:sube .4s cubic-bezier(.2,.85,.3,1)}@keyframes sube{from{transform:translateY(40px);opacity:0}}
+.d-cab{position:sticky;top:0;z-index:2;background:var(--acento);color:var(--sobre,#fff);padding:14px 14px 14px 26px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.d-cab h2{font-size:34px}.d-cab button{flex:none;width:48px;height:48px;border-radius:var(--radio);background:var(--claro);color:var(--tinta);font-size:26px;line-height:1}
+.d-c{padding:20px 26px 28px}.et{font-weight:650;margin:18px 0 8px;display:block}.d-c .et:first-child{margin-top:0}
+.fechas{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin:0 -26px;padding:3px 26px}
+.fechas button{flex:none;width:66px;height:72px;font-size:15px;line-height:1.15}.fechas b{display:block;font:var(--peso,600) 25px/1.05 Titulo}
+.horas{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:7px}.horas button{min-height:46px;font-weight:550}
+.fechas button,.horas button,.op button{border-radius:var(--radio);background:#fff;box-shadow:0 0 0 1.5px #0004 inset}
+.op{display:flex;flex-wrap:wrap;gap:7px}.op button{min-height:46px;padding:0 16px;font-weight:550}
+.fechas [aria-pressed=true],.horas [aria-pressed=true],.op [aria-pressed=true]{background:var(--tinta);color:var(--claro);box-shadow:none}
+.aviso{background:var(--suave);padding:12px 16px;border-radius:var(--radio);margin-top:12px;font-weight:550;line-height:1.35}
+.fila{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:16px}.fila>span{font-weight:650}
+.paso{display:flex;align-items:center;gap:6px}.paso button{width:48px;height:48px;border-radius:var(--radio);box-shadow:0 0 0 1.5px var(--tinta) inset;font-size:22px}.paso span{min-width:44px;text-align:center;font:var(--peso,600) 28px/1 Titulo}
+.campo{width:100%;min-height:52px;border:1.5px solid #0008;border-radius:var(--radio);background:#fff;padding:0 14px;font-size:17px}textarea.campo{padding:12px 14px;height:86px;resize:vertical}
+.d-c form .lleno{width:100%;margin:20px 0 10px}.d-c .boton:disabled{background:#0002;color:var(--tinta);opacity:.75;cursor:default}
+pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;box-shadow:0 0 0 1.5px #0003;border-radius:var(--radio);padding:16px 18px;margin:14px 0 20px}
+.listo .t{font-size:34px;margin-bottom:8px}
+#botones-celu{display:none}
+@media(max-width:860px){#arriba nav{display:none}#arriba button{margin-left:auto}#arriba{height:60px}
+#botones-celu{display:grid;padding:16px 16px 20px}#botones-celu .boton{padding:0 8px}
+dialog{margin:auto 0 0;width:100%;max-height:94dvh;border-radius:12px 12px 0 0}.d-c{padding:18px 18px 24px}.fechas{margin:0 -18px;padding:3px 18px}.d-cab{padding-left:18px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* sin recorte en celulares angostos */@media(max-width:860px){#arriba{gap:12px}#arriba>a{font-size:clamp(18px,5.4vw,24px);min-width:0;flex:0 1 auto}#arriba button{flex:none;padding:0 16px;font-size:16.5px}}
+.paso input{width:76px;height:48px;border:1.5px solid currentColor;border-radius:14px;background:#fff;color:inherit;text-align:center;font:600 22px/1 Texto,sans-serif}
+
+h1,h2,.t{letter-spacing:-.03em;font-stretch:88%}
+#rio{position:relative;height:max(100svh,660px);overflow:hidden;background:#9fcbe0;color:var(--tinta);transition:color .6s}
+#rio.n{color:#fff}
+#rio canvas{position:absolute;inset:0;width:100%;height:100%;cursor:pointer;touch-action:pan-y}
+#rio .arr{position:absolute;left:var(--lado);right:var(--lado);top:26px;display:flex;justify-content:space-between;align-items:flex-start;gap:24px;pointer-events:none}
+#rio .marca{font-weight:700;font-size:20px}#rio h1{font-size:clamp(52px,6.9vw,104px);line-height:.88;margin-top:14px}
+#luz{pointer-events:auto;display:flex;background:#fff;border-radius:99px;padding:4px;color:var(--tinta);flex:none}
+#luz button{min-height:46px;padding:0 18px;border-radius:99px;font-weight:600}#luz [aria-pressed=true]{background:var(--tinta);color:#fff}
+#sel{position:absolute;left:var(--lado);right:var(--lado);bottom:26px;display:flex;align-items:center;gap:22px 34px;background:#fff;color:var(--tinta);border-radius:16px;padding:14px 16px}
+#sel .fl{display:flex;gap:7px}.fl button{width:50px;height:50px;border-radius:50%;background:var(--fondo);display:grid;place-items:center}.fl svg{width:20px}
+#sel .no{flex:1;min-width:0}#sel .t{font-size:34px}#sel p:last-child{line-height:1.3}
+#sel .dos{width:390px;flex:none}
+/* ficha */
+#ficha{padding:clamp(56px,7vw,100px) var(--lado)}
+#chips{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 30px}#chips button{min-height:48px;padding:0 20px;border-radius:99px;background:#fff;font-weight:600}#chips [aria-pressed=true]{background:var(--tinta);color:#fff}
+#hoja{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:clamp(16px,2vw,30px);align-items:stretch}
+#hoja.sin{grid-template-columns:1.6fr 1fr}
+#hoja img{width:100%;height:clamp(360px,42vw,600px);object-fit:cover;border-radius:16px;animation:ap .6s}@keyframes ap{from{opacity:0;transform:scale(.985)}}
+#hoja>div{display:flex;flex-direction:column;justify-content:center;padding-left:clamp(0px,1.4vw,24px)}#hoja .t{font-size:clamp(48px,5vw,76px)}#hoja ul{list-style:none;padding:0;margin:16px 0}#hoja li{padding:8px 0;border-top:1px solid #0f323830}
+#llega{background:var(--tinta);color:#fff;display:grid;grid-template-columns:1fr 1.1fr;align-items:stretch}#llega img{width:100%;height:100%;max-height:640px;object-fit:cover}
+#llega>div{padding:clamp(52px,6.4vw,100px) var(--lado);align-self:center}#llega .op button{background:#ffffff1c;box-shadow:none;color:#fff}#llega .op [aria-pressed=true]{background:#fff;color:var(--tinta)}#llega ol{padding:0;list-style:none;counter-reset:p;margin:24px 0 28px}#llega li{counter-increment:p;padding:13px 0 13px 48px;position:relative;font-size:19px}#llega li::before{content:counter(p);position:absolute;left:0;top:11px;width:32px;height:32px;border-radius:50%;background:var(--acento);display:grid;place-items:center;font-weight:700;font-size:16px}#llega :focus-visible{outline-color:#fff}
+#plan{padding:clamp(56px,7vw,100px) var(--lado);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,36px)}#plan h2{grid-column:1/-1;max-width:13em;margin-bottom:8px}#plan img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px}#plan .t{font-size:29px;margin:16px 0 5px}
+#regalo{background:#b9d8d6;padding:clamp(56px,7vw,100px) var(--lado);display:grid;grid-template-columns:1fr 1fr;gap:34px clamp(36px,6vw,100px);align-items:center}
+#vale{aspect-ratio:1.62;border-radius:18px;background:linear-gradient(#0f3238 0 0) 0 100%/100% 31% no-repeat,url(fila.webp) 50% 60%/cover;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:0 5% 3.4%;box-shadow:0 18px 40px #0f323840}#vale b{font-size:clamp(20px,2.3vw,33px);line-height:1.1;letter-spacing:-.02em;overflow-wrap:anywhere}#vale span{font-size:clamp(14px,1.3vw,18px)}
+#regalo form{margin-top:22px}#regalo .lleno{margin-top:18px}
+footer{background:var(--tinta);color:#d5e4e4}
+/* calendario */
+.cu{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.cu label{font-weight:600}.cu input{margin-top:8px;font-size:22px;font-weight:600}#muchos{margin-top:12px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);row-gap:4px}.cal span{text-align:center;font-size:14px;font-weight:600;padding:6px 0}.cal button{min-height:44px;font-weight:550}.cal button:disabled{opacity:.3;cursor:default}
+.cal .r{background:var(--suave)}.cal .a{background:var(--acento);color:#fff;border-radius:10px 0 0 10px}.cal .b{background:var(--acento);color:#fff;border-radius:0 10px 10px 0}.cal .a.solo{border-radius:10px}
+.mes{display:flex;justify-content:space-between;align-items:center;font-weight:650;margin-bottom:6px}.mes button{width:46px;height:46px;border-radius:50%;background:var(--fondo)}.mes button:disabled{opacity:.35}
+@media(max-width:1100px) and (min-width:861px){#sel{flex-wrap:wrap}#hoja,#hoja.sin{grid-template-columns:1fr 1fr}#hoja>div{grid-column:1/-1}}
+@media(max-width:860px){
+ #rio{height:min(76svh,680px)}#rio .arr{top:16px;flex-direction:column;gap:12px}#rio .marca{font-size:18px}#rio h1{font-size:clamp(44px,13.4vw,60px);margin-top:7px}
+ #luz button{min-height:44px;padding:0 14px;font-size:16px}
+ #sel{left:12px;right:12px;bottom:12px;padding:11px 12px;gap:12px}#sel .t{font-size:27px}#sel p:last-child{font-size:15.5px}#sel .dos{display:none}#sel .fl{order:2}.fl button{width:46px;height:46px}
+ #botones-celu{background:var(--fondo);padding-bottom:0}
+ #ficha{padding-top:52px}#chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:18px calc(var(--lado)*-1) 20px;padding:0 var(--lado)}#chips button{flex:none}
+ #hoja,#hoja.sin{grid-template-columns:1fr 1fr;gap:10px}#hoja img{height:62vw}#hoja.sin img,#hoja>div{grid-column:1/-1}
+ #llega,#regalo{grid-template-columns:minmax(0,1fr)}#llega img{aspect-ratio:4/3}
+ #plan{grid-template-columns:1fr;gap:26px}#plan img{aspect-ratio:4/3}
+}
+</style></head><body>
+<header id="arriba"><a href="#rio">Casitas del Agua</a><nav><a href="#ficha">Las casitas</a><a href="#llega">Cómo se llega</a><a href="#regalo">Regalar</a></nav><button class="reservar" type="button">Reservar</button></header>
+<main>
+<section id="rio" data-portada><canvas aria-hidden="true"></canvas><div class="arr"><div><p class="marca">Casitas del Agua</p><h1>Dormí arriba<br>del río</h1></div><div id="luz" role="group" aria-label="Momento del día"><button type="button">Mañana</button><button type="button">Atardecer</button><button type="button">Noche</button></div></div>
+ <div id="sel"><div class="fl"><button type="button" data-d="-1" aria-label="Casita anterior"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12.500 4 6.500 10l6 6"/></svg></button><button type="button" data-d="1" aria-label="Casita siguiente"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m7.500 4 6 6-6 6"/></svg></button></div><div class="no" aria-live="polite"><p class="t"></p><p></p></div><div class="dos"><a class="boton" href="#ficha">Ver la casita</a><button class="boton reservar" type="button">Reservar</button></div></div></section>
+<div class="dos" id="botones-celu"><a class="boton" href="#ficha">Ver la casita</a><button class="boton reservar" type="button">Reservar</button></div>
+<section id="ficha"><h2>Siete casitas, un río</h2><div id="chips" role="group" aria-label="Elegir casita"></div><div id="hoja"></div></section>
+<section id="llega"><img src="sauce.webp" alt="El muelle y las casitas vistos desde la isla" loading="lazy"><div><h2 style="margin-bottom:24px">Se llega en un ratito</h2><div class="op"><button type="button">Club San Fernando</button><button type="button">Yacht Club Buenos Aires</button></div><ol></ol><a class="boton" style="max-width:300px" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sarmiento+y+Escalada+San+Fernando+Buenos+Aires">Ver en el mapa</a></div></section>
+<section id="plan"><h2>Todo el día en el agua</h2><article><img src="jacuzzi.webp" alt="Dos personas en la bañera del deck" loading="lazy"><h3 class="t">Agua arriba del agua</h3><p>Casi todas las casitas tienen jacuzzi o pileta en el deck.</p></article><article><img src="kayak.webp" alt="Botes de colores frente a las casitas" loading="lazy"><h3 class="t">Salir a remar</h3><p>Podés pescar desde la casita y contratar salidas en kayak, wakeboard o esquí.</p></article><article><img src="karku1.webp" alt="Desayuno en el deck mirando el río" loading="lazy"><h3 class="t">Quedarse quieto</h3><p>Cocina completa, parrilla, wifi, calefacción y aire. No hace falta salir.</p></article></section>
+<section id="regalo"><div id="vale"><b></b><span>Gift card personalizada</span></div><div><h2>Regalá una noche</h2><form><label class="et" for="para" style="margin-top:0">Para quién es</label><input class="campo" id="para" maxlength="26" placeholder="Nombre" required><label class="et" for="cn">Cuántas noches</label><input class="campo" id="cn" inputmode="numeric" autocomplete="off" maxlength="3" value="2"><button class="boton lleno">Pedir la gift card</button><div id="v-ok" tabindex="-1" hidden><p style="margin-top:18px">Este es el mensaje que les llegaría. Es una prueba: no se envía nada.</p><pre style="margin-bottom:0"></pre></div></form></div></section>
+</main>
+<footer><p>Página de muestra hecha por Zapla Studio para Casitas del Agua. Las fotos son de su Instagram. La capacidad de cada casita y los precios desde $150.000 por noche son los de su página actual, del 29 de diciembre de 2026. La disponibilidad hay que confirmarla con ustedes. Las reservas son de prueba y no se envían.</p></footer>
+<dialog id="reserva" aria-labelledby="r-t"><div class="d-cab"><h2 id="r-t">Reservar</h2><button type="button" aria-label="Cerrar">×</button></div><div class="d-c"><form><label class="et" for="cual">Casita</label><select class="campo" id="cual"></select><span class="et">Llegada y salida</span><div class="mes"><button type="button" data-m="-1" aria-label="Mes anterior">‹</button><span></span><button type="button" data-m="1" aria-label="Mes siguiente">›</button></div><div class="cal"></div><div class="cu"><label>Noches<input class="campo" id="r-n" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="2"></label><label>Personas<input class="campo" id="r-p" inputmode="numeric" autocomplete="off" maxlength="3"></label></div><p class="aviso" id="muchos" hidden></p><p class="aviso" hidden></p><label class="et" for="nombre">Tu nombre</label><input class="campo" id="nombre" autocomplete="given-name" required maxlength="40"><button class="boton lleno ok"></button><p class="nota">Es una prueba: no se envía nada.</p></form><div class="listo" tabindex="-1" hidden><p class="t">¡Fecha pedida!</p><p>Este es el mensaje que les llegaría:</p><pre></pre><button class="boton" type="button">Hacer otra reserva</button></div></div></dialog>
+<script>
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
+const DIAS=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const ya=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'America/Argentina/Buenos_Aires'})),fecha=i=>{const f=ya();f.setHours(0,0,0,0);f.setDate(f.getDate()+i);return f};
+const pers=n=>n==1?'1 persona':n+' personas',quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+new IntersectionObserver(([e])=>$('#arriba').classList.toggle('fija',!e.isIntersecting),{rootMargin:'-70px 0px 0px'}).observe($('[data-portada]'));
+/* cantidad que se escribe: avisa con cada número válido y al salir muestra el que quedó */
+function escribe(q,pone,vale){q.onfocus=()=>q.select();q.oninput=()=>{q.value=q.value.replace(/[^0-9]/g,'');if(+q.value)pone(+q.value)};q.onblur=()=>q.value=vale()}
+/* reserva de prueba: no envía nada. o={titulo,boton,horas(fecha)->[],extra,aviso(e,f),mensaje(e,f),max} */
+function Reserva(o){const d=document.createElement('dialog');d.id='reserva';d.setAttribute('aria-labelledby','r-t');
+ d.innerHTML=`<div class="d-cab"><h2 id="r-t">${o.titulo}</h2><button type="button" aria-label="Cerrar">×</button></div><div class="d-c"><form><span class="et">Día</span><div class="fechas"></div><p class="aviso" hidden></p><span class="et">Hora</span><div class="horas"></div><div class="fila"><span>Personas</span><div class="paso"><button type="button" data-p="-1" aria-label="Una persona menos">−</button><input inputmode="numeric" autocomplete="off" maxlength="3" aria-label="Cuántas personas"><button type="button" data-p="1" aria-label="Una persona más">+</button></div></div>${o.extra||''}<label class="et" for="nombre">Tu nombre</label><input class="campo" id="nombre" autocomplete="given-name" required maxlength="40"><button class="boton lleno ok"></button><p class="nota">Es una prueba: no se envía nada.</p></form><div class="listo" tabindex="-1" hidden><p class="t">${o.ok||'¡Mesa lista!'}</p><p>Este es el mensaje que les llegaría:</p><pre></pre><button class="boton" type="button">Hacer otra reserva</button></div></div>`;
+ document.body.append(d);const e={i:0,h:'',p:2,d},H=i=>{const f=fecha(i),n=ya(),a=n.getHours()+n.getMinutes()/60+.5;return o.horas(f).filter(x=>i||x>=a)},T=x=>`${Math.floor(x)}:${x%1?'30':'00'}`;
+ const L=[...Array(24).keys()].filter(i=>H(i).length).slice(0,14);e.i=L[0];
+ $('.fechas',d).innerHTML=L.map(i=>{const f=fecha(i);return`<button type="button" data-i="${i}" aria-label="${DIAS[f.getDay()]} ${f.getDate()}">${i?DIAS[f.getDay()].slice(0,3):'hoy'}<b>${f.getDate()}</b></button>`}).join('');
+ const cu=()=>{const f=fecha(e.i);return`${DIAS[f.getDay()]} ${f.getDate()} de ${MES[f.getMonth()]}`};
+ function pinta(){const l=H(e.i).map(T);if(!l.includes(e.h))e.h='';$$('.fechas button',d).forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==e.i));$('.horas',d).innerHTML=l.map(x=>`<button type="button" aria-pressed="${x==e.h}">${x}</button>`).join('');{const q=$('.paso input',d);if(q!=document.activeElement)q.value=e.p}
+  const a=o.aviso?o.aviso(e,fecha(e.i)):'';$('.aviso',d).hidden=!a;$('.aviso',d).textContent=a||'';const k=$('.ok',d);k.disabled=!e.h;k.textContent=e.h?`Reservar ${DIAS[fecha(e.i).getDay()]} ${e.h}, ${pers(e.p)}`:'Elegí una hora'}
+ d.addEventListener('click',ev=>{const b=ev.target.closest('button');if(ev.target==d||b&&b.closest('.d-cab'))return d.close();if(!b)return;if(b.dataset.i){e.i=+b.dataset.i;pinta()}else if(b.closest('.horas')){e.h=b.textContent;pinta()}else if(b.dataset.p){e.p=Math.min(o.max||999,Math.max(1,e.p+ +b.dataset.p));pinta()}else if(b.closest('.listo')){$('form',d).hidden=false;$('.listo',d).hidden=true}});
+ escribe($('.paso input',d),n=>{e.p=Math.min(o.max||999,n);pinta()},()=>e.p);
+ d.addEventListener('change',pinta);
+ $('form',d).onsubmit=ev=>{ev.preventDefault();$('pre',d).textContent=o.mensaje(e,cu(),$('#nombre',d).value.trim());$('form',d).hidden=true;const l=$('.listo',d);l.hidden=false;d.scrollTop=0;l.focus()};
+ const abre=(x={})=>{if(x.dia!=null){const i=L.find(i=>fecha(i).getDay()==x.dia);if(i!=null)e.i=i}if(x.hora)e.h=x.hora;if(x.p)e.p=x.p;$('form',d).hidden=false;$('.listo',d).hidden=true;pinta();d.showModal();const b=$('.fechas [aria-pressed=true]',d);b&&b.scrollIntoView({block:'nearest',inline:'center'});};
+ $$('.reservar').forEach(b=>b.addEventListener('click',()=>abre()));return{abre,e,pinta,rango:(a,b,s=.5)=>{const r=[];for(let x=a;x<=b;x+=s)r.push(x);return r}}}
+const rango=(a,b,s=.5)=>{const r=[];for(let x=a;x<=b;x+=s)r.push(x);return r};
+
+const SF=['Dejás el auto en el Club San Fernando.','Te pasa a buscar la lancha verde.','En 10 minutos estás en la casita.'],YC=['Entrás por el Yacht Club Buenos Aires, en San Fernando.','Cruzás a la isla por los puentes de madera.','El puentecito de la isla te deja en la puerta.'];
+const C=[
+{n:'Penny Lane',r:'La primera, con terraza y pileta',max:2,m:0,l:['Cama doble y cocina completa','Terraza con pileta y mesa para seis','Parrilla, Smart TV y Starlink','Amarrada en una bahía tranquila'],f:['penny1.webp','penny2.webp'],d:{fr:'#e9ecec',te:'plantas',ce:'#f2f2f0',pe:1}},
+{n:'Karkú',$:160000,r:'La más grande, con dormitorio arriba',max:3,m:0,l:['Dormitorio en planta alta con vista a la bahía','Living con sillón cama y balcón','Deck con jacuzzi y parrilla','Wifi y Smart TV'],f:['karku1.webp','karku2.webp'],d:{fr:'#fff',dos:1,ce:'#fff'}},
+{n:'Bali',r:'Con patio propio en la isla',max:3,m:1,l:['Patio con fogonero, hamaca paraguaya y sillas','Cocina completa y ropa blanca','Aire acondicionado, wifi y Smart TV','Se llega por un puente desde la isla'],f:['bali1.webp','bali2.webp'],d:{fr:'#fff',te:'pasto'}},
+{n:'Taíba',r:'Madera, río y patio con fogonero',max:2,m:1,l:['Patio con fogonero en la isla','Interior revestido en madera','Deck con vista a la isla','Cocina completa y parrilla'],f:['taiba1.webp','taiba2.webp'],d:{fr:'#fff',te:'pasto',ce:'#b5702f',pe:1}},
+{n:'Biguá',r:'Una de las más nuevas',max:3,m:1,l:['Patio con fogonero en la isla','Barra de madera y cocina completa','Calefacción y aire acondicionado','Wifi y Smart TV'],f:['bigua1.webp'],d:{fr:'#e6e3dc',ce:'#5b3a22',te:'plantas'}},
+{n:'Victory',r:'Gris, luminosa y con pérgola',max:3,m:1,l:['Terraza con pérgola','Deck con jacuzzi','Ventanal plegable al río','Cocina completa y sillón cama'],f:['victory1.webp','victory2.webp'],d:{fr:'#3a4145',ce:'#8c4a22',pe:2}},
+{n:'Amancay',$:160000,r:'La boutique, con terraza privada',max:3,m:1,l:['Terraza privada con pileta','Starlink para trabajar frente al río','Elementos de gimnasio y yoga','Cocina y baño con equipamiento premium'],f:['amancay1.webp','amancay2.webp'],d:{fr:'#c98745',ce:'#c06a28',ojo:1,te:'plantas'}}];
+let s=0,cam=0,luz=0;
+/* ---------- el río ---------- */
+const rio=$('#rio'),cv=$('canvas',rio),pan=cv.getContext('2d',{alpha:false}),ec=document.createElement('canvas'),x=ec.getContext('2d',{alpha:false}),rc=document.createElement('canvas'),rx=rc.getContext('2d',{alpha:false});let W,H,D,E,Y,sp=[],fo=[];const paso=212,PAL=[{c:['#5fb0dc','#cfe9f2'],a:['#7f9a93','#c4d2c4'],ar:['#6d8f4e','#3f6a3a'],w:0},{c:['#5b5f91','#f6a35c','#ffd694'],a:['#5a4a4c','#eeae72'],ar:['#4b3b3c','#2b2529'],w:.55},{c:['#050d1c','#15304a'],a:['#050f18','#143043'],ar:['#0b1c22','#050f14'],w:1}];
+const rnd=k=>()=>(k=(k*16807)%2147483647)/2147483647;
+const mez=(c,k)=>{const n=parseInt(c.slice(1).length==3?[...c.slice(1)].map(a=>a+a).join(''):c.slice(1),16);return`rgb(${[n>>16,n>>8&255,n&255].map((v,i)=>Math.round(v*k[i])).join()})`};
+const TI=[[1,1,1],[.86,.66,.6],[.2,.26,.36]];
+function casa(g,d,q){const T=c=>mez(c,TI[q]),r=rnd(d.fr.length*77+(d.pe||0)*31+(d.dos||0)*13+7),P=(c,...p)=>{g.fillStyle=c;g.beginPath();p.forEach(([a,b],i)=>i?g.lineTo(a,b):g.moveTo(a,b));g.closePath();g.fill()},B=(c,a,b,w,h)=>{g.fillStyle=c;g.fillRect(a,b,w,h)};
+ const al=d.dos?-150:-104;
+ // flotadores y deck
+ B(T('#1d2325'),-86,-15,74,21);B(T('#1d2325'),12,-15,74,21);B(T('#e8eceb'),-86,-7,74,4);B(T('#e8eceb'),12,-7,74,4);B(T('#12181a'),-90,-20,180,8);B(T('#a9592c'),-92,-24,184,6);
+ // cuerpo
+ P(T('#cfd6d6'),[-72,-24],[-82,al-22],[-60,al-10],[-60,-24]);P(T('#c2cbcc'),[72,-24],[82,al-22],[60,al-10],[60,-24]);B(T(d.fr),-62,al,124,-al-24);
+ const vid=(a,b,w,h)=>{const e=g.createLinearGradient(0,b,0,b+h);if(q==2){e.addColorStop(0,'#ffe4a3');e.addColorStop(1,'#ff9d3f')}else if(q==1){e.addColorStop(0,'#8c7f94');e.addColorStop(.6,'#ffc98b');e.addColorStop(1,'#d18a5a')}else{e.addColorStop(0,'#86b4c4');e.addColorStop(.55,'#d2e6e6');e.addColorStop(1,'#5f7f80')}g.fillStyle=e;g.fillRect(a,b,w,h);B(q==2?'#fff0cfaa':q?'#f3d6c099':'#ffffffb0',a,b,7,h);B(q==2?'#fff0cfaa':q?'#f3d6c099':'#ffffffb0',a+w-7,b,7,h);g.strokeStyle=T('#2a3336');g.lineWidth=2;g.strokeRect(a,b,w,h);g.beginPath();for(let k=1;k<3;k++){g.moveTo(a+w*k/3,b);g.lineTo(a+w*k/3,b+h)}g.stroke()};
+ if(d.ojo){vid(-10,-90,64,66);B(T('#7b4a20'),-56,-52,40,28);B(q==2?'#ffd98a':T('#6f97a5'),-56,-84,40,24);g.strokeStyle=T('#7b4a20');g.lineWidth=3;g.strokeRect(-56,-84,40,24)}
+ else if(d.dos){vid(-52,-84,104,60);vid(-52,-140,104,42);B(T('#dfe5e5'),-62,-96,124,9);g.strokeStyle=T('#8b9698');g.lineWidth=1.4;g.beginPath();for(let k=-58;k<=58;k+=8){g.moveTo(k,-96);g.lineTo(k,-114)}g.moveTo(-60,-114);g.lineTo(60,-114);g.stroke()}else vid(-52,-90,104,66);
+ // techo
+ P(T(d.ce||'#a9592c'),[-76,al-9],[76,al-9],[70,al+3],[-70,al+3]);B('#0000002e',-62,al+3,124,6);
+ if(d.te)for(let k=0;k<(d.te=='pasto'?44:20);k++){const a=-56+r()*112;if(d.te=='pasto'){g.strokeStyle=T(['#c99a52','#b07a3a','#ddb878'][k%3]);g.lineWidth=1.6;g.beginPath();g.moveTo(a,al-9);g.quadraticCurveTo(a+r()*4-2,al-20,a+r()*16-8,al-22-r()*13);g.stroke()}else{g.fillStyle=T(['#4e7d42','#6b9a4c','#39622f'][k%3]);g.beginPath();g.ellipse(a,al-12-r()*8,5+r()*4,4+r()*4,r()*3,0,7);g.fill()}}
+ if(d.pe){const c=T(d.pe==2?'#22282a':'#eceeee');g.strokeStyle=c;g.lineWidth=2.6;g.beginPath();for(const a of[-8,56]){g.moveTo(a,al-8);g.lineTo(a,al-48)}g.stroke();P(T(d.pe==2?'#8c4a22':'#e6d3b0'),[-16,al-53],[64,al-53],[62,al-46],[-14,al-46])}
+ // baranda, plantas, silla
+ g.strokeStyle=T('#2a3336');g.lineWidth=1.8;g.beginPath();for(const u of[-1,1]){g.moveTo(u*88,-24);g.lineTo(u*88,-50);g.lineTo(u*60,-50);g.moveTo(u*74,-24);g.lineTo(u*74,-50);g.moveTo(u*88,-38);g.lineTo(u*60,-38)}g.stroke();
+ for(const u of[-1,1]){B(T('#a24a26'),u*67-6,-35,12,11);for(let k=0;k<7;k++){g.strokeStyle=T('#4c7a3e');g.lineWidth=2;g.beginPath();g.moveTo(u*67,-35);g.quadraticCurveTo(u*67+k*3-9,-48,u*67+k*5-15,-46-r()*9);g.stroke()}}
+ // salvavidas
+ g.lineWidth=5;g.strokeStyle=T('#e4572e');g.beginPath();g.arc(81,-31,6,0,7);g.stroke();
+ if(q){g.fillStyle=q==2?'#fff2c4':'#ffe0a6';for(let k=0;k<13;k++){const u=k/12;g.beginPath();g.arc(-76+152*u,al-10+Math.sin(u*Math.PI*3)**2*8,1.9,0,7);g.fill()}if(q==2){const o=g.createRadialGradient(0,-50,10,0,-50,150);o.addColorStop(0,'#ffb75a55');o.addColorStop(1,'#ffb75a00');g.globalCompositeOperation='lighter';g.fillStyle=o;g.fillRect(-150,-200,300,215);g.globalCompositeOperation='source-over'}}}
+function arma(){const b=rio.getBoundingClientRect();W=b.width;H=b.height;const celu=W<861;D=Math.min(devicePixelRatio||1,celu?2:1.5);cv.width=W*D;cv.height=H*D;E=celu?Math.min(1.12,H/560):Math.min(1.5,Math.max(1,W/1250));Y=Math.round(H*.66);ec.width=W*D;ec.height=Y*D;rc.width=W;rc.height=Y;
+ sp=[0,1,2].map(q=>C.map(c=>{const o=document.createElement('canvas');o.width=300*E*D;o.height=230*E*D;const g=o.getContext('2d');g.scale(E*D,E*D);g.translate(150,215);casa(g,c.d,q);return o}));
+ fo=PAL.map((p,q)=>{const o=document.createElement('canvas'),AW=W*1.35;o.width=AW*D;o.height=Y*D;const g=o.getContext('2d');g.scale(D,D);let e=g.createLinearGradient(0,0,0,Y);p.c.forEach((c,i)=>e.addColorStop(i/(p.c.length-1),c));g.fillStyle=e;g.fillRect(0,0,AW,Y);const r=rnd(99);
+  if(q==2){for(let k=0;k<150;k++){g.fillStyle=`rgba(255,255,255,${.2+r()*.7})`;g.fillRect(r()*AW,r()*Y*.7,1.5,1.5)}g.fillStyle='#fdf6dc';g.beginPath();if(W>860)g.arc(AW*.66,Y*(W<861?.13:.3),24,0,7);g.fill()}
+  if(q==1){e=g.createRadialGradient(AW*.6,Y*.78,8,AW*.6,Y*.78,Y*.7);e.addColorStop(0,'#fff6d8');e.addColorStop(.08,'#ffdf98');e.addColorStop(1,'#ffb36000');g.fillStyle=e;g.fillRect(0,0,AW,Y)}
+  if(q<2)for(let k=0;k<7;k++){const a=r()*AW,b=Y*(.08+r()*.4);for(let j=0;j<16;j++){const t=j/15;g.fillStyle=q?'#ffe1c412':'#ffffff26';g.beginPath();g.ellipse(a+(t-.5)*210,b+(r()-.5)*12,30+r()*42*Math.sin(t*3.14),7+r()*13*Math.sin(t*3.14),0,0,7);g.fill()}}
+  for(const[c,h,s0]of[[p.ar[0],.2,5],[p.ar[1],.13,11]]){const rr=rnd(s0*991);for(let a=-30;a<AW+30;a+=17){const t=Y*h*(.62+rr()*.62);g.fillStyle=c;g.globalAlpha=.94;for(let j=0;j<9;j++){g.beginPath();g.ellipse(a+(rr()-.5)*34,Y-t*(.25+rr()*.8),11+rr()*13,9+rr()*11,0,0,7);g.fill()}g.fillRect(a-10,Y-t*.55,34,t*.55)}g.globalAlpha=1}
+  // veleros lejanos
+  for(let k=0;k<6;k++){const a=AW*(.08+k*.17)+r()*40;g.fillStyle=mez('#f4f6f6',TI[q]);g.beginPath();g.moveTo(a-19,Y-7);g.lineTo(a+22,Y-8);g.lineTo(a+15,Y);g.lineTo(a-14,Y);g.fill();g.fillRect(a,Y-66-r()*22,1.7,62);g.fillStyle=mez('#2f77a8',TI[q]);g.fillRect(a-14,Y-14,15,4)}return o});if(quieto)cuadro(0)}
+let lz=[1,0,0],t0=0;
+function cuadro(t){const dt=Math.min(120,Math.max(0,t-t0))/1000;t0=t;const K=x.setTransform.bind(x);K(D,0,0,D,0,0);cam+=(s-cam)*(quieto?1:1-Math.exp(-dt*4.6));let to=0;lz=lz.map((v,i)=>{v+=((i==luz)-v)*(quieto?1:1-Math.exp(-dt*5));if(Math.abs((i==luz)-v)<.012)v=+(i==luz);to+=v;return v});
+ const pone=(f)=>{let n=0;lz.forEach((v,i)=>{if(v>.004){n+=v;x.globalAlpha=Math.min(1,v/n);f(i)}});x.globalAlpha=1};
+ const cx=W<861?W*.5:W*.56,px=-(W*.35)*(cam/6);
+ pone(i=>x.drawImage(fo[i],px,0,W*1.35,Y));
+ for(let i=0;i<7;i++){const a=cx+(i-cam)*paso*E;if(a<-200*E||a>W+200*E)continue;const b=Y+Math.sin(t/1100+i*1.7)*2.2*E+9*E,g=Math.sin(t/1500+i)*.006;
+  x.fillStyle=`rgb(${lz[2]>.5?'44,36,30':'108,82,58'})`;x.fillRect(a+104*E,Y-150*E,7*E,162*E);
+  x.save();x.translate(a,b);x.rotate(g);pone(q=>x.drawImage(sp[q][i],-150*E,-215*E,300*E,230*E));x.restore()}
+ // agua: refleja lo de arriba, en franjas, desde una copia chica
+ rx.drawImage(ec,0,0,W,Y);pan.setTransform(1,0,0,1,0,0);pan.drawImage(ec,0,0);const hA=H-Y,pf=W<861?4:3;pan.setTransform(D,0,0,D,0,0);
+ for(let y=0;y<hA;y+=pf){const p=y/hA,src=Math.max(0,Y-y*.98-pf),o=Math.sin(y*.21+t/330)*(1.2+p*7)+Math.sin(y*.067-t/610)*(1+p*9);pan.drawImage(rc,0,src,W,pf,o-20,Y+y,W+40,pf+.6)}
+ const mz=(a)=>[0,1,2].map(c=>Math.round(lz.reduce((q,v,i)=>q+v*parseInt(PAL[i].a[a].substr(1+c*2,2),16),0)/to));const e=pan.createLinearGradient(0,Y,0,H);e.addColorStop(0,`rgba(${mz(1)},.2)`);e.addColorStop(1,`rgba(${mz(0)},.86)`);pan.fillStyle=e;pan.fillRect(0,Y,W,hA);
+ pan.fillStyle=lz[2]>.5?'#cfe3ff16':'#ffffff30';for(let k=0;k<46;k++){const p=((k*.618)%1),y=Y+8+p*p*hA,a=((k*137.5+t*.008*(1+p*2))%(W+160))-80,l=16+p*70;pan.fillRect(a,y,l*(.6+.4*Math.sin(t/500+k)),1+p*1.3)}
+ pan.font=`650 ${W<861?17:19}px Titulo`;const nt=C[s].n,nw=pan.measureText(nt).width+26,nx=cx+(s-cam)*paso*E,ny=Math.max(W<861?250:0,Y-(C[s].d.dos||C[s].d.pe?182:148)*E);pan.fillStyle='#fff';pan.beginPath();pan.roundRect(nx-nw/2,ny-34,nw,34,17);pan.moveTo(nx-7,ny-1);pan.lineTo(nx,ny+8);pan.lineTo(nx+7,ny-1);pan.fill();pan.fillStyle='#0f3238';pan.textAlign='center';pan.fillText(nt,nx,ny-11);
+ if(!quieto&&vis)requestAnimationFrame(cuadro)}
+let vis=0;new IntersectionObserver(([e])=>{const v=e.isIntersecting;if(v&&!vis){vis=1;quieto?cuadro(0):requestAnimationFrame(cuadro)}else if(!v)vis=0}).observe(rio);
+addEventListener('resize',()=>{if(Math.abs(rio.clientWidth-W)>1||Math.abs(rio.clientHeight-H)>90)arma()});
+cv.onclick=e=>{const b=cv.getBoundingClientRect(),cx=W<861?W*.5:W*.56,i=Math.round((e.clientX-b.left-cx)/(paso*E)+cam);if(e.clientY-b.top>Y-190*E&&i>=0&&i<7)elige(i)};
+/* ---------- elegir ---------- */
+$('#chips').innerHTML=C.map(c=>`<button type="button">${c.n}</button>`).join('');$('#cual').innerHTML=C.map((c,i)=>`<option value="${i}">${c.n}</option>`).join('');
+function elige(i){s=(i+7)%7;const c=C[s],[a,b]=$$('#sel .no p');a.textContent=c.n;b.textContent=c.r;$$('#chips button').forEach((b,j)=>b.setAttribute('aria-pressed',j==s));
+ $('#hoja').className=c.f[1]?'':'sin';$('#hoja').innerHTML=c.f.map((f,j)=>`<img src="${f}" alt="${c.n}, ${j?'por dentro':'desde el río'}">`).join('')+`<div><h3 class="t">${c.n}</h3><p style="margin-top:8px">${c.r}. Para ${c.max==3?'2 o 3':'2'} personas.</p><ul>${c.l.map(l=>`<li>${l}</li>`).join('')}</ul><button type="button" class="boton">Reservar ${c.n}</button></div>`;$('#hoja button').onclick=()=>abre();llega(c.m);if(quieto&&W)cuadro(0)}
+$('#chips').onclick=e=>{const b=e.target.closest('button');if(b)elige($$('#chips button').indexOf(b))};$('.fl').onclick=e=>{const b=e.target.closest('button');if(b)elige(s+ +b.dataset.d)};
+function ponLuz(i){luz=i;rio.classList.toggle('n',i>0);$$('#luz button').forEach((b,j)=>b.setAttribute('aria-pressed',j==i));if(quieto&&W)cuadro(0)}$('#luz').onclick=e=>{const b=e.target.closest('button');if(b)ponLuz($$('#luz button').indexOf(b))};
+function llega(m){$$('#llega .op button').forEach((b,i)=>b.setAttribute('aria-pressed',i==m));$('#llega ol').innerHTML=(m?YC:SF).map(t=>`<li>${t}</li>`).join('')}$('#llega .op').onclick=e=>{const b=e.target.closest('button');if(b)llega($$('#llega .op button').indexOf(b))};
+const hh=ya().getHours();arma();ponLuz(hh<6||hh>=20?2:hh>=18?1:0);lz=[0,1,2].map(i=>+(i==luz));elige(2);
+/* gift card */
+let cn=2;const nn=n=>n==1?'1 noche':n+' noches',vale=()=>{$('#vale b').textContent=`${nn(cn)} en el río${$('#para').value.trim()?' para '+$('#para').value.trim():''}`};vale();$('#para').oninput=vale;escribe($('#cn'),n=>{cn=n;vale()},()=>cn);
+$('#regalo form').onsubmit=e=>{e.preventDefault();$('#v-ok pre').textContent=`Hola Casitas del Agua, quiero regalar una gift card de ${nn(cn)} para ${$('#para').value.trim()}. ¿Me pasan el precio y cómo se paga?`;$('#v-ok').hidden=false;$('#v-ok').focus()};
+/* reserva con calendario */
+const dl=$('#reserva');let me=0,ini=null,fin=null,pp=2;const hoy=fecha(0),dia=d=>`${DIAS[d.getDay()]} ${d.getDate()} de ${MES[d.getMonth()]}`,noches=()=>ini&&fin?Math.round((fin-ini)/864e5):0;
+function pinta(){const c=C[$('#cual').value],b=new Date(hoy.getFullYear(),hoy.getMonth()+me,1),u=new Date(b.getFullYear(),b.getMonth()+1,0).getDate(),pr=(b.getDay()+6)%7;$('.mes span').textContent=`${MES[b.getMonth()]} ${b.getFullYear()}`;$('.mes [data-m="-1"]').disabled=!me;$('.mes [data-m="1"]').disabled=me>10;
+ $('.cal').innerHTML=['lu','ma','mi','ju','vi','sá','do'].map(d=>`<span>${d}</span>`).join('')+'<i></i>'.repeat(pr)+[...Array(u).keys()].map(i=>{const d=new Date(b.getFullYear(),b.getMonth(),i+1),t=+d;return`<button type="button" data-t="${t}" ${d<hoy?'disabled':''} aria-label="${dia(d)}" class="${ini&&t==+ini?'a'+(fin?'':' solo'):fin&&t==+fin?'b':ini&&fin&&d>ini&&d<fin?'r':''}">${i+1}</button>`}).join('');
+ const n=noches(),a=$('.aviso:not(#muchos)',dl),N=$('#r-n'),P=$('#r-p');if(N!=document.activeElement)N.value=n||'';if(P!=document.activeElement)P.value=pp;$('#muchos').hidden=pp<=c.max;$('#muchos').textContent=pp==3?`${c.n} es para 2 personas. Para 3 están Karkú, Bali, Biguá, Victory y Amancay.`:`${c.n} es para hasta ${c.max} personas. Para ${pp} van a necesitar más de una casita: mandá la consulta y te dicen cuáles combinar.`;a.hidden=!n;if(n)a.textContent=`Del ${dia(ini)} al ${dia(fin)}. Desde $${(n*(c.$||150000)).toLocaleString('es-AR')} por ${n==1?'1 noche':n+' noches'}${pp>c.max?' cada casita':''}, a confirmar.`;const o=$('.ok',dl);o.disabled=!n;o.textContent=n?`Pedir ${n==1?'1 noche':n+' noches'} en ${c.n}`:ini?'Elegí el día de salida':'Elegí el día de llegada'}
+function abre(){$('#cual').value=s;$('form',dl).hidden=false;$('.listo',dl).hidden=true;pinta();dl.showModal()}$$('.reservar').forEach(b=>b.onclick=abre);
+$('#cual').onchange=()=>{elige(+$('#cual').value);pinta()};
+dl.onclick=e=>{const b=e.target.closest('button');if(e.target==dl||b&&b.closest('.d-cab'))return dl.close();if(!b)return;if(b.dataset.m)me+=+b.dataset.m;else if(b.dataset.t){const d=new Date(+b.dataset.t);if(!ini||fin||d<=ini){ini=d;fin=null}else fin=d}else if(b.closest('.listo')){$('form',dl).hidden=false;$('.listo',dl).hidden=true}else return;pinta()};
+escribe($('#r-p'),n=>{pp=n;pinta()},()=>pp);escribe($('#r-n'),n=>{ini=ini||fecha(1);fin=new Date(ini);fin.setDate(fin.getDate()+n);pinta()},()=>noches()||'');
+$('form',dl).onsubmit=e=>{e.preventDefault();$('pre',dl).textContent=`Hola Casitas del Agua, soy ${$('#nombre').value.trim()}. Quiero reservar ${C[$('#cual').value].n} del ${dia(ini)} al ${dia(fin)}, para ${pers(pp)}. ${pp>C[$('#cual').value].max?'¿Qué casitas nos conviene combinar?':'¿Está libre?'}`;$('form',dl).hidden=true;const l=$('.listo',dl);l.hidden=false;dl.scrollTop=0;l.focus()};
+</script></body></html>
